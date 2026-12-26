@@ -1,0 +1,3 @@
+An original, fast-paced action game inspired by *Attack on Titan*, developed using the Unity game engine and featuring immersive anime-style graphics. Players progress through a series of increasingly challenging levels, encountering diverse giant enemies, unique environments, and intense combat scenarios that demand skill, strategy, and precision.
+
+The game also features an open-world training environment where players can freely explore, experiment with specialised gear, master movement and combat mechanics, and complete practice drills to improve their abilities. As players advance, they unlock new challenges, equipment, and locations, creating a rewarding progression system that combines cinematic action, exploration, and skill-based gameplay.
