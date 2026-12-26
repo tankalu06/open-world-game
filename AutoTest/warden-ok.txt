@@ -1,0 +1,21 @@
+Newest boss simulation 2026-12-16 16:52 (warden)
+--- The Warden: the bot baits a block, swings round behind it and strikes the nape
+  ok: a perch exists near the Warden (25 m away, 18 m up)
+    t 0 Guard: bot at (-16, 18, -139), 25 m, not behind, hooks Idle/Idle, lock -, cuts 0
+    t 3 Block: bot at (24, 2, -115), 25 m, behind, hooks Idle/Idle, lock Nape, cuts 0
+    t 6 Guard: bot at (34, 13, -109), 36 m, behind, hooks Idle/Idle, lock LegLeft, cuts 1
+    t 9 Block: bot at (21, 14, -111), 20 m, not behind, hooks Attached/Attached, lock ArmLeft, cuts 1
+    t 12 Block: bot at (1, 12, -121), 3 m, behind, hooks Idle/Retracting, lock -, cuts 1
+    t 15 Guard: bot at (-16, 0, -121), 20 m, not behind, hooks Idle/Idle, lock LegLeft, cuts 1
+    t 18 Block: bot at (4, 10, -120), 1 m, not behind, hooks Idle/Idle, lock Nape, cuts 1
+    t 21 Guard: bot at (33, 0, -110), 31 m, behind, hooks Idle/Idle, lock ArmLeft, cuts 1
+    t 24 Guard: bot at (33, 0, -110), 31 m, not behind, hooks Idle/Idle, lock EyeLeft, cuts 1
+    t 28 Stagger: bot at (3, 12, -122), 1 m, behind, hooks Idle/Idle, lock EyeRight, cuts 2
+    t 31 Guard: bot at (5, 14, -124), 3 m, not behind, hooks Idle/Idle, lock LegLeft, cuts 2
+    t 34 Block: bot at (7, 13, -119), 4 m, not behind, hooks Attached/Attached, lock -, cuts 2
+    t 37 Block: bot at (7, 13, -119), 3 m, not behind, hooks Attached/Attached, lock -, cuts 2
+    t 40 Block: bot at (3, 16, -115), 6 m, not behind, hooks Attached/Attached, lock -, cuts 2
+  6 blocks (6 strikes, 1 hooks, 0 blades), 0 counters, 8 flanking runs, 3 bashes (1 hit), 0 slams hit, 36 strikes, 1 hits taken, 0 blade swaps, 0 deaths, 1 re-perches, 42 s
+  ok: the bot baits The Warden and cuts it down from behind (42 s)
+  ok: boss mission won
+RESULT: no problems found

@@ -1,0 +1,7 @@
+--- House collapse
+  472 houses, 984 other things drawn, 466 of them touching a house
+  collapsed them all in 290 ms (worst 10 ms)
+  ok: after every house collapses nothing is left floating where they stood (0)
+  ok: no invisible walls left behind in the rubble (0)
+  screenshot crush_rubble.png
+RESULT: no problems found

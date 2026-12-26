@@ -1,0 +1,240 @@
+Mission tests 2026-12-16 17:20
+--- Training at the Drill Yard
+  ok: intro cutscene plays
+  ok: training script running
+  ok: first lesson active (step 1)
+  ok: 6 rings placed
+  ok: rings are in open air (nothing to crash into inside them)
+  ok: 4 training dummies standing
+  ok: player starts at the head of the avenue
+  screenshot training_rings.png
+  screenshot training_dummies.png
+  ok: lessons 1-3 advance (now step 4)
+  ok: dummy has a nape to cut
+  ok: a fast cut from behind fells the dummy
+  ok: a clean kill completes training (step 6)
+  ok: outro cutscene plays
+  ok: mission marked complete
+  ok: dummy stands back up
+--- Primal Titan: The Tide
+  ok: boss intro cutscene plays
+  ok: The Tide spawned
+  ok: it's huge (17 m)
+  ok: it stands in the open (not inside a building)
+  screenshot tide.png
+  ok: shockwave hurts a player on the ground (100 -> 66)
+  ok: shockwave passes under a player who stays high
+  ok: standing, its nape is hardened (cut blocked)
+  ok: round 1: both knees cut -> it drops to its knees
+  screenshot tide_kneeling.png
+  ok: round 1: nape cut lands (1/3)
+  ok: round 2: both knees cut -> it drops to its knees
+  ok: round 2: nape cut lands (2/3)
+  ok: round 3: both knees cut -> it drops to its knees
+  ok: round 3: nape cut lands (3/3)
+  ok: three nape cuts kill The Tide
+  ok: victory cutscene plays
+  ok: boss mission marked won
+--- Primal Titan: The Weaver
+  ok: boss intro cutscene plays
+  ok: The Weaver spawned
+  ok: 50 towers and rooftops to swing from
+  ok: it casts a cord and swings on its own (3.1 s)
+  ok: it leaves the ground on the swing (4 m up)
+  screenshot weaver_swinging.png
+  ok: airborne or standing, its nape is too quick to cut (blocked)
+  ok: round 1: a slash through the cord severs it
+  ok: round 1: it falls and lies stunned (0.7 s)
+  screenshot weaver_down.png
+  ok: round 1: nape cut lands while it's down (1/3)
+  ok: round 2: a slash through the cord severs it
+  ok: round 2: it falls and lies stunned (0.6 s)
+  ok: round 2: nape cut lands while it's down (2/3)
+  ok: round 3: a slash through the cord severs it
+  ok: round 3: it falls and lies stunned (0.6 s)
+  ok: round 3: nape cut lands while it's down (3/3)
+  ok: three nape cuts kill The Weaver
+  ok: victory cutscene plays
+  ok: boss mission marked won
+--- Primal Titan: The Lantern
+  ok: boss intro cutscene plays
+  ok: The Lantern spawned
+  screenshot lantern.png
+  ok: standing in front of it in the open counts as exposed
+  ok: while its core is lit the nape can't be cut, even from behind
+  ok: a flare in front of it blinds and stuns you
+  ok: the flare burns (100 -> 82 health)
+  ok: while stunned the controls do nothing
+  ok: behind it you're out of the flare (player 0.0 m from the spot)
+  ok: round 1: after the flare its core goes dark
+  ok: even while dark, a cut from the front is sensed and blocked
+  ok: round 1: a cut from behind while it's dark lands (1/3)
+  ok: round 2: after the flare its core goes dark
+  ok: round 2: a cut from behind while it's dark lands (2/3)
+  ok: round 3: after the flare its core goes dark
+  ok: round 3: a cut from behind while it's dark lands (3/3)
+  ok: three nape cuts put out The Lantern
+  ok: victory cutscene plays
+  ok: boss mission marked won
+--- Primal Titan: The Hollow
+  ok: boss intro cutscene plays
+  ok: The Hollow spawned
+  ok: it starts solid, its nape wreathed in smoke
+  screenshot hollow.png
+  ok: standing close in front of it gets you lashed (100 -> 72 health)
+  ok: after the lash it slips away and comes back solid
+  ok: a cut while it's haunting passes through smoke and it dissolves
+  ok: while it's smoke there's nothing to hook or cut
+  ok: it drifts to reform near you (19 m away)
+  ok: it never reforms inside the cliff
+  ok: it reforms where the smoke gathered, nape open (1.9 s after the drift)
+  ok: it reforms exactly at the column
+  ok: round 1: a cut the moment it reforms lands (1/3)
+  ok: an ambush reforms right behind you (10 m)
+  ok: if you don't strike, the ambush lashes you (3.2 s, 100 -> 72)
+  ok: round 2: it throws a decoy column as well
+  ok: round 2: a cut the moment it reforms lands (2/3)
+  ok: round 3: it throws a decoy column as well
+  ok: round 3: a cut the moment it reforms lands (3/3)
+  ok: three cuts catch The Hollow
+  ok: victory cutscene plays
+  ok: boss mission marked won
+--- Primal Titan: The Glass
+  ok: boss intro cutscene plays
+  ok: The Glass spawned
+  ok: it prowls round you at a sprint (22 m in 1.5 s)
+  ok: on its feet its nape can't be cut
+  screenshot glass.png
+  ok: standing in its line, the dash runs you down (100 -> 62)
+  ok: after the dash it skids, off balance
+  ok: even skidding, its nape can't be cut until a leg is shattered
+  ok: above its line, the dash passes underneath you
+  ok: camping high and still, it hurls crystal shards at you (1 hit, 4.7 s)
+  ok: round 1: it's skidding
+  ok: round 1: one cut shatters the leg and it crashes down, nape open
+  ok: round 1: nape cut lands (1/3)
+  ok: round 1: it regrows its crystal leg
+  ok: round 2: it's skidding
+  ok: round 2: one cut shatters the leg and it crashes down, nape open
+  ok: round 2: nape cut lands (2/3)
+  ok: round 2: it regrows its crystal leg
+  ok: round 3: it's skidding
+  ok: round 3: one cut shatters the leg and it crashes down, nape open
+  ok: round 3: nape cut lands (3/3)
+  ok: three cuts shatter The Glass
+  ok: victory cutscene plays
+  ok: boss mission marked won
+--- Primal Titan: The Warden
+  ok: boss intro cutscene plays
+  ok: The Warden spawned
+  ok: it starts on guard, nape covered
+  ok: it has a shield on each forearm
+  ok: on guard, it turns to face you wherever you go (1.00)
+  screenshot warden.png
+  ok: blades clang off its shield-arms
+  ok: the slash baits a block, and its nape opens up
+  ok: while blocking it can't turn (0 degrees)
+  ok: even while it blocks, a cut from the front is turned aside
+  ok: an unpunished block ends in a shield bash (100 -> 70)
+  ok: a hook into its shield bounces off, and it braces into a block
+  ok: hang about close in front of it and it slams its shields down (100 -> 64)
+  ok: round 1: baited into a block
+  ok: round 1: a cut from behind while it's blocking lands (1/3)
+  ok: baited in its red counter stance, it bashes back instead of blocking
+  ok: round 2: baited into a block
+  ok: round 2: a cut from behind while it's blocking lands (2/3)
+  ok: round 3: baited into a block
+  ok: round 3: a cut from behind while it's blocking lands (3/3)
+  ok: three cuts bring down The Warden
+  ok: victory cutscene plays
+  ok: boss mission marked won
+--- Primal Titan: The Burrower
+  ok: boss intro cutscene plays
+  ok: The Burrower spawned
+  ok: it starts crawling, nape out of reach
+  screenshot burrower.png
+  ok: on the move, its nape can't be cut
+  ok: low and close in front of it, it rakes you (100 -> 74)
+  ok: it digs into the street and vanishes underground
+  ok: cracks spread in the street right under you (0.0 m off, 1.4 s of tunnelling)
+  ok: stay on the street and it erupts under you (100 -> 60)
+  ok: after erupting it's stuck half out of the street, nape open
+  ok: round 1: a cut while it's lodged lands (1/3)
+  ok: after its first wound it erupts twice in a row (2)
+  ok: up high above the cracks, the eruptions can't reach you
+  ok: round 2: a cut while it's lodged lands (2/3)
+  ok: round 3: three cuts dig out The Burrower
+  ok: victory cutscene plays
+  ok: boss mission marked won
+--- Primal Titan: The Mimic
+  ok: boss intro cutscene plays
+  ok: The Mimic spawned
+  ok: it opens holding a copy of the Tide's power (20 s left)
+  ok: it has no face, only a mirror
+  screenshot mimic.png
+  ok: while it holds a copy its nape can't be cut
+  ok: its copy of the Tide hits for about half (18 damage, 1.8 s)
+  ok: a spot in plain sight of its chest exists ((-13, 26, -23))
+  ok: its copy of the Lantern hits for about half (9 damage, 1.7 s)
+  ok: the copied flare still blinds you
+  ok: its copy of the Glass hits for about half (19 damage, 1.5 s)
+  ok: its copy of the Hollow hits for about half (14 damage, 2.2 s)
+  ok: up high, its copied slam can't reach you
+  ok: round 1: the copy fades and it changes over, shape shifting, nape open
+  ok: round 1: a cut while it changes over lands (1/3)
+  ok: round 1: it grabs another power at once
+  ok: round 2: the copy fades and it changes over, shape shifting, nape open
+  ok: round 2: a cut while it changes over lands (2/3)
+  ok: round 2: it grabs another power at once
+  ok: round 3: the copy fades and it changes over, shape shifting, nape open
+  ok: round 3: a cut while it changes over lands (3/3)
+  ok: three cuts break The Mimic
+  ok: victory cutscene plays
+  ok: boss mission marked won
+--- Primal Titan: The Sovereign
+  ok: boss intro cutscene plays
+  ok: The Sovereign spawned, throat-sac and all
+  ok: it towers over the others (26 m)
+  ok: it starts in command, nape and sac folded away
+  ok: the lock-on can target its throat-sac, but only from close in (32 m)
+  screenshot sovereign.png
+  ok: while the sac's folded away it can't be cut
+  ok: its nape is hidden in hardened folds
+  ok: close in front of it, it swats you aside (100 -> 55)
+  ok: while the tone is still building, the sac can't be cut: the tone always sounds
+  ok: the tone calls titans into the district (2 in the swarm)
+  ok: after the tone booms the sac hangs swollen, ready to be cut
+  ok: too close when it booms, the tone's blast throws you back
+  ok: every titan in the swarm is turned on you (2 commanded, 2 hunting)
+  ok: cutting the swollen sac breaks its hold: the swarm is lost (2/2)
+  ok: with its hold broken it reels, but its nape stays folded while its swarm stands
+  ok: the lost titans stop hunting you (0 still hunting)
+  ok: while it's shaken but its swarm still stands, the nape can't be cut
+  ok: too slow clearing the lost swarm: it recovers and starts another tone
+  ok: the second tone sounds and the sac hangs swollen again (3 in the swarm)
+  ok: cut again: shaken again
+  ok: still shaken with 3 of its swarm standing
+  ok: still shaken with 2 of its swarm standing
+  ok: still shaken with 1 of its swarm standing
+  ok: its last servant falls: it kneels, nape open
+  ok: round 1: a cut while it kneels lands (1/3)
+  ok: round 2: a cut while it kneels lands (2/3)
+  ok: round 3: a cut while it kneels lands (3/3)
+  ok: three cuts bring down The Sovereign
+  ok: with it dies its hold: every titan it called collapses (0 left standing)
+  ok: victory cutscene plays
+  ok: boss mission marked won
+--- First Breach
+  ok: intro cutscene plays
+  ok: titans arrive (2 spawned in 1 s)
+  ok: First Breach won after 8 cuts in 24 s
+  ok: salvage saved (42928 -> 43228)
+--- Hold the Line
+  ok: titans arrive (2 spawned in 1 s)
+  ok: holding: 8 kills in 20 s, still alive
+--- Night Hunt
+  ok: it's night (1.00)
+  ok: titans arrive (2 spawned in 1 s)
+  ok: Night Hunt won after 6 cuts in 17 s
+  ok: salvage saved (43228 -> 43478)
+RESULT: no problems found

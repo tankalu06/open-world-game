@@ -1,0 +1,1 @@
+devicectl device info lockState --device {udid}

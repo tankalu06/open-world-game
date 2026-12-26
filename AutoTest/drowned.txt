@@ -1,0 +1,20 @@
+Drowned City 2026-12-26 18:33
+  ok: the Sunken City is built and the mission is running
+  start (0.00, 30.00, -600.00), ground 30.0, grounded True, 35 towers, overlook (0.00, 21.63, -492.00)
+  ok: you arrive on the rim, high above the water
+  screenshot sunken_overlook.png
+  screenshot sunken_inside.png
+  screenshot sunken_low.png
+  ok: reaching the overlook moves on (step 1)
+  ok: falling in the water hurts (100 -> 70, drownings 1)
+  ok: you're dragged back to the last safe ground (30.0 m)
+  on a tower at 36 m: grounded True
+  ok: landing on a tower moves on (step 2)
+  screenshot sunken_clue0.png
+  screenshot sunken_clue1.png
+  screenshot sunken_clue2.png
+  ok: all three clues found (3), back to the rim
+  ok: titans wade through the flooded streets (4/4)
+  screenshot sunken_titan.png
+  ok: getting back to the rim completes the mission
+RESULT: no problems found

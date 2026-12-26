@@ -1,0 +1,53 @@
+Expedition 2026-12-26 19:57
+  ok: the frontier is built and the expedition is running
+  start (0.00, 0.00, 26.00), ground 0.00, grounded True, step 0
+  ok: you start on the ground outside the gate
+  ok: your horse is there
+  screenshot exp_horse_idle.png
+  screenshot exp_gate.png
+  called: came 3.4 m from you in 5.9 s, top speed 11.0 m/s
+  ok: whistling brings the horse to you (3.4 m)
+  ok: V mounts the horse
+  ok: mounting completes the first objective
+  walk: gait walk, top 1.8 m/s, moved 6 m, rider 0.7 m from the horse, horse y-ground 0.00
+  ok: the horse walks (it says walk)
+  ok: you stay in the saddle
+  ok: the horse keeps to the ground
+  screenshot exp_ride_walk_follow.png
+  screenshot exp_ride_walk.png
+  trot: gait trot, top 5.3 m/s, moved 20 m, rider 0.9 m from the horse, horse y-ground 0.00
+  ok: the horse trots (it says trot)
+  ok: you stay in the saddle
+  ok: the horse keeps to the ground
+  screenshot exp_ride_trot_follow.png
+  screenshot exp_ride_trot.png
+  gallop: gait sprint, top 19.0 m/s, moved 94 m, rider 2.1 m from the horse, horse y-ground -0.01
+  ok: the horse gallops (it says sprint)
+  ok: you stay in the saddle
+  ok: the horse keeps to the ground
+  screenshot exp_ride_gallop_follow.png
+  screenshot exp_ride_gallop.png
+  ok: a flat-out gallop is fast (19.0 m/s)
+  galloping at the wall: closest 0.6 m from its face, speed now 0.0
+  ok: the horse never runs into the Ringwall
+  leap: ridden False, velocity (0.00, 3.98, 17.19) (17.6 m/s)
+  ok: leaping from the saddle carries the gallop into the air
+  ok: reaching Hollowmere starts the crate search (step 2)
+  screenshot exp_hollowmere.png
+  screenshot exp_hollowmere_close.png
+  screenshot exp_hollowmere_close2.png
+  ok: all three crates found (3), on to the outpost
+  screenshot exp_outpost.png
+  ok: standing by the brazier lights the signal fire (step 4)
+  screenshot exp_signal.png
+  screenshot exp_greenwake.png
+  screenshot exp_greenwake_in.png
+  screenshot forest_floor0.png
+  screenshot forest_floor1.png
+  screenshot forest_floor2.png
+  ok: landing on the canopy camp completes the scouting (step 5)
+  screenshot exp_haven.png
+  titans out: 5, on the ground 5
+  ok: titans roam the frontier, feet on the ground
+  ok: returning to the gate completes the expedition
+RESULT: no problems found

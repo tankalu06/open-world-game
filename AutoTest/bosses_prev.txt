@@ -1,0 +1,109 @@
+Newest boss simulation 2026-12-20 08:13 (hollowsunken)
+--- The Hollow in the Sunken City (Act 3-2)
+  ok: Rhea, the Hollow, rises in the Sunken City
+  ok: it stands on the drowned street, not the water (0.0 m)
+  screenshot hollow_sunken.png
+  ok: a perch exists near the Hollow (79 m away, 38 m up)
+    t 0 Haunt: bot at (10126, 38, -110), 96 m from it, hooks Idle/Idle, lock -, cuts 0
+    t 3 Drift: bot at (10120, 38, -114), 93 m from it, hooks Idle/Idle, lock -, cuts 0
+    t 6 Reform: bot at (10114, 30, -120), 53 m from it, hooks Idle/Idle, lock Nape, cuts 0
+    t 9 Drift: bot at (10120, 38, -114), 63 m from it, hooks Idle/Idle, lock -, cuts 1
+    t 12 Reform: bot at (10120, 37, -114), 55 m from it, hooks Idle/Idle, lock Nape, cuts 1
+    t 16 Haunt: bot at (10119, 35, -115), 54 m from it, hooks Attached/Attached, lock EyeLeft, cuts 1
+    t 19 Drift: bot at (10139, 15, -111), 33 m from it, hooks Idle/Retracting, lock -, cuts 1
+    t 22 Reform: bot at (10120, 38, -116), 64 m from it, hooks Idle/Idle, lock LegLeft, cuts 1
+    t 25 Haunt: bot at (10120, 37, -116), 59 m from it, hooks Idle/Idle, lock LegLeft, cuts 1
+    t 28 Drift: bot at (10120, 37, -117), 59 m from it, hooks Idle/Idle, lock LegLeft, cuts 1
+    t 31 Drift: bot at (10120, 37, -117), 57 m from it, hooks Idle/Idle, lock LegLeft, cuts 1
+    t 34 Reform: bot at (10120, 37, -118), 61 m from it, hooks Idle/Idle, lock LegLeft, cuts 1
+    t 37 Haunt: bot at (10120, 37, -119), 60 m from it, hooks Idle/Idle, lock LegLeft, cuts 1
+    t 40 Drift: bot at (10120, 37, -119), 60 m from it, hooks Idle/Idle, lock LegLeft, cuts 1
+    t 43 Lash: bot at (10120, 37, -120), 56 m from it, hooks Idle/Idle, lock LegLeft, cuts 1
+    t 46 Lash: bot at (10120, 37, -121), 57 m from it, hooks Idle/Idle, lock LegLeft, cuts 1
+    t 49 Reform: bot at (10120, 37, -121), 62 m from it, hooks Idle/Idle, lock LegLeft, cuts 1
+    t 52 Haunt: bot at (10120, 37, -122), 62 m from it, hooks Idle/Idle, lock LegLeft, cuts 1
+    t 55 Haunt: bot at (10120, 37, -122), 60 m from it, hooks Idle/Idle, lock LegLeft, cuts 1
+    t 58 Reform: bot at (10120, 37, -123), 58 m from it, hooks Idle/Idle, lock LegLeft, cuts 1
+    t 61 Drift: bot at (10120, 37, -124), 57 m from it, hooks Idle/Idle, lock LegLeft, cuts 1
+    t 64 Dissolve: bot at (10120, 37, -124), 58 m from it, hooks Idle/Idle, lock LegLeft, cuts 1
+    t 68 Reform: bot at (10120, 37, -125), 64 m from it, hooks Idle/Idle, lock LegLeft, cuts 1
+    t 71 Haunt: bot at (10120, 37, -126), 60 m from it, hooks Idle/Idle, lock LegLeft, cuts 1
+    t 74 Dissolve: bot at (10120, 37, -126), 60 m from it, hooks Idle/Idle, lock LegLeft, cuts 1
+    t 77 Reform: bot at (10120, 37, -127), 69 m from it, hooks Idle/Idle, lock LegLeft, cuts 1
+    t 80 Haunt: bot at (10120, 37, -127), 64 m from it, hooks Idle/Idle, lock LegLeft, cuts 1
+    t 83 Dissolve: bot at (10120, 37, -128), 59 m from it, hooks Idle/Idle, lock LegLeft, cuts 1
+    t 86 Lash: bot at (10120, 37, -129), 57 m from it, hooks Idle/Idle, lock LegLeft, cuts 1
+    t 89 Reform: bot at (10120, 37, -129), 68 m from it, hooks Idle/Idle, lock LegLeft, cuts 1
+    t 92 Haunt: bot at (10120, 37, -130), 68 m from it, hooks Idle/Idle, lock LegLeft, cuts 1
+    t 95 Haunt: bot at (10120, 37, -131), 60 m from it, hooks Idle/Idle, lock LegLeft, cuts 1
+    t 98 Reform: bot at (10120, 37, -131), 69 m from it, hooks Idle/Idle, lock LegLeft, cuts 1
+    t 101 Haunt: bot at (10120, 37, -132), 68 m from it, hooks Idle/Idle, lock LegLeft, cuts 1
+    t 104 Haunt: bot at (10120, 37, -132), 59 m from it, hooks Idle/Idle, lock LegLeft, cuts 1
+    t 107 Reform: bot at (10120, 37, -133), 59 m from it, hooks Idle/Idle, lock LegLeft, cuts 1
+    t 110 Haunt: bot at (10120, 37, -134), 59 m from it, hooks Idle/Idle, lock LegLeft, cuts 1
+    t 113 Haunt: bot at (10120, 37, -134), 59 m from it, hooks Idle/Idle, lock LegLeft, cuts 1
+    t 117 Reform: bot at (10120, 37, -135), 62 m from it, hooks Idle/Idle, lock LegLeft, cuts 1
+    t 120 Haunt: bot at (10120, 37, -136), 62 m from it, hooks Idle/Idle, lock LegLeft, cuts 1
+    t 123 Haunt: bot at (10120, 37, -136), 60 m from it, hooks Idle/Idle, lock LegLeft, cuts 1
+    t 126 Reform: bot at (10120, 37, -137), 56 m from it, hooks Idle/Idle, lock LegLeft, cuts 1
+    t 129 Drift: bot at (10120, 37, -137), 56 m from it, hooks Idle/Idle, lock LegLeft, cuts 1
+    t 132 Reform: bot at (10120, 37, -138), 60 m from it, hooks Idle/Idle, lock LegLeft, cuts 1
+    t 135 Haunt: bot at (10120, 37, -139), 60 m from it, hooks Idle/Idle, lock LegLeft, cuts 1
+    t 138 Drift: bot at (10120, 37, -139), 60 m from it, hooks Idle/Idle, lock LegLeft, cuts 1
+    t 141 Reform: bot at (10120, 37, -140), 71 m from it, hooks Idle/Idle, lock LegLeft, cuts 1
+    t 144 Haunt: bot at (10120, 37, -141), 62 m from it, hooks Idle/Idle, lock LegLeft, cuts 1
+    t 147 Drift: bot at (10120, 37, -141), 59 m from it, hooks Idle/Idle, lock LegLeft, cuts 1
+    t 150 Reform: bot at (10120, 37, -142), 60 m from it, hooks Idle/Idle, lock LegLeft, cuts 1
+    t 153 Haunt: bot at (10120, 37, -142), 59 m from it, hooks Idle/Idle, lock LegLeft, cuts 1
+    t 156 Drift: bot at (10120, 37, -143), 59 m from it, hooks Idle/Idle, lock LegLeft, cuts 1
+    t 159 Reform: bot at (10120, 37, -144), 68 m from it, hooks Idle/Idle, lock LegLeft, cuts 1
+    t 162 Haunt: bot at (10120, 37, -144), 60 m from it, hooks Idle/Idle, lock LegLeft, cuts 1
+    t 165 Drift: bot at (10120, 37, -145), 58 m from it, hooks Idle/Idle, lock LegLeft, cuts 1
+    t 168 Reform: bot at (10120, 37, -146), 68 m from it, hooks Idle/Idle, lock LegLeft, cuts 1
+    t 171 Haunt: bot at (10120, 37, -146), 61 m from it, hooks Idle/Idle, lock LegLeft, cuts 1
+    t 175 Drift: bot at (10120, 37, -147), 59 m from it, hooks Idle/Idle, lock LegLeft, cuts 1
+    t 178 Reform: bot at (10120, 37, -147), 64 m from it, hooks Idle/Idle, lock LegLeft, cuts 1
+    t 181 Haunt: bot at (10120, 37, -148), 58 m from it, hooks Idle/Idle, lock LegLeft, cuts 1
+    t 184 Drift: bot at (10120, 37, -149), 58 m from it, hooks Idle/Idle, lock LegLeft, cuts 1
+    t 187 Reform: bot at (10120, 37, -149), 58 m from it, hooks Idle/Idle, lock LegLeft, cuts 1
+    t 190 Haunt: bot at (10120, 37, -150), 58 m from it, hooks Idle/Idle, lock LegLeft, cuts 1
+    t 193 Drift: bot at (10120, 37, -151), 58 m from it, hooks Idle/Idle, lock LegLeft, cuts 1
+    t 196 Lash: bot at (10120, 37, -151), 57 m from it, hooks Idle/Idle, lock LegLeft, cuts 1
+    t 199 Lash: bot at (10120, 37, -152), 56 m from it, hooks Idle/Idle, lock LegLeft, cuts 1
+    t 202 Reform: bot at (10120, 37, -152), 59 m from it, hooks Idle/Idle, lock LegLeft, cuts 1
+    t 205 Reform: bot at (10120, 37, -153), 59 m from it, hooks Idle/Idle, lock LegLeft, cuts 1
+    t 208 Haunt: bot at (10120, 37, -154), 59 m from it, hooks Idle/Idle, lock LegLeft, cuts 1
+    t 211 Reform: bot at (10120, 37, -154), 56 m from it, hooks Idle/Idle, lock LegLeft, cuts 1
+    t 214 Drift: bot at (10120, 37, -155), 56 m from it, hooks Idle/Idle, lock LegLeft, cuts 1
+    t 217 Reform: bot at (10120, 37, -156), 59 m from it, hooks Idle/Idle, lock LegLeft, cuts 1
+    t 221 Haunt: bot at (10120, 37, -156), 59 m from it, hooks Idle/Idle, lock LegLeft, cuts 1
+    t 224 Drift: bot at (10120, 37, -157), 59 m from it, hooks Idle/Idle, lock LegLeft, cuts 1
+    t 227 Reform: bot at (10120, 37, -157), 68 m from it, hooks Idle/Idle, lock LegLeft, cuts 1
+    t 230 Haunt: bot at (10120, 37, -158), 61 m from it, hooks Idle/Idle, lock LegLeft, cuts 1
+    t 233 Drift: bot at (10120, 37, -159), 58 m from it, hooks Idle/Idle, lock LegLeft, cuts 1
+    t 236 Reform: bot at (10120, 37, -159), 70 m from it, hooks Idle/Idle, lock LegLeft, cuts 1
+    t 239 Haunt: bot at (10120, 37, -160), 63 m from it, hooks Idle/Idle, lock LegLeft, cuts 1
+    t 242 Drift: bot at (10120, 37, -161), 59 m from it, hooks Idle/Idle, lock LegLeft, cuts 1
+    t 245 Reform: bot at (10120, 37, -161), 59 m from it, hooks Idle/Idle, lock LegLeft, cuts 1
+    t 248 Haunt: bot at (10120, 37, -162), 59 m from it, hooks Idle/Idle, lock LegLeft, cuts 1
+    t 251 Dissolve: bot at (10120, 37, -162), 59 m from it, hooks Idle/Idle, lock LegLeft, cuts 1
+    t 254 Reform: bot at (10120, 37, -163), 59 m from it, hooks Idle/Idle, lock LegLeft, cuts 1
+    t 257 Haunt: bot at (10120, 37, -164), 59 m from it, hooks Idle/Idle, lock LegLeft, cuts 1
+    t 260 Dissolve: bot at (10120, 37, -164), 59 m from it, hooks Idle/Idle, lock LegLeft, cuts 1
+    t 263 Reform: bot at (10120, 37, -165), 59 m from it, hooks Idle/Idle, lock LegLeft, cuts 1
+    t 266 Haunt: bot at (10120, 37, -166), 59 m from it, hooks Idle/Idle, lock LegLeft, cuts 1
+    t 269 Dissolve: bot at (10120, 37, -166), 59 m from it, hooks Idle/Idle, lock LegLeft, cuts 1
+    t 272 Lash: bot at (10120, 37, -167), 56 m from it, hooks Idle/Idle, lock LegLeft, cuts 1
+    t 275 Reform: bot at (10120, 37, -167), 56 m from it, hooks Idle/Idle, lock LegLeft, cuts 1
+    t 279 Drift: bot at (10120, 37, -168), 56 m from it, hooks Idle/Idle, lock LegLeft, cuts 1
+    t 282 Reform: bot at (10120, 37, -169), 69 m from it, hooks Idle/Idle, lock LegLeft, cuts 1
+    t 285 Haunt: bot at (10120, 37, -169), 59 m from it, hooks Idle/Idle, lock LegLeft, cuts 1
+    t 288 Drift: bot at (10120, 37, -170), 58 m from it, hooks Idle/Idle, lock LegLeft, cuts 1
+    t 291 Drift: bot at (10120, 37, -171), 56 m from it, hooks Idle/Idle, lock LegLeft, cuts 1
+    t 294 Lash: bot at (10120, 37, -171), 57 m from it, hooks Idle/Idle, lock LegLeft, cuts 1
+    t 297 Lash: bot at (10120, 37, -172), 56 m from it, hooks Idle/Idle, lock LegLeft, cuts 1
+    t 300 Reform: bot at (10120, 37, -172), 59 m from it, hooks Idle/Idle, lock LegLeft, cuts 1
+  42 dissolves, 42 reforms, 42 windows, 1 used, 6 strikes, 0 lashes hit the bot, 3 hits taken, 0 blade swaps, 3 deaths, 300 s
+  FAIL: the bot catches The Hollow as it reforms (300 s)
+  FAIL: boss mission won
+RESULT: 2 problem(s) found

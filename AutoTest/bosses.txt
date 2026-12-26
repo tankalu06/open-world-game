@@ -1,0 +1,20 @@
+Newest boss simulation 2026-12-26 19:27 (lantern)
+--- The Lantern: the bot hides from the flares and strikes from behind while it's dark
+  ok: a perch exists near the Lantern (25 m away, 21 m up)
+    t 0 Stalk: bot at (25, 21, -106) (25 m, behind -0.17), exposed False, hooks Idle/Idle, goal none, lock -, cuts 0
+    t 3 Stalk: bot at (30, 19, -100) (23 m, in front 1.00), exposed True, hooks Idle/Idle, goal none, lock ArmLeft, cuts 0
+    t 5 Charge: bot at (37, 19, -102) (19 m, in front 1.00), exposed True, hooks Attached/Attached, goal (34, 18, -104), lock ArmRight, cuts 0
+    t 11 Recharge: bot at (21, 18, -113) (5 m, in front 0.52), exposed True, hooks Idle/Idle, goal none, lock Nape, cuts 0
+    t 13 Stalk: bot at (35, 19, -89) (25 m, in front 0.57), exposed True, hooks Idle/Idle, goal none, lock ArmLeft, cuts 1
+    t 16 Charge: bot at (34, 13, -75) (29 m, in front 1.00), exposed True, hooks Attached/Attached, goal (25, 9, -73), lock -, cuts 1
+    t 22 Recharge: bot at (28, 15, -93) (11 m, in front 1.00), exposed True, hooks Idle/Idle, goal none, lock Nape, cuts 1
+    t 24 Stalk: bot at (40, 18, -82) (20 m, in front 1.00), exposed True, hooks Idle/Idle, goal none, lock ArmRight, cuts 2
+    t 27 Charge: bot at (47, 13, -105) (17 m, in front 1.00), exposed True, hooks Attached/Attached, goal (47, 13, -104), lock -, cuts 2
+    t 33 Stalk: bot at (31, 18, -109) (13 m, in front 1.00), exposed True, hooks Idle/Idle, goal none, lock Nape, cuts 2
+    t 35 Charge: bot at (30, 18, -106) (9 m, in front 1.00), exposed True, hooks Idle/Idle, goal none, lock LegLeft, cuts 2
+    t 38 Recharge: bot at (14, 3, -121) (31 m, in front 1.00), exposed False, hooks Idle/Idle, goal none, lock Nape, cuts 2
+  4 flares, 3 stunned the bot, 4 dives into cover, 0 flanking runs, 4 dark windows, 2 used, 4 strikes, 0 blade swaps, 0 deaths, 6 re-perches, 40 s
+  ok: the bot beats The Lantern from behind (40 s)
+  ok: hiding works: not every flare caught the bot (3/4)
+  ok: boss mission won
+RESULT: no problems found

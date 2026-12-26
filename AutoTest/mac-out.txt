@@ -1,0 +1,14 @@
+07:34:33  running mac.sh
+** BUILD SUCCEEDED **
+installed
+container /Users/ashanthikalutota/Library/Developer/CoreSimulator/Devices/934AF200-C218-4FB0-ADA5-73A141D2FA22/data/Containers/Data/Application/73C03404-8709-4B0E-B663-4873ABE350A6
+10_expedition.jpg
+11_gallop.jpg
+1_menu.jpg
+2_play.jpg
+3_run.jpg
+log.txt
+console lines:      499
+(exit 0)
+
+MAC DONE 07:37:00

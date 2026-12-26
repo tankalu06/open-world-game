@@ -1,0 +1,2494 @@
+2026-12-16 14:23:25  watcher loaded (compiling=False, playing=False)
+2026-12-16 14:23:28  watcher loaded (compiling=False, playing=False)
+2026-12-16 14:23:28  watcher loaded (compiling=False, playing=False)
+2026-12-16 14:23:29  watcher loaded (compiling=False, playing=False)
+2026-12-16 14:23:31  watcher loaded (compiling=False, playing=False)
+2026-12-16 14:23:31  watcher loaded (compiling=False, playing=False)
+2026-12-16 14:24:01  status: playing=True, paused=False
+2026-12-16 14:27:48  started newest boss simulation
+2026-12-16 14:27:50  watcher loaded (compiling=False, playing=False)
+2026-12-16 14:27:53  watcher loaded (compiling=False, playing=False)
+2026-12-16 14:27:53  watcher loaded (compiling=False, playing=False)
+2026-12-16 14:28:00  'newest' ignored: already in play mode
+2026-12-16 14:34:40  stopped play mode
+2026-12-16 14:34:49  refreshed
+2026-12-16 14:34:56  watcher loaded (compiling=False, playing=False)
+2026-12-16 14:34:58  watcher loaded (compiling=False, playing=False)
+2026-12-16 14:34:58  watcher loaded (compiling=False, playing=False)
+2026-12-16 14:35:17  started newest boss simulation
+2026-12-16 14:35:19  watcher loaded (compiling=False, playing=False)
+2026-12-16 14:35:22  watcher loaded (compiling=False, playing=False)
+2026-12-16 14:35:22  watcher loaded (compiling=False, playing=False)
+2026-12-16 14:38:29  stopped play mode
+2026-12-16 14:38:37  refreshed
+2026-12-16 14:38:44  watcher loaded (compiling=False, playing=False)
+2026-12-16 14:38:47  watcher loaded (compiling=False, playing=False)
+2026-12-16 14:38:47  watcher loaded (compiling=False, playing=False)
+2026-12-16 14:38:57  started newest boss simulation
+2026-12-16 14:38:59  watcher loaded (compiling=False, playing=False)
+2026-12-16 14:39:02  watcher loaded (compiling=False, playing=False)
+2026-12-16 14:42:38  stopped play mode
+2026-12-16 14:42:45  refreshed
+2026-12-16 14:42:50  watcher loaded (compiling=False, playing=False)
+2026-12-16 14:42:52  watcher loaded (compiling=False, playing=False)
+2026-12-16 14:42:52  watcher loaded (compiling=False, playing=False)
+2026-12-16 14:43:07  started newest boss simulation
+2026-12-16 14:43:09  watcher loaded (compiling=False, playing=False)
+2026-12-16 14:43:12  watcher loaded (compiling=False, playing=False)
+2026-12-16 14:46:10  stopped play mode
+2026-12-16 14:46:18  refreshed
+2026-12-16 14:46:22  watcher loaded (compiling=False, playing=False)
+2026-12-16 14:46:24  watcher loaded (compiling=False, playing=False)
+2026-12-16 14:46:24  watcher loaded (compiling=False, playing=False)
+2026-12-16 14:46:40  started newest boss simulation
+2026-12-16 14:46:42  watcher loaded (compiling=False, playing=False)
+2026-12-16 14:46:45  watcher loaded (compiling=False, playing=False)
+2026-12-16 14:46:45  watcher loaded (compiling=False, playing=False)
+2026-12-16 14:49:52  stopped play mode
+2026-12-16 14:50:01  refreshed
+2026-12-16 14:50:05  watcher loaded (compiling=False, playing=False)
+2026-12-16 14:50:08  watcher loaded (compiling=False, playing=False)
+2026-12-16 14:50:08  watcher loaded (compiling=False, playing=False)
+2026-12-16 14:50:23  started newest boss simulation
+2026-12-16 14:50:25  watcher loaded (compiling=False, playing=False)
+2026-12-16 14:50:27  watcher loaded (compiling=False, playing=False)
+2026-12-16 14:50:27  watcher loaded (compiling=False, playing=False)
+2026-12-16 14:53:49  stopped play mode
+2026-12-16 14:53:58  refreshed
+2026-12-16 14:54:03  watcher loaded (compiling=False, playing=False)
+2026-12-16 14:54:05  watcher loaded (compiling=False, playing=False)
+2026-12-16 14:54:05  watcher loaded (compiling=False, playing=False)
+2026-12-16 14:54:20  started newest boss simulation
+2026-12-16 14:54:21  watcher loaded (compiling=False, playing=False)
+2026-12-16 14:54:24  watcher loaded (compiling=False, playing=False)
+2026-12-16 14:57:22  stopped play mode
+2026-12-16 14:57:30  refreshed
+2026-12-16 14:57:35  watcher loaded (compiling=False, playing=False)
+2026-12-16 14:57:37  watcher loaded (compiling=False, playing=False)
+2026-12-16 14:57:37  watcher loaded (compiling=False, playing=False)
+2026-12-16 14:57:51  started newest boss simulation
+2026-12-16 14:57:53  watcher loaded (compiling=False, playing=False)
+2026-12-16 14:57:56  watcher loaded (compiling=False, playing=False)
+2026-12-16 14:57:56  watcher loaded (compiling=False, playing=False)
+2026-12-16 14:59:27  stopped play mode
+2026-12-16 14:59:36  refreshed
+2026-12-16 14:59:40  watcher loaded (compiling=False, playing=False)
+2026-12-16 14:59:43  watcher loaded (compiling=False, playing=False)
+2026-12-16 14:59:43  watcher loaded (compiling=False, playing=False)
+2026-12-16 14:59:57  started newest boss simulation
+2026-12-16 14:59:59  watcher loaded (compiling=False, playing=False)
+2026-12-16 15:00:01  watcher loaded (compiling=False, playing=False)
+2026-12-16 15:00:01  watcher loaded (compiling=False, playing=False)
+2026-12-16 15:02:41  stopped play mode
+2026-12-16 15:02:50  refreshed
+2026-12-16 15:02:55  watcher loaded (compiling=False, playing=False)
+2026-12-16 15:03:00  watcher loaded (compiling=False, playing=False)
+2026-12-16 15:03:00  watcher loaded (compiling=False, playing=False)
+2026-12-16 15:03:11  started newest boss simulation
+2026-12-16 15:03:13  watcher loaded (compiling=False, playing=False)
+2026-12-16 15:03:16  watcher loaded (compiling=False, playing=False)
+2026-12-16 15:03:16  watcher loaded (compiling=False, playing=False)
+2026-12-16 15:06:26  stopped play mode
+2026-12-16 15:06:35  refreshed
+2026-12-16 15:06:39  watcher loaded (compiling=False, playing=False)
+2026-12-16 15:06:42  watcher loaded (compiling=False, playing=False)
+2026-12-16 15:06:57  started newest boss simulation
+2026-12-16 15:06:59  watcher loaded (compiling=False, playing=False)
+2026-12-16 15:07:02  watcher loaded (compiling=False, playing=False)
+2026-12-16 15:07:02  watcher loaded (compiling=False, playing=False)
+2026-12-16 15:15:53  watcher loaded (compiling=False, playing=False)
+2026-12-16 15:15:56  refreshed
+2026-12-16 15:15:56  watcher loaded (compiling=False, playing=False)
+2026-12-16 15:15:56  watcher loaded (compiling=False, playing=False)
+2026-12-16 15:16:17  started newest boss simulation
+2026-12-16 15:16:19  watcher loaded (compiling=False, playing=False)
+2026-12-16 15:16:21  watcher loaded (compiling=False, playing=False)
+2026-12-16 15:16:21  watcher loaded (compiling=False, playing=False)
+2026-12-16 15:24:56  stopped play mode
+2026-12-16 15:25:05  refreshed
+2026-12-16 15:25:09  watcher loaded (compiling=False, playing=False)
+2026-12-16 15:25:14  watcher loaded (compiling=False, playing=False)
+2026-12-16 15:25:26  started newest boss simulation
+2026-12-16 15:25:29  watcher loaded (compiling=False, playing=False)
+2026-12-16 15:25:36  watcher loaded (compiling=False, playing=False)
+2026-12-16 15:25:36  watcher loaded (compiling=False, playing=False)
+2026-12-16 15:34:17  stopped play mode
+2026-12-16 15:34:25  refreshed
+2026-12-16 15:34:30  watcher loaded (compiling=False, playing=False)
+2026-12-16 15:34:32  watcher loaded (compiling=False, playing=False)
+2026-12-16 15:34:32  watcher loaded (compiling=False, playing=False)
+2026-12-16 15:34:47  started newest boss simulation
+2026-12-16 15:34:49  watcher loaded (compiling=False, playing=False)
+2026-12-16 15:34:51  watcher loaded (compiling=False, playing=False)
+2026-12-16 15:34:51  watcher loaded (compiling=False, playing=False)
+2026-12-16 15:37:59  stopped play mode
+2026-12-16 15:38:07  refreshed
+2026-12-16 15:38:12  watcher loaded (compiling=False, playing=False)
+2026-12-16 15:38:14  watcher loaded (compiling=False, playing=False)
+2026-12-16 15:38:14  watcher loaded (compiling=False, playing=False)
+2026-12-16 15:38:29  started newest boss simulation
+2026-12-16 15:38:31  watcher loaded (compiling=False, playing=False)
+2026-12-16 15:38:33  watcher loaded (compiling=False, playing=False)
+2026-12-16 15:49:08  refreshed
+2026-12-16 15:49:13  watcher loaded (compiling=False, playing=False)
+2026-12-16 15:49:16  watcher loaded (compiling=False, playing=False)
+2026-12-16 15:49:29  started newest boss simulation
+2026-12-16 15:49:31  watcher loaded (compiling=False, playing=False)
+2026-12-16 15:49:34  watcher loaded (compiling=False, playing=False)
+2026-12-16 15:55:31  stopped play mode
+2026-12-16 15:55:39  refreshed
+2026-12-16 15:55:43  watcher loaded (compiling=False, playing=False)
+2026-12-16 15:55:46  watcher loaded (compiling=False, playing=False)
+2026-12-16 15:56:01  started newest boss simulation
+2026-12-16 15:56:03  watcher loaded (compiling=False, playing=False)
+2026-12-16 15:56:05  watcher loaded (compiling=False, playing=False)
+2026-12-16 15:56:05  watcher loaded (compiling=False, playing=False)
+2026-12-16 16:00:30  stopped play mode
+2026-12-16 16:00:38  refreshed
+2026-12-16 16:00:42  watcher loaded (compiling=False, playing=False)
+2026-12-16 16:00:44  watcher loaded (compiling=False, playing=False)
+2026-12-16 16:00:44  watcher loaded (compiling=False, playing=False)
+2026-12-16 16:00:59  started newest boss simulation
+2026-12-16 16:01:01  watcher loaded (compiling=False, playing=False)
+2026-12-16 16:01:04  watcher loaded (compiling=False, playing=False)
+2026-12-16 16:07:44  stopped play mode
+2026-12-16 16:07:52  refreshed
+2026-12-16 16:07:57  watcher loaded (compiling=False, playing=False)
+2026-12-16 16:07:59  watcher loaded (compiling=False, playing=False)
+2026-12-16 16:07:59  watcher loaded (compiling=False, playing=False)
+2026-12-16 16:08:15  started newest boss simulation
+2026-12-16 16:08:17  watcher loaded (compiling=False, playing=False)
+2026-12-16 16:08:19  watcher loaded (compiling=False, playing=False)
+2026-12-16 16:14:16  stopped play mode
+2026-12-16 16:14:24  refreshed
+2026-12-16 16:14:28  watcher loaded (compiling=False, playing=False)
+2026-12-16 16:14:31  watcher loaded (compiling=False, playing=False)
+2026-12-16 16:14:46  started newest boss simulation
+2026-12-16 16:14:48  watcher loaded (compiling=False, playing=False)
+2026-12-16 16:14:51  watcher loaded (compiling=False, playing=False)
+2026-12-16 16:21:45  refreshed
+2026-12-16 16:21:50  watcher loaded (compiling=False, playing=False)
+2026-12-16 16:21:52  watcher loaded (compiling=False, playing=False)
+2026-12-16 16:21:52  watcher loaded (compiling=False, playing=False)
+2026-12-16 16:22:06  started mission tests
+2026-12-16 16:22:08  watcher loaded (compiling=False, playing=False)
+2026-12-16 16:22:11  watcher loaded (compiling=False, playing=False)
+2026-12-16 16:22:11  watcher loaded (compiling=False, playing=False)
+2026-12-16 16:26:33  started gameplay simulation
+2026-12-16 16:26:36  watcher loaded (compiling=False, playing=False)
+2026-12-16 16:26:38  watcher loaded (compiling=False, playing=False)
+2026-12-16 16:26:38  watcher loaded (compiling=False, playing=False)
+2026-12-16 16:51:57  stopped play mode
+2026-12-16 16:52:06  refreshed
+2026-12-16 16:52:13  watcher loaded (compiling=False, playing=False)
+2026-12-16 16:52:16  watcher loaded (compiling=False, playing=False)
+2026-12-16 16:52:27  started newest boss simulation
+2026-12-16 16:52:30  watcher loaded (compiling=False, playing=False)
+2026-12-16 16:52:32  watcher loaded (compiling=False, playing=False)
+2026-12-16 16:52:32  watcher loaded (compiling=False, playing=False)
+2026-12-16 16:53:33  started newest boss simulation
+2026-12-16 16:53:36  watcher loaded (compiling=False, playing=False)
+2026-12-16 16:53:38  watcher loaded (compiling=False, playing=False)
+2026-12-16 16:59:10  stopped play mode
+2026-12-16 16:59:18  refreshed
+2026-12-16 16:59:23  watcher loaded (compiling=False, playing=False)
+2026-12-16 16:59:25  watcher loaded (compiling=False, playing=False)
+2026-12-16 16:59:40  started newest boss simulation
+2026-12-16 16:59:42  watcher loaded (compiling=False, playing=False)
+2026-12-16 16:59:44  watcher loaded (compiling=False, playing=False)
+2026-12-16 17:05:35  stopped play mode
+2026-12-16 17:05:44  refreshed
+2026-12-16 17:05:48  watcher loaded (compiling=False, playing=False)
+2026-12-16 17:05:51  watcher loaded (compiling=False, playing=False)
+2026-12-16 17:06:05  started newest boss simulation
+2026-12-16 17:06:07  watcher loaded (compiling=False, playing=False)
+2026-12-16 17:06:09  watcher loaded (compiling=False, playing=False)
+2026-12-16 17:06:09  watcher loaded (compiling=False, playing=False)
+2026-12-16 17:09:25  stopped play mode
+2026-12-16 17:09:34  refreshed
+2026-12-16 17:09:38  watcher loaded (compiling=False, playing=False)
+2026-12-16 17:09:40  watcher loaded (compiling=False, playing=False)
+2026-12-16 17:09:40  watcher loaded (compiling=False, playing=False)
+2026-12-16 17:09:56  started newest boss simulation
+2026-12-16 17:09:58  watcher loaded (compiling=False, playing=False)
+2026-12-16 17:10:01  watcher loaded (compiling=False, playing=False)
+2026-12-16 17:10:28  stopped play mode
+2026-12-16 17:10:36  refreshed
+2026-12-16 17:10:40  watcher loaded (compiling=False, playing=False)
+2026-12-16 17:10:43  watcher loaded (compiling=False, playing=False)
+2026-12-16 17:10:43  watcher loaded (compiling=False, playing=False)
+2026-12-16 17:10:59  started newest boss simulation
+2026-12-16 17:11:01  watcher loaded (compiling=False, playing=False)
+2026-12-16 17:11:04  watcher loaded (compiling=False, playing=False)
+2026-12-16 17:14:06  stopped play mode
+2026-12-16 17:14:15  refreshed
+2026-12-16 17:14:19  watcher loaded (compiling=False, playing=False)
+2026-12-16 17:14:21  watcher loaded (compiling=False, playing=False)
+2026-12-16 17:14:21  watcher loaded (compiling=False, playing=False)
+2026-12-16 17:14:36  started newest boss simulation
+2026-12-16 17:14:38  watcher loaded (compiling=False, playing=False)
+2026-12-16 17:14:40  watcher loaded (compiling=False, playing=False)
+2026-12-16 17:14:40  watcher loaded (compiling=False, playing=False)
+2026-12-16 17:20:33  status: playing=False, paused=False
+2026-12-16 17:20:39  started mission tests
+2026-12-16 17:20:46  watcher loaded (compiling=False, playing=False)
+2026-12-16 17:20:50  watcher loaded (compiling=False, playing=False)
+2026-12-16 17:20:50  watcher loaded (compiling=False, playing=False)
+2026-12-16 17:25:15  started gameplay simulation
+2026-12-16 17:25:17  watcher loaded (compiling=False, playing=False)
+2026-12-16 17:25:20  watcher loaded (compiling=False, playing=False)
+2026-12-16 17:43:21  refreshed
+2026-12-16 17:43:27  watcher loaded (compiling=False, playing=False)
+2026-12-16 17:43:30  watcher loaded (compiling=False, playing=False)
+2026-12-16 17:43:43  started newest boss simulation
+2026-12-16 17:43:45  watcher loaded (compiling=False, playing=False)
+2026-12-16 17:43:48  watcher loaded (compiling=False, playing=False)
+2026-12-16 17:43:48  watcher loaded (compiling=False, playing=False)
+2026-12-16 17:45:50  started gameplay simulation
+2026-12-16 17:45:53  watcher loaded (compiling=False, playing=False)
+2026-12-16 17:45:56  watcher loaded (compiling=False, playing=False)
+2026-12-16 17:45:56  watcher loaded (compiling=False, playing=False)
+2026-12-16 17:55:38  refreshed
+2026-12-16 17:55:45  watcher loaded (compiling=False, playing=False)
+2026-12-16 17:55:47  watcher loaded (compiling=False, playing=False)
+2026-12-16 17:55:47  watcher loaded (compiling=False, playing=False)
+2026-12-16 17:56:00  started world auto-test
+2026-12-16 17:56:02  watcher loaded (compiling=False, playing=False)
+2026-12-16 17:56:04  watcher loaded (compiling=False, playing=False)
+2026-12-16 17:56:04  watcher loaded (compiling=False, playing=False)
+2026-12-16 17:59:12  'world' ignored: already in play mode
+2026-12-16 17:59:36  saved scene and assets
+2026-12-16 18:34:13  watcher loaded (compiling=False, playing=False)
+2026-12-16 18:34:20  watcher loaded (compiling=False, playing=False)
+2026-12-16 18:34:22  watcher loaded (compiling=False, playing=False)
+2026-12-16 18:34:23  watcher loaded (compiling=False, playing=False)
+2026-12-16 18:39:24  watcher loaded (compiling=False, playing=True)
+2026-12-16 18:39:25  watcher loaded (compiling=False, playing=False)
+2026-12-16 18:41:30  refreshed
+2026-12-16 18:41:33  watcher loaded (compiling=False, playing=True)
+2026-12-16 18:41:35  watcher loaded (compiling=False, playing=False)
+2026-12-16 18:41:35  watcher loaded (compiling=False, playing=False)
+2026-12-16 18:42:54  refreshed
+2026-12-16 18:42:57  watcher loaded (compiling=False, playing=True)
+2026-12-16 18:42:58  watcher loaded (compiling=False, playing=False)
+2026-12-16 18:42:58  watcher loaded (compiling=False, playing=False)
+2026-12-16 18:43:19  'walls' ignored: already in play mode
+2026-12-16 18:44:57  status: playing=True, paused=False
+2026-12-16 18:45:07  status: playing=True, paused=False
+2026-12-16 18:45:17  status: playing=True, paused=False
+2026-12-16 18:45:27  status: playing=True, paused=False
+2026-12-16 18:45:36  status: playing=True, paused=False
+2026-12-16 18:45:47  status: playing=True, paused=False
+2026-12-16 18:45:56  status: playing=True, paused=False
+2026-12-16 18:46:07  status: playing=True, paused=False
+2026-12-16 18:46:17  status: playing=True, paused=False
+2026-12-16 18:46:27  status: playing=True, paused=False
+2026-12-16 18:46:37  status: playing=True, paused=False
+2026-12-16 18:46:47  status: playing=True, paused=False
+2026-12-16 18:46:57  status: playing=True, paused=False
+2026-12-16 18:47:07  status: playing=True, paused=False
+2026-12-16 18:47:17  status: playing=True, paused=False
+2026-12-16 18:47:27  status: playing=True, paused=False
+2026-12-16 18:47:38  status: playing=True, paused=False
+2026-12-16 18:48:02  status: playing=True, paused=False
+2026-12-16 18:48:12  status: playing=True, paused=False
+2026-12-16 18:48:22  status: playing=True, paused=False
+2026-12-16 18:48:32  status: playing=True, paused=False
+2026-12-16 18:48:42  status: playing=True, paused=False
+2026-12-16 18:48:52  status: playing=True, paused=False
+2026-12-16 18:49:02  status: playing=True, paused=False
+2026-12-16 18:49:12  status: playing=True, paused=False
+2026-12-16 18:49:22  status: playing=True, paused=False
+2026-12-16 18:49:32  status: playing=True, paused=False
+2026-12-16 18:49:42  status: playing=True, paused=False
+2026-12-16 18:49:52  status: playing=True, paused=False
+2026-12-16 18:50:02  status: playing=True, paused=False
+2026-12-16 18:50:12  status: playing=True, paused=False
+2026-12-16 18:50:22  status: playing=True, paused=False
+2026-12-16 18:50:32  status: playing=True, paused=False
+2026-12-16 19:00:30  status: playing=True, paused=False
+2026-12-16 19:00:46  stopped play mode
+2026-12-16 19:01:01  status: playing=False, paused=False
+2026-12-16 19:01:16  refreshed
+2026-12-16 19:01:19  watcher loaded (compiling=False, playing=False)
+2026-12-16 19:01:20  watcher loaded (compiling=False, playing=False)
+2026-12-16 19:01:20  watcher loaded (compiling=False, playing=False)
+2026-12-16 19:01:43  started wall and rubble test
+2026-12-16 19:01:44  watcher loaded (compiling=False, playing=False)
+2026-12-16 19:01:45  watcher loaded (compiling=False, playing=False)
+2026-12-16 19:01:45  watcher loaded (compiling=False, playing=False)
+2026-12-16 19:03:34  refreshed
+2026-12-16 19:03:47  watcher loaded (compiling=False, playing=False)
+2026-12-16 19:03:50  watcher loaded (compiling=False, playing=False)
+2026-12-16 19:03:50  watcher loaded (compiling=False, playing=False)
+2026-12-16 19:03:58  started wall and rubble test
+2026-12-16 19:04:00  watcher loaded (compiling=False, playing=False)
+2026-12-16 19:04:01  watcher loaded (compiling=False, playing=False)
+2026-12-16 19:04:01  watcher loaded (compiling=False, playing=False)
+2026-12-16 19:06:04  refreshed
+2026-12-16 19:06:07  watcher loaded (compiling=False, playing=False)
+2026-12-16 19:06:08  watcher loaded (compiling=False, playing=False)
+2026-12-16 19:06:29  started menu screenshots
+2026-12-16 19:06:30  watcher loaded (compiling=False, playing=False)
+2026-12-16 19:06:31  watcher loaded (compiling=False, playing=False)
+2026-12-16 19:06:31  watcher loaded (compiling=False, playing=False)
+2026-12-16 19:07:20  refreshed
+2026-12-16 19:07:23  watcher loaded (compiling=False, playing=False)
+2026-12-16 19:07:24  watcher loaded (compiling=False, playing=False)
+2026-12-16 19:07:24  watcher loaded (compiling=False, playing=False)
+2026-12-16 19:07:44  started menu screenshots
+2026-12-16 19:07:46  watcher loaded (compiling=False, playing=False)
+2026-12-16 19:07:47  watcher loaded (compiling=False, playing=False)
+2026-12-16 19:08:19  saved scene and assets
+2026-12-16 19:21:56  watcher loaded (compiling=False, playing=False)
+2026-12-16 19:22:14  watcher loaded (compiling=False, playing=False)
+2026-12-16 19:22:38  watcher loaded (compiling=False, playing=False)
+2026-12-16 19:22:41  watcher loaded (compiling=False, playing=False)
+2026-12-16 19:22:41  watcher loaded (compiling=False, playing=False)
+2026-12-16 19:30:35  refreshed
+2026-12-16 19:34:28  refreshed
+2026-12-16 19:34:37  watcher loaded (compiling=False, playing=False)
+2026-12-16 19:34:39  watcher loaded (compiling=False, playing=False)
+2026-12-16 19:34:39  watcher loaded (compiling=False, playing=False)
+2026-12-16 19:35:03  started character shots
+2026-12-16 19:35:05  watcher loaded (compiling=False, playing=False)
+2026-12-16 19:35:07  watcher loaded (compiling=False, playing=False)
+2026-12-16 19:36:32  started character shots
+2026-12-16 19:36:38  watcher loaded (compiling=False, playing=False)
+2026-12-16 19:36:44  watcher loaded (compiling=False, playing=False)
+2026-12-16 19:36:44  watcher loaded (compiling=False, playing=False)
+2026-12-16 19:38:57  refreshed
+2026-12-16 19:39:01  watcher loaded (compiling=False, playing=False)
+2026-12-16 19:39:04  watcher loaded (compiling=False, playing=False)
+2026-12-16 19:39:27  started character shots
+2026-12-16 19:39:29  watcher loaded (compiling=False, playing=False)
+2026-12-16 19:39:31  watcher loaded (compiling=False, playing=False)
+2026-12-16 19:39:31  watcher loaded (compiling=False, playing=False)
+2026-12-16 19:40:44  refreshed
+2026-12-16 19:40:49  watcher loaded (compiling=False, playing=False)
+2026-12-16 19:40:52  watcher loaded (compiling=False, playing=False)
+2026-12-16 19:40:52  watcher loaded (compiling=False, playing=False)
+2026-12-16 19:41:14  started character shots
+2026-12-16 19:41:16  watcher loaded (compiling=False, playing=False)
+2026-12-16 19:41:18  watcher loaded (compiling=False, playing=False)
+2026-12-16 19:41:18  watcher loaded (compiling=False, playing=False)
+2026-12-16 19:42:17  started mission tests
+2026-12-16 19:42:19  watcher loaded (compiling=False, playing=False)
+2026-12-16 19:42:22  watcher loaded (compiling=False, playing=False)
+2026-12-16 19:42:22  watcher loaded (compiling=False, playing=False)
+2026-12-16 19:46:45  started wall and rubble test
+2026-12-16 19:46:47  watcher loaded (compiling=False, playing=False)
+2026-12-16 19:46:50  watcher loaded (compiling=False, playing=False)
+2026-12-16 19:46:50  watcher loaded (compiling=False, playing=False)
+2026-12-16 19:48:34  saved scene and assets
+2026-12-16 19:50:34  refreshed
+2026-12-16 19:50:38  watcher loaded (compiling=False, playing=False)
+2026-12-16 19:50:41  watcher loaded (compiling=False, playing=False)
+2026-12-16 19:50:41  watcher loaded (compiling=False, playing=False)
+2026-12-16 19:51:05  started character shots
+2026-12-16 19:51:07  watcher loaded (compiling=False, playing=False)
+2026-12-16 19:51:09  watcher loaded (compiling=False, playing=False)
+2026-12-16 19:52:54  refreshed
+2026-12-16 19:52:58  watcher loaded (compiling=False, playing=False)
+2026-12-16 19:53:01  watcher loaded (compiling=False, playing=False)
+2026-12-16 19:53:01  watcher loaded (compiling=False, playing=False)
+2026-12-16 19:53:23  started character shots
+2026-12-16 19:53:26  watcher loaded (compiling=False, playing=False)
+2026-12-16 19:53:28  watcher loaded (compiling=False, playing=False)
+2026-12-16 19:53:28  watcher loaded (compiling=False, playing=False)
+2026-12-16 19:56:27  refreshed
+2026-12-16 19:56:33  watcher loaded (compiling=False, playing=False)
+2026-12-16 19:56:36  watcher loaded (compiling=False, playing=False)
+2026-12-16 19:56:36  watcher loaded (compiling=False, playing=False)
+2026-12-16 19:56:58  started gear tricks test
+2026-12-16 19:57:00  watcher loaded (compiling=False, playing=False)
+2026-12-16 19:57:03  watcher loaded (compiling=False, playing=False)
+2026-12-16 19:57:03  watcher loaded (compiling=False, playing=False)
+2026-12-16 19:58:09  refreshed
+2026-12-16 19:58:13  watcher loaded (compiling=False, playing=False)
+2026-12-16 19:58:16  watcher loaded (compiling=False, playing=False)
+2026-12-16 19:58:16  watcher loaded (compiling=False, playing=False)
+2026-12-16 19:58:39  started gear tricks test
+2026-12-16 19:58:41  watcher loaded (compiling=False, playing=False)
+2026-12-16 19:58:44  watcher loaded (compiling=False, playing=False)
+2026-12-16 19:58:44  watcher loaded (compiling=False, playing=False)
+2026-12-16 20:00:00  refreshed
+2026-12-16 20:00:04  watcher loaded (compiling=False, playing=False)
+2026-12-16 20:00:07  watcher loaded (compiling=False, playing=False)
+2026-12-16 20:00:07  watcher loaded (compiling=False, playing=False)
+2026-12-16 20:00:30  started gear tricks test
+2026-12-16 20:00:32  watcher loaded (compiling=False, playing=False)
+2026-12-16 20:00:35  watcher loaded (compiling=False, playing=False)
+2026-12-16 20:00:35  watcher loaded (compiling=False, playing=False)
+2026-12-16 20:01:44  started mission tests
+2026-12-16 20:01:46  watcher loaded (compiling=False, playing=False)
+2026-12-16 20:01:49  watcher loaded (compiling=False, playing=False)
+2026-12-16 20:01:49  watcher loaded (compiling=False, playing=False)
+2026-12-16 20:06:03  started gameplay simulation
+2026-12-16 20:06:05  watcher loaded (compiling=False, playing=False)
+2026-12-16 20:06:08  watcher loaded (compiling=False, playing=False)
+2026-12-16 20:06:08  watcher loaded (compiling=False, playing=False)
+2026-12-16 20:16:31  saved scene and assets
+2026-12-16 20:19:03  watcher loaded (compiling=False, playing=False)
+2026-12-16 20:19:05  watcher loaded (compiling=False, playing=False)
+2026-12-16 20:19:05  watcher loaded (compiling=False, playing=False)
+2026-12-16 20:23:05  'refresh' ignored: already in play mode
+2026-12-16 20:23:36  'charshots' ignored: already in play mode
+2026-12-16 20:24:34  'refresh' ignored: already in play mode
+2026-12-16 20:25:05  'charshots' ignored: already in play mode
+2026-12-16 20:25:57  status: playing=True, paused=False
+2026-12-16 20:26:09  status: playing=True, paused=False
+2026-12-16 20:26:19  status: playing=True, paused=False
+2026-12-16 20:26:29  status: playing=True, paused=False
+2026-12-16 20:26:38  status: playing=True, paused=False
+2026-12-16 20:26:49  status: playing=True, paused=False
+2026-12-16 20:26:59  status: playing=True, paused=False
+2026-12-16 20:27:09  status: playing=True, paused=False
+2026-12-16 20:27:19  status: playing=True, paused=False
+2026-12-16 20:27:28  status: playing=True, paused=False
+2026-12-16 20:27:39  status: playing=True, paused=False
+2026-12-16 20:27:49  status: playing=True, paused=False
+2026-12-16 20:27:59  status: playing=True, paused=False
+2026-12-16 20:28:08  status: playing=True, paused=False
+2026-12-16 20:28:19  status: playing=True, paused=False
+2026-12-16 20:28:29  status: playing=True, paused=False
+2026-12-16 20:28:39  status: playing=True, paused=False
+2026-12-16 20:28:51  status: playing=True, paused=False
+2026-12-16 20:29:02  status: playing=True, paused=False
+2026-12-16 20:29:12  status: playing=True, paused=False
+2026-12-16 20:29:22  status: playing=True, paused=False
+2026-12-16 20:29:31  status: playing=True, paused=False
+2026-12-16 20:29:42  status: playing=True, paused=False
+2026-12-16 20:29:51  status: playing=True, paused=False
+2026-12-16 20:30:01  status: playing=True, paused=False
+2026-12-16 20:30:12  status: playing=True, paused=False
+2026-12-16 20:30:22  status: playing=True, paused=False
+2026-12-16 20:30:32  status: playing=True, paused=False
+2026-12-16 20:30:42  status: playing=True, paused=False
+2026-12-16 20:30:51  status: playing=True, paused=False
+2026-12-16 20:31:01  status: playing=True, paused=False
+2026-12-16 20:31:12  status: playing=True, paused=False
+2026-12-16 20:31:22  status: playing=True, paused=False
+2026-12-16 21:09:45  watcher loaded (compiling=False, playing=False)
+2026-12-16 21:09:48  watcher loaded (compiling=False, playing=False)
+2026-12-16 21:09:48  watcher loaded (compiling=False, playing=False)
+2026-12-16 21:10:11  status: playing=False, paused=False
+2026-12-16 21:10:15  refreshed
+2026-12-16 21:11:03  started character shots
+2026-12-16 21:11:11  watcher loaded (compiling=False, playing=False)
+2026-12-16 21:11:16  watcher loaded (compiling=False, playing=False)
+2026-12-16 21:11:16  watcher loaded (compiling=False, playing=False)
+2026-12-16 21:12:12  started wall and rubble test
+2026-12-16 21:12:15  watcher loaded (compiling=False, playing=False)
+2026-12-16 21:12:18  watcher loaded (compiling=False, playing=False)
+2026-12-16 21:12:18  watcher loaded (compiling=False, playing=False)
+2026-12-16 21:14:02  saved scene and assets
+2026-12-16 21:15:45  watcher loaded (compiling=False, playing=False)
+2026-12-16 21:15:47  watcher loaded (compiling=False, playing=False)
+2026-12-16 21:15:47  watcher loaded (compiling=False, playing=False)
+2026-12-16 21:20:27  'refresh' ignored: already in play mode
+2026-12-16 21:21:11  stopped play mode
+2026-12-16 21:21:19  watcher loaded (compiling=False, playing=False)
+2026-12-16 21:21:22  refreshed
+2026-12-16 21:21:22  watcher loaded (compiling=False, playing=False)
+2026-12-16 21:21:22  watcher loaded (compiling=False, playing=False)
+2026-12-16 21:22:24  started character shots
+2026-12-16 21:22:32  watcher loaded (compiling=False, playing=False)
+2026-12-16 21:22:37  watcher loaded (compiling=False, playing=False)
+2026-12-16 21:22:37  watcher loaded (compiling=False, playing=False)
+2026-12-16 21:23:03  refreshed
+2026-12-16 21:23:07  watcher loaded (compiling=False, playing=False)
+2026-12-16 21:23:10  watcher loaded (compiling=False, playing=False)
+2026-12-16 21:23:10  watcher loaded (compiling=False, playing=False)
+2026-12-16 21:23:48  started character shots
+2026-12-16 21:23:50  watcher loaded (compiling=False, playing=False)
+2026-12-16 21:23:53  watcher loaded (compiling=False, playing=False)
+2026-12-16 21:23:53  watcher loaded (compiling=False, playing=False)
+2026-12-16 21:25:11  refreshed
+2026-12-16 21:25:17  watcher loaded (compiling=False, playing=False)
+2026-12-16 21:25:19  watcher loaded (compiling=False, playing=False)
+2026-12-16 21:25:19  watcher loaded (compiling=False, playing=False)
+2026-12-16 21:26:33  refreshed
+2026-12-16 21:26:37  watcher loaded (compiling=False, playing=False)
+2026-12-16 21:26:40  watcher loaded (compiling=False, playing=False)
+2026-12-16 21:26:40  watcher loaded (compiling=False, playing=False)
+2026-12-16 21:27:37  refreshed
+2026-12-16 21:27:41  watcher loaded (compiling=False, playing=False)
+2026-12-16 21:27:44  watcher loaded (compiling=False, playing=False)
+2026-12-16 21:27:44  watcher loaded (compiling=False, playing=False)
+2026-12-16 21:28:21  started character shots
+2026-12-16 21:28:29  watcher loaded (compiling=False, playing=False)
+2026-12-16 21:28:35  watcher loaded (compiling=False, playing=False)
+2026-12-16 21:28:35  watcher loaded (compiling=False, playing=False)
+2026-12-16 21:29:35  started mission tests
+2026-12-16 21:29:38  watcher loaded (compiling=False, playing=False)
+2026-12-16 21:29:40  watcher loaded (compiling=False, playing=False)
+2026-12-16 21:32:28  'gameplay' ignored: already in play mode
+2026-12-16 21:38:27  started gameplay simulation
+2026-12-16 21:38:35  watcher loaded (compiling=False, playing=False)
+2026-12-16 21:38:40  watcher loaded (compiling=False, playing=False)
+2026-12-16 21:38:40  watcher loaded (compiling=False, playing=False)
+2026-12-16 21:47:09  started wall and rubble test
+2026-12-16 21:47:11  watcher loaded (compiling=False, playing=False)
+2026-12-16 21:47:14  watcher loaded (compiling=False, playing=False)
+2026-12-16 21:47:14  watcher loaded (compiling=False, playing=False)
+2026-12-16 21:48:39  saved scene and assets
+2026-12-16 21:58:33  watcher loaded (compiling=False, playing=False)
+2026-12-16 21:58:36  watcher loaded (compiling=False, playing=False)
+2026-12-16 22:06:30  'refresh' ignored: already in play mode
+2026-12-16 22:07:25  stopped play mode
+2026-12-16 22:07:33  watcher loaded (compiling=False, playing=False)
+2026-12-16 22:07:36  refreshed
+2026-12-16 22:07:36  watcher loaded (compiling=False, playing=False)
+2026-12-16 22:07:36  watcher loaded (compiling=False, playing=False)
+2026-12-16 22:09:15  refreshed
+2026-12-16 22:09:20  watcher loaded (compiling=False, playing=False)
+2026-12-16 22:09:22  watcher loaded (compiling=False, playing=False)
+2026-12-16 22:09:22  watcher loaded (compiling=False, playing=False)
+2026-12-16 22:09:59  started gear tricks test
+2026-12-16 22:10:06  watcher loaded (compiling=False, playing=False)
+2026-12-16 22:10:11  watcher loaded (compiling=False, playing=False)
+2026-12-16 22:11:56  refreshed
+2026-12-16 22:12:01  watcher loaded (compiling=False, playing=False)
+2026-12-16 22:12:04  watcher loaded (compiling=False, playing=False)
+2026-12-16 22:12:04  watcher loaded (compiling=False, playing=False)
+2026-12-16 22:12:40  started gear tricks test
+2026-12-16 22:12:48  watcher loaded (compiling=False, playing=False)
+2026-12-16 22:12:53  watcher loaded (compiling=False, playing=False)
+2026-12-16 22:12:53  watcher loaded (compiling=False, playing=False)
+2026-12-16 22:14:38  refreshed
+2026-12-16 22:14:49  watcher loaded (compiling=False, playing=False)
+2026-12-16 22:14:54  watcher loaded (compiling=False, playing=False)
+2026-12-16 22:14:54  watcher loaded (compiling=False, playing=False)
+2026-12-16 22:15:23  started gear tricks test
+2026-12-16 22:15:25  watcher loaded (compiling=False, playing=False)
+2026-12-16 22:15:28  watcher loaded (compiling=False, playing=False)
+2026-12-16 22:15:28  watcher loaded (compiling=False, playing=False)
+2026-12-16 22:17:11  refreshed
+2026-12-16 22:17:23  watcher loaded (compiling=False, playing=False)
+2026-12-16 22:17:28  watcher loaded (compiling=False, playing=False)
+2026-12-16 22:17:56  started gear tricks test
+2026-12-16 22:17:58  watcher loaded (compiling=False, playing=False)
+2026-12-16 22:18:01  watcher loaded (compiling=False, playing=False)
+2026-12-16 22:18:01  watcher loaded (compiling=False, playing=False)
+2026-12-16 22:19:38  started mission tests
+2026-12-16 22:19:46  watcher loaded (compiling=False, playing=False)
+2026-12-16 22:19:52  watcher loaded (compiling=False, playing=False)
+2026-12-16 22:24:15  started gameplay simulation
+2026-12-16 22:24:17  watcher loaded (compiling=False, playing=False)
+2026-12-16 22:24:21  watcher loaded (compiling=False, playing=False)
+2026-12-16 22:24:21  watcher loaded (compiling=False, playing=False)
+2026-12-16 22:35:23  refreshed
+2026-12-16 22:35:30  watcher loaded (compiling=False, playing=False)
+2026-12-16 22:35:32  watcher loaded (compiling=False, playing=False)
+2026-12-16 22:35:32  watcher loaded (compiling=False, playing=False)
+2026-12-16 22:36:07  started gear tricks test
+2026-12-16 22:36:10  watcher loaded (compiling=False, playing=False)
+2026-12-16 22:36:12  watcher loaded (compiling=False, playing=False)
+2026-12-16 22:36:12  watcher loaded (compiling=False, playing=False)
+2026-12-16 22:38:10  refreshed
+2026-12-16 22:38:16  watcher loaded (compiling=False, playing=False)
+2026-12-16 22:38:18  watcher loaded (compiling=False, playing=False)
+2026-12-16 22:38:18  watcher loaded (compiling=False, playing=False)
+2026-12-16 22:38:55  started gear tricks test
+2026-12-16 22:39:02  watcher loaded (compiling=False, playing=False)
+2026-12-16 22:39:08  watcher loaded (compiling=False, playing=False)
+2026-12-16 22:40:54  refreshed
+2026-12-16 22:41:06  watcher loaded (compiling=False, playing=False)
+2026-12-16 22:41:11  watcher loaded (compiling=False, playing=False)
+2026-12-16 22:41:39  started gear tricks test
+2026-12-16 22:41:42  watcher loaded (compiling=False, playing=False)
+2026-12-16 22:41:44  watcher loaded (compiling=False, playing=False)
+2026-12-16 22:41:44  watcher loaded (compiling=False, playing=False)
+2026-12-16 22:43:37  saved scene and assets
+2026-12-16 23:24:08  watcher loaded (compiling=False, playing=False)
+2026-12-16 23:24:11  watcher loaded (compiling=False, playing=False)
+2026-12-16 23:24:11  watcher loaded (compiling=False, playing=False)
+2026-12-17 00:59:41  refreshed
+2026-12-17 00:59:49  watcher loaded (compiling=False, playing=False)
+2026-12-17 00:59:52  watcher loaded (compiling=False, playing=False)
+2026-12-17 01:00:28  started gear tricks test
+2026-12-17 01:00:34  watcher loaded (compiling=False, playing=False)
+2026-12-17 01:00:40  watcher loaded (compiling=False, playing=False)
+2026-12-17 01:02:57  refreshed
+2026-12-17 01:03:02  watcher loaded (compiling=False, playing=False)
+2026-12-17 01:03:05  watcher loaded (compiling=False, playing=False)
+2026-12-17 01:03:05  watcher loaded (compiling=False, playing=False)
+2026-12-17 01:03:42  started gear tricks test
+2026-12-17 01:03:48  watcher loaded (compiling=False, playing=False)
+2026-12-17 01:03:53  watcher loaded (compiling=False, playing=False)
+2026-12-17 01:03:53  watcher loaded (compiling=False, playing=False)
+2026-12-17 01:05:43  refreshed
+2026-12-17 01:05:52  watcher loaded (compiling=False, playing=False)
+2026-12-17 01:05:57  watcher loaded (compiling=False, playing=False)
+2026-12-17 01:05:57  watcher loaded (compiling=False, playing=False)
+2026-12-17 01:06:28  started gear tricks test
+2026-12-17 01:06:30  watcher loaded (compiling=False, playing=False)
+2026-12-17 01:06:33  watcher loaded (compiling=False, playing=False)
+2026-12-17 01:06:33  watcher loaded (compiling=False, playing=False)
+2026-12-17 01:08:30  refreshed
+2026-12-17 01:08:40  watcher loaded (compiling=False, playing=False)
+2026-12-17 01:08:45  watcher loaded (compiling=False, playing=False)
+2026-12-17 01:09:15  started mission tests
+2026-12-17 01:09:18  watcher loaded (compiling=False, playing=False)
+2026-12-17 01:09:21  watcher loaded (compiling=False, playing=False)
+2026-12-17 01:09:21  watcher loaded (compiling=False, playing=False)
+2026-12-17 01:13:48  started gameplay simulation
+2026-12-17 01:13:51  watcher loaded (compiling=False, playing=False)
+2026-12-17 01:13:53  watcher loaded (compiling=False, playing=False)
+2026-12-17 01:13:53  watcher loaded (compiling=False, playing=False)
+2026-12-17 01:23:33  started gear tricks test
+2026-12-17 01:23:35  watcher loaded (compiling=False, playing=False)
+2026-12-17 01:23:38  watcher loaded (compiling=False, playing=False)
+2026-12-17 01:25:29  saved scene and assets
+2026-12-17 01:29:55  watcher loaded (compiling=False, playing=False)
+2026-12-17 01:29:57  watcher loaded (compiling=False, playing=False)
+2026-12-17 01:29:57  watcher loaded (compiling=False, playing=False)
+2026-12-17 12:01:56  watcher loaded (compiling=False, playing=False)
+2026-12-17 12:02:00  watcher loaded (compiling=False, playing=False)
+2026-12-17 12:06:52  'refresh' ignored: already in play mode
+2026-12-17 12:07:40  stopped play mode
+2026-12-17 12:07:47  watcher loaded (compiling=False, playing=False)
+2026-12-17 12:07:50  refreshed
+2026-12-17 12:07:51  watcher loaded (compiling=False, playing=False)
+2026-12-17 12:07:51  watcher loaded (compiling=False, playing=False)
+2026-12-17 12:08:47  started gear tricks test
+2026-12-17 12:08:49  watcher loaded (compiling=False, playing=False)
+2026-12-17 12:08:52  watcher loaded (compiling=False, playing=False)
+2026-12-17 12:08:52  watcher loaded (compiling=False, playing=False)
+2026-12-17 12:10:56  refreshed
+2026-12-17 12:11:02  watcher loaded (compiling=False, playing=False)
+2026-12-17 12:11:04  watcher loaded (compiling=False, playing=False)
+2026-12-17 12:11:04  watcher loaded (compiling=False, playing=False)
+2026-12-17 12:11:41  started gear tricks test
+2026-12-17 12:11:49  watcher loaded (compiling=False, playing=False)
+2026-12-17 12:11:55  watcher loaded (compiling=False, playing=False)
+2026-12-17 12:14:24  refreshed
+2026-12-17 12:14:29  watcher loaded (compiling=False, playing=False)
+2026-12-17 12:14:31  watcher loaded (compiling=False, playing=False)
+2026-12-17 12:15:13  started gear tricks test
+2026-12-17 12:15:21  watcher loaded (compiling=False, playing=False)
+2026-12-17 12:15:27  watcher loaded (compiling=False, playing=False)
+2026-12-17 12:15:27  watcher loaded (compiling=False, playing=False)
+2026-12-17 12:17:22  refreshed
+2026-12-17 12:17:27  watcher loaded (compiling=False, playing=False)
+2026-12-17 12:17:30  watcher loaded (compiling=False, playing=False)
+2026-12-17 12:17:30  watcher loaded (compiling=False, playing=False)
+2026-12-17 12:18:06  started character shots
+2026-12-17 12:18:09  watcher loaded (compiling=False, playing=False)
+2026-12-17 12:18:12  watcher loaded (compiling=False, playing=False)
+2026-12-17 12:18:12  watcher loaded (compiling=False, playing=False)
+2026-12-17 12:19:06  started gear tricks test
+2026-12-17 12:19:09  watcher loaded (compiling=False, playing=False)
+2026-12-17 12:19:12  watcher loaded (compiling=False, playing=False)
+2026-12-17 12:19:12  watcher loaded (compiling=False, playing=False)
+2026-12-17 12:21:21  started mission tests
+2026-12-17 12:21:29  watcher loaded (compiling=False, playing=False)
+2026-12-17 12:21:35  watcher loaded (compiling=False, playing=False)
+2026-12-17 12:25:58  started gameplay simulation
+2026-12-17 12:26:00  watcher loaded (compiling=False, playing=False)
+2026-12-17 12:26:03  watcher loaded (compiling=False, playing=False)
+2026-12-17 12:26:03  watcher loaded (compiling=False, playing=False)
+2026-12-17 12:38:42  saved scene and assets
+2026-12-17 13:30:34  watcher loaded (compiling=False, playing=False)
+2026-12-17 13:30:36  watcher loaded (compiling=False, playing=False)
+2026-12-17 13:34:04  'refresh' ignored: already in play mode
+2026-12-17 13:34:51  stopped play mode
+2026-12-17 13:35:00  refreshed
+2026-12-17 13:36:00  refreshed
+2026-12-17 13:36:04  watcher loaded (compiling=False, playing=False)
+2026-12-17 13:36:06  watcher loaded (compiling=False, playing=False)
+2026-12-17 13:36:06  watcher loaded (compiling=False, playing=False)
+2026-12-17 13:36:53  started gear tricks test
+2026-12-17 13:36:55  watcher loaded (compiling=False, playing=False)
+2026-12-17 13:36:57  watcher loaded (compiling=False, playing=False)
+2026-12-17 13:39:09  refreshed
+2026-12-17 13:39:12  watcher loaded (compiling=False, playing=False)
+2026-12-17 13:39:14  watcher loaded (compiling=False, playing=False)
+2026-12-17 13:39:59  started gear tricks test
+2026-12-17 13:40:00  watcher loaded (compiling=False, playing=False)
+2026-12-17 13:40:02  watcher loaded (compiling=False, playing=False)
+2026-12-17 13:40:02  watcher loaded (compiling=False, playing=False)
+2026-12-17 13:42:07  started mission tests
+2026-12-17 13:42:15  watcher loaded (compiling=False, playing=False)
+2026-12-17 13:42:21  watcher loaded (compiling=False, playing=False)
+2026-12-17 13:46:45  started gameplay simulation
+2026-12-17 13:46:47  watcher loaded (compiling=False, playing=False)
+2026-12-17 13:46:49  watcher loaded (compiling=False, playing=False)
+2026-12-17 13:55:53  refreshed
+2026-12-17 13:55:58  watcher loaded (compiling=False, playing=False)
+2026-12-17 13:56:00  watcher loaded (compiling=False, playing=False)
+2026-12-17 13:56:00  watcher loaded (compiling=False, playing=False)
+2026-12-17 13:56:44  saved scene and assets
+2026-12-17 17:06:08  refreshed
+2026-12-17 17:06:18  watcher loaded (compiling=False, playing=False)
+2026-12-17 17:06:21  watcher loaded (compiling=False, playing=False)
+2026-12-17 17:06:21  watcher loaded (compiling=False, playing=False)
+2026-12-17 17:07:00  started gear tricks test
+2026-12-17 17:07:08  watcher loaded (compiling=False, playing=False)
+2026-12-17 17:07:15  watcher loaded (compiling=False, playing=False)
+2026-12-17 17:09:35  refreshed
+2026-12-17 17:09:40  watcher loaded (compiling=False, playing=False)
+2026-12-17 17:09:43  watcher loaded (compiling=False, playing=False)
+2026-12-17 17:10:24  started gear tricks test
+2026-12-17 17:10:33  watcher loaded (compiling=False, playing=False)
+2026-12-17 17:10:40  watcher loaded (compiling=False, playing=False)
+2026-12-17 17:10:40  watcher loaded (compiling=False, playing=False)
+2026-12-17 17:12:38  started mission tests
+2026-12-17 17:12:41  watcher loaded (compiling=False, playing=False)
+2026-12-17 17:12:45  watcher loaded (compiling=False, playing=False)
+2026-12-17 17:12:45  watcher loaded (compiling=False, playing=False)
+2026-12-17 17:16:42  saved scene and assets
+2026-12-17 17:18:54  refreshed
+2026-12-17 17:19:01  watcher loaded (compiling=False, playing=False)
+2026-12-17 17:19:05  watcher loaded (compiling=False, playing=False)
+2026-12-17 17:19:05  watcher loaded (compiling=False, playing=False)
+2026-12-17 17:19:46  started mission tests
+2026-12-17 17:19:49  watcher loaded (compiling=False, playing=False)
+2026-12-17 17:19:52  watcher loaded (compiling=False, playing=False)
+2026-12-17 17:19:52  watcher loaded (compiling=False, playing=False)
+2026-12-17 17:24:19  refreshed
+2026-12-17 17:24:24  watcher loaded (compiling=False, playing=False)
+2026-12-17 17:24:27  watcher loaded (compiling=False, playing=False)
+2026-12-17 17:25:03  started mission tests
+2026-12-17 17:25:06  watcher loaded (compiling=False, playing=False)
+2026-12-17 17:25:09  watcher loaded (compiling=False, playing=False)
+2026-12-17 17:25:09  watcher loaded (compiling=False, playing=False)
+2026-12-17 17:29:14  refreshed
+2026-12-17 17:29:20  watcher loaded (compiling=False, playing=False)
+2026-12-17 17:29:23  watcher loaded (compiling=False, playing=False)
+2026-12-17 17:29:23  watcher loaded (compiling=False, playing=False)
+2026-12-17 17:29:59  started mission tests
+2026-12-17 17:30:02  watcher loaded (compiling=False, playing=False)
+2026-12-17 17:30:06  watcher loaded (compiling=False, playing=False)
+2026-12-17 17:30:06  watcher loaded (compiling=False, playing=False)
+2026-12-17 17:34:19  refreshed
+2026-12-17 17:34:25  watcher loaded (compiling=False, playing=False)
+2026-12-17 17:34:28  watcher loaded (compiling=False, playing=False)
+2026-12-17 17:34:28  watcher loaded (compiling=False, playing=False)
+2026-12-17 17:35:04  started mission tests
+2026-12-17 17:35:07  watcher loaded (compiling=False, playing=False)
+2026-12-17 17:35:10  watcher loaded (compiling=False, playing=False)
+2026-12-17 17:35:10  watcher loaded (compiling=False, playing=False)
+2026-12-17 17:54:18  'missions' ignored: already in play mode
+2026-12-17 17:57:11  stopped play mode
+2026-12-17 17:57:22  started mission tests
+2026-12-17 17:57:25  watcher loaded (compiling=False, playing=False)
+2026-12-17 17:57:28  watcher loaded (compiling=False, playing=False)
+2026-12-17 18:09:28  stopped play mode
+2026-12-17 18:09:37  watcher loaded (compiling=False, playing=False)
+2026-12-17 18:09:41  refreshed
+2026-12-17 18:09:42  watcher loaded (compiling=False, playing=False)
+2026-12-17 18:09:42  watcher loaded (compiling=False, playing=False)
+2026-12-17 18:10:26  started gear trials test
+2026-12-17 18:10:29  watcher loaded (compiling=False, playing=False)
+2026-12-17 18:10:33  watcher loaded (compiling=False, playing=False)
+2026-12-17 18:10:33  watcher loaded (compiling=False, playing=False)
+2026-12-17 18:12:29  refreshed
+2026-12-17 18:12:35  watcher loaded (compiling=False, playing=False)
+2026-12-17 18:12:38  watcher loaded (compiling=False, playing=False)
+2026-12-17 18:12:38  watcher loaded (compiling=False, playing=False)
+2026-12-17 18:13:14  started gear trials test
+2026-12-17 18:13:23  watcher loaded (compiling=False, playing=False)
+2026-12-17 18:13:26  watcher loaded (compiling=False, playing=False)
+2026-12-17 18:13:26  watcher loaded (compiling=False, playing=False)
+2026-12-17 18:15:22  refreshed
+2026-12-17 18:15:29  watcher loaded (compiling=False, playing=False)
+2026-12-17 18:15:33  watcher loaded (compiling=False, playing=False)
+2026-12-17 18:16:06  started gear trials test
+2026-12-17 18:16:14  watcher loaded (compiling=False, playing=False)
+2026-12-17 18:16:21  watcher loaded (compiling=False, playing=False)
+2026-12-17 18:18:08  refreshed
+2026-12-17 18:18:16  watcher loaded (compiling=False, playing=False)
+2026-12-17 18:18:23  watcher loaded (compiling=False, playing=False)
+2026-12-17 18:18:23  watcher loaded (compiling=False, playing=False)
+2026-12-17 18:18:56  started gear trials test
+2026-12-17 18:19:02  watcher loaded (compiling=False, playing=False)
+2026-12-17 18:19:08  watcher loaded (compiling=False, playing=False)
+2026-12-17 18:19:08  watcher loaded (compiling=False, playing=False)
+2026-12-17 18:21:29  refreshed
+2026-12-17 18:21:35  watcher loaded (compiling=False, playing=False)
+2026-12-17 18:21:38  watcher loaded (compiling=False, playing=False)
+2026-12-17 18:22:14  started gear trials test
+2026-12-17 18:22:22  watcher loaded (compiling=False, playing=False)
+2026-12-17 18:22:29  watcher loaded (compiling=False, playing=False)
+2026-12-17 18:22:29  watcher loaded (compiling=False, playing=False)
+2026-12-17 18:23:27  saved scene and assets
+2026-12-17 18:23:43  refreshed
+2026-12-17 18:23:50  watcher loaded (compiling=False, playing=False)
+2026-12-17 18:23:54  watcher loaded (compiling=False, playing=False)
+2026-12-17 18:24:27  started gear trials test
+2026-12-17 18:24:35  watcher loaded (compiling=False, playing=False)
+2026-12-17 18:24:41  watcher loaded (compiling=False, playing=False)
+2026-12-17 19:17:44  watcher loaded (compiling=False, playing=False)
+2026-12-17 19:17:48  watcher loaded (compiling=False, playing=False)
+2026-12-17 19:17:48  watcher loaded (compiling=False, playing=False)
+2026-12-17 19:30:33  'refresh' ignored: already in play mode
+2026-12-17 19:31:46  stopped play mode
+2026-12-17 19:31:58  watcher loaded (compiling=False, playing=False)
+2026-12-17 19:32:28  watcher loaded (compiling=False, playing=False)
+2026-12-17 19:32:29  refreshed
+2026-12-17 19:33:42  refreshed
+2026-12-17 19:34:22  started character shots
+2026-12-17 19:34:26  watcher loaded (compiling=False, playing=False)
+2026-12-17 19:34:30  watcher loaded (compiling=False, playing=False)
+2026-12-17 19:34:30  watcher loaded (compiling=False, playing=False)
+2026-12-17 19:35:37  watcher loaded (compiling=False, playing=False)
+2026-12-17 19:35:41  watcher loaded (compiling=False, playing=False)
+2026-12-17 19:35:41  watcher loaded (compiling=False, playing=False)
+2026-12-17 19:36:10  'refresh' ignored: already in play mode
+2026-12-17 19:36:59  'charshots' ignored: already in play mode
+2026-12-17 19:40:31  watcher loaded (compiling=False, playing=False)
+2026-12-17 19:40:35  watcher loaded (compiling=False, playing=False)
+2026-12-17 19:40:35  watcher loaded (compiling=False, playing=False)
+2026-12-17 19:48:06  refreshed
+2026-12-17 19:48:14  watcher loaded (compiling=False, playing=False)
+2026-12-17 19:48:18  watcher loaded (compiling=False, playing=False)
+2026-12-17 19:48:18  watcher loaded (compiling=False, playing=False)
+2026-12-17 19:49:38  started character shots
+2026-12-17 19:49:48  watcher loaded (compiling=False, playing=False)
+2026-12-17 19:49:57  watcher loaded (compiling=False, playing=False)
+2026-12-17 19:49:57  watcher loaded (compiling=False, playing=False)
+2026-12-17 19:52:01  refreshed
+2026-12-17 19:52:06  watcher loaded (compiling=False, playing=False)
+2026-12-17 19:52:39  watcher loaded (compiling=False, playing=False)
+2026-12-17 19:52:39  watcher loaded (compiling=False, playing=False)
+2026-12-17 19:53:36  refreshed
+2026-12-17 19:53:43  watcher loaded (compiling=False, playing=False)
+2026-12-17 19:53:47  watcher loaded (compiling=False, playing=False)
+2026-12-17 19:53:47  watcher loaded (compiling=False, playing=False)
+2026-12-17 19:54:46  started character shots
+2026-12-17 19:55:00  watcher loaded (compiling=False, playing=False)
+2026-12-17 19:55:09  watcher loaded (compiling=False, playing=False)
+2026-12-17 19:55:09  watcher loaded (compiling=False, playing=False)
+2026-12-17 19:56:19  started character shots
+2026-12-17 19:56:22  watcher loaded (compiling=False, playing=False)
+2026-12-17 19:56:27  watcher loaded (compiling=False, playing=False)
+2026-12-17 19:56:27  watcher loaded (compiling=False, playing=False)
+2026-12-17 19:59:29  refreshed
+2026-12-17 19:59:36  watcher loaded (compiling=False, playing=False)
+2026-12-17 19:59:40  watcher loaded (compiling=False, playing=False)
+2026-12-17 19:59:40  watcher loaded (compiling=False, playing=False)
+2026-12-17 20:00:45  started character shots
+2026-12-17 20:00:56  watcher loaded (compiling=False, playing=False)
+2026-12-17 20:01:04  watcher loaded (compiling=False, playing=False)
+2026-12-17 20:01:04  watcher loaded (compiling=False, playing=False)
+2026-12-17 20:02:18  started character shots
+2026-12-17 20:02:21  watcher loaded (compiling=False, playing=False)
+2026-12-17 20:02:26  watcher loaded (compiling=False, playing=False)
+2026-12-17 20:02:26  watcher loaded (compiling=False, playing=False)
+2026-12-17 20:04:02  refreshed
+2026-12-17 20:04:08  watcher loaded (compiling=False, playing=False)
+2026-12-17 20:04:12  watcher loaded (compiling=False, playing=False)
+2026-12-17 20:04:12  watcher loaded (compiling=False, playing=False)
+2026-12-17 20:05:02  started character shots
+2026-12-17 20:05:13  watcher loaded (compiling=False, playing=False)
+2026-12-17 20:05:22  watcher loaded (compiling=False, playing=False)
+2026-12-17 20:05:22  watcher loaded (compiling=False, playing=False)
+2026-12-17 20:06:40  refreshed
+2026-12-17 20:06:46  watcher loaded (compiling=False, playing=False)
+2026-12-17 20:06:50  watcher loaded (compiling=False, playing=False)
+2026-12-17 20:06:50  watcher loaded (compiling=False, playing=False)
+2026-12-17 20:07:40  started character shots
+2026-12-17 20:07:51  watcher loaded (compiling=False, playing=False)
+2026-12-17 20:08:00  watcher loaded (compiling=False, playing=False)
+2026-12-17 20:08:00  watcher loaded (compiling=False, playing=False)
+2026-12-17 20:09:08  refreshed
+2026-12-17 20:09:15  watcher loaded (compiling=False, playing=False)
+2026-12-17 20:09:19  watcher loaded (compiling=False, playing=False)
+2026-12-17 20:09:19  watcher loaded (compiling=False, playing=False)
+2026-12-17 20:10:08  started character shots
+2026-12-17 20:10:19  watcher loaded (compiling=False, playing=False)
+2026-12-17 20:10:29  watcher loaded (compiling=False, playing=False)
+2026-12-17 20:10:29  watcher loaded (compiling=False, playing=False)
+2026-12-17 20:11:38  refreshed
+2026-12-17 20:11:46  watcher loaded (compiling=False, playing=False)
+2026-12-17 20:11:50  watcher loaded (compiling=False, playing=False)
+2026-12-17 20:11:50  watcher loaded (compiling=False, playing=False)
+2026-12-17 20:12:38  started character shots
+2026-12-17 20:12:42  watcher loaded (compiling=False, playing=False)
+2026-12-17 20:12:47  watcher loaded (compiling=False, playing=False)
+2026-12-17 20:12:47  watcher loaded (compiling=False, playing=False)
+2026-12-17 20:14:09  saved scene and assets
+2026-12-17 20:14:14  started mission tests
+2026-12-17 20:14:18  watcher loaded (compiling=False, playing=False)
+2026-12-17 20:14:22  watcher loaded (compiling=False, playing=False)
+2026-12-17 20:14:22  watcher loaded (compiling=False, playing=False)
+2026-12-17 20:20:26  watcher loaded (compiling=False, playing=False)
+2026-12-17 20:20:31  watcher loaded (compiling=False, playing=False)
+2026-12-17 20:20:31  watcher loaded (compiling=False, playing=False)
+2026-12-17 20:24:22  'refresh' ignored: already in play mode
+2026-12-17 20:25:25  stopped play mode
+2026-12-17 20:25:39  watcher loaded (compiling=False, playing=False)
+2026-12-17 20:25:43  watcher loaded (compiling=False, playing=False)
+2026-12-17 20:25:44  watcher loaded (compiling=False, playing=False)
+2026-12-17 20:25:44  refreshed
+2026-12-17 20:26:37  started character shots
+2026-12-17 20:26:41  watcher loaded (compiling=False, playing=False)
+2026-12-17 20:26:46  watcher loaded (compiling=False, playing=False)
+2026-12-17 20:26:46  watcher loaded (compiling=False, playing=False)
+2026-12-17 20:28:12  started gear tricks test
+2026-12-17 20:28:16  watcher loaded (compiling=False, playing=False)
+2026-12-17 20:28:20  watcher loaded (compiling=False, playing=False)
+2026-12-17 20:28:20  watcher loaded (compiling=False, playing=False)
+2026-12-17 20:30:44  started gear tricks test
+2026-12-17 20:30:56  watcher loaded (compiling=False, playing=False)
+2026-12-17 20:31:06  watcher loaded (compiling=False, playing=False)
+2026-12-17 20:31:06  watcher loaded (compiling=False, playing=False)
+2026-12-17 20:33:09  saved scene and assets
+2026-12-18 03:15:48  watcher loaded (compiling=False, playing=False)
+2026-12-18 03:15:53  watcher loaded (compiling=False, playing=False)
+2026-12-18 03:15:53  watcher loaded (compiling=False, playing=False)
+2026-12-18 13:46:38  'refresh' ignored: already in play mode
+2026-12-18 13:47:56  'stop' ignored: editor is compiling
+2026-12-18 13:48:04  'refresh' ignored: editor is compiling
+2026-12-18 13:51:02  watcher loaded (compiling=False, playing=False)
+2026-12-18 13:51:09  watcher loaded (compiling=False, playing=False)
+2026-12-18 13:56:29  refreshed
+2026-12-18 13:56:38  watcher loaded (compiling=False, playing=False)
+2026-12-18 13:56:43  watcher loaded (compiling=False, playing=False)
+2026-12-18 13:56:43  watcher loaded (compiling=False, playing=False)
+2026-12-18 13:58:00  started gear tricks test
+2026-12-18 13:58:12  watcher loaded (compiling=False, playing=False)
+2026-12-18 13:58:22  watcher loaded (compiling=False, playing=False)
+2026-12-18 13:58:22  watcher loaded (compiling=False, playing=False)
+2026-12-18 14:00:33  started mission tests
+2026-12-18 14:00:46  watcher loaded (compiling=False, playing=False)
+2026-12-18 14:00:56  watcher loaded (compiling=False, playing=False)
+2026-12-18 14:00:56  watcher loaded (compiling=False, playing=False)
+2026-12-18 14:06:16  refreshed
+2026-12-18 14:06:23  watcher loaded (compiling=False, playing=False)
+2026-12-18 14:06:27  watcher loaded (compiling=False, playing=False)
+2026-12-18 14:06:27  watcher loaded (compiling=False, playing=False)
+2026-12-18 14:07:19  started mission tests
+2026-12-18 14:07:32  watcher loaded (compiling=False, playing=False)
+2026-12-18 14:07:42  watcher loaded (compiling=False, playing=False)
+2026-12-18 14:07:42  watcher loaded (compiling=False, playing=False)
+2026-12-18 14:12:34  refreshed
+2026-12-18 14:12:41  watcher loaded (compiling=False, playing=False)
+2026-12-18 14:12:45  watcher loaded (compiling=False, playing=False)
+2026-12-18 14:12:45  watcher loaded (compiling=False, playing=False)
+2026-12-18 14:13:29  started mission tests
+2026-12-18 14:13:33  watcher loaded (compiling=False, playing=False)
+2026-12-18 14:13:38  watcher loaded (compiling=False, playing=False)
+2026-12-18 14:13:38  watcher loaded (compiling=False, playing=False)
+2026-12-18 14:18:19  refreshed
+2026-12-18 14:18:26  watcher loaded (compiling=False, playing=False)
+2026-12-18 14:18:31  watcher loaded (compiling=False, playing=False)
+2026-12-18 14:18:31  watcher loaded (compiling=False, playing=False)
+2026-12-18 14:19:14  started mission tests
+2026-12-18 14:19:18  watcher loaded (compiling=False, playing=False)
+2026-12-18 14:19:23  watcher loaded (compiling=False, playing=False)
+2026-12-18 14:19:23  watcher loaded (compiling=False, playing=False)
+2026-12-18 14:23:59  started gameplay simulation
+2026-12-18 14:24:03  watcher loaded (compiling=False, playing=False)
+2026-12-18 14:24:08  watcher loaded (compiling=False, playing=False)
+2026-12-18 14:24:08  watcher loaded (compiling=False, playing=False)
+2026-12-18 14:43:10  refreshed
+2026-12-18 14:43:19  watcher loaded (compiling=False, playing=False)
+2026-12-18 14:43:24  watcher loaded (compiling=False, playing=False)
+2026-12-18 14:43:24  watcher loaded (compiling=False, playing=False)
+2026-12-18 14:44:04  started newest boss simulation
+2026-12-18 14:44:09  watcher loaded (compiling=False, playing=False)
+2026-12-18 14:44:13  watcher loaded (compiling=False, playing=False)
+2026-12-18 14:44:13  watcher loaded (compiling=False, playing=False)
+2026-12-18 14:49:24  refreshed
+2026-12-18 14:49:32  watcher loaded (compiling=False, playing=False)
+2026-12-18 14:49:37  watcher loaded (compiling=False, playing=False)
+2026-12-18 14:49:37  watcher loaded (compiling=False, playing=False)
+2026-12-18 14:50:19  started newest boss simulation
+2026-12-18 14:50:33  watcher loaded (compiling=False, playing=False)
+2026-12-18 14:50:44  watcher loaded (compiling=False, playing=False)
+2026-12-18 14:50:44  watcher loaded (compiling=False, playing=False)
+2026-12-18 14:52:23  started newest boss simulation
+2026-12-18 14:52:28  watcher loaded (compiling=False, playing=False)
+2026-12-18 14:52:32  watcher loaded (compiling=False, playing=False)
+2026-12-18 14:52:32  watcher loaded (compiling=False, playing=False)
+2026-12-18 14:58:07  refreshed
+2026-12-18 14:58:14  watcher loaded (compiling=False, playing=False)
+2026-12-18 14:58:19  watcher loaded (compiling=False, playing=False)
+2026-12-18 14:59:02  started newest boss simulation
+2026-12-18 14:59:06  watcher loaded (compiling=False, playing=False)
+2026-12-18 14:59:12  watcher loaded (compiling=False, playing=False)
+2026-12-18 15:03:43  started gameplay simulation
+2026-12-18 15:03:48  watcher loaded (compiling=False, playing=False)
+2026-12-18 15:03:53  watcher loaded (compiling=False, playing=False)
+2026-12-18 15:03:53  watcher loaded (compiling=False, playing=False)
+2026-12-18 15:23:04  refreshed
+2026-12-18 15:23:14  watcher loaded (compiling=False, playing=False)
+2026-12-18 15:23:19  watcher loaded (compiling=False, playing=False)
+2026-12-18 15:23:19  watcher loaded (compiling=False, playing=False)
+2026-12-18 15:23:59  started newest boss simulation
+2026-12-18 15:24:12  watcher loaded (compiling=False, playing=False)
+2026-12-18 15:24:22  watcher loaded (compiling=False, playing=False)
+2026-12-18 15:24:22  watcher loaded (compiling=False, playing=False)
+2026-12-18 15:26:57  started newest boss simulation
+2026-12-18 15:27:02  watcher loaded (compiling=False, playing=False)
+2026-12-18 15:27:08  watcher loaded (compiling=False, playing=False)
+2026-12-18 15:27:08  watcher loaded (compiling=False, playing=False)
+2026-12-18 15:29:54  started mission tests
+2026-12-18 15:30:07  watcher loaded (compiling=False, playing=False)
+2026-12-18 15:30:18  watcher loaded (compiling=False, playing=False)
+2026-12-18 15:30:18  watcher loaded (compiling=False, playing=False)
+2026-12-18 15:35:01  saved scene and assets
+2026-12-18 15:35:30  refreshed
+2026-12-18 15:35:40  watcher loaded (compiling=False, playing=False)
+2026-12-18 15:35:45  watcher loaded (compiling=False, playing=False)
+2026-12-18 15:35:45  watcher loaded (compiling=False, playing=False)
+2026-12-18 15:36:24  started mission tests
+2026-12-18 15:36:36  watcher loaded (compiling=False, playing=False)
+2026-12-18 15:36:47  watcher loaded (compiling=False, playing=False)
+2026-12-18 15:36:47  watcher loaded (compiling=False, playing=False)
+2026-12-18 15:41:14  saved scene and assets
+2026-12-18 15:47:16  watcher loaded (compiling=False, playing=False)
+2026-12-18 15:47:21  watcher loaded (compiling=False, playing=False)
+2026-12-18 15:47:21  watcher loaded (compiling=False, playing=False)
+2026-12-18 15:56:48  'refresh' ignored: already in play mode
+2026-12-18 15:57:38  status: playing=True, paused=False
+2026-12-18 16:02:55  status: playing=True, paused=False
+2026-12-18 16:09:23  status: playing=True, paused=False
+2026-12-18 16:10:20  status: playing=True, paused=False
+2026-12-18 16:10:53  status: playing=True, paused=False
+2026-12-18 16:15:53  status: playing=True, paused=False
+2026-12-18 16:16:22  status: playing=True, paused=False
+2026-12-18 16:16:33  status: playing=True, paused=False
+2026-12-18 16:16:43  status: playing=True, paused=False
+2026-12-18 16:16:52  status: playing=True, paused=False
+2026-12-18 16:17:03  status: playing=True, paused=False
+2026-12-18 16:17:12  status: playing=True, paused=False
+2026-12-18 16:17:22  status: playing=True, paused=False
+2026-12-18 16:17:32  status: playing=True, paused=False
+2026-12-18 16:17:43  status: playing=True, paused=False
+2026-12-18 16:17:53  status: playing=True, paused=False
+2026-12-18 16:18:03  status: playing=True, paused=False
+2026-12-18 16:18:13  status: playing=True, paused=False
+2026-12-18 16:18:22  status: playing=True, paused=False
+2026-12-18 16:18:40  'status' ignored: editor is compiling
+2026-12-18 16:18:43  'status' ignored: editor is compiling
+2026-12-18 16:18:53  'status' ignored: editor is compiling
+2026-12-18 16:19:06  'status' ignored: editor is compiling
+2026-12-18 16:19:16  'status' ignored: editor is compiling
+2026-12-18 16:19:26  'status' ignored: editor is compiling
+2026-12-18 16:19:36  'status' ignored: editor is compiling
+2026-12-18 16:19:46  'status' ignored: editor is compiling
+2026-12-18 16:19:56  'status' ignored: editor is compiling
+2026-12-18 16:20:06  'status' ignored: editor is compiling
+2026-12-18 16:20:16  'status' ignored: editor is compiling
+2026-12-18 16:20:26  'status' ignored: editor is compiling
+2026-12-18 16:20:36  'status' ignored: editor is compiling
+2026-12-18 16:20:46  'status' ignored: editor is compiling
+2026-12-18 16:20:56  'status' ignored: editor is compiling
+2026-12-18 16:21:06  'status' ignored: editor is compiling
+2026-12-18 16:21:17  'status' ignored: editor is compiling
+2026-12-18 16:21:26  'status' ignored: editor is compiling
+2026-12-18 16:21:36  'status' ignored: editor is compiling
+2026-12-18 16:25:41  'refresh' ignored: editor is compiling
+2026-12-18 16:32:55  watcher loaded (compiling=False, playing=False)
+2026-12-18 16:32:58  watcher loaded (compiling=False, playing=False)
+2026-12-18 16:32:58  watcher loaded (compiling=False, playing=False)
+2026-12-18 18:17:59  watcher loaded (compiling=False, playing=False)
+2026-12-18 18:18:39  watcher loaded (compiling=False, playing=False)
+2026-12-18 18:20:11  status: playing=False, paused=False
+2026-12-18 18:20:21  started gear tricks test
+2026-12-18 18:20:23  watcher loaded (compiling=False, playing=False)
+2026-12-18 18:20:26  watcher loaded (compiling=False, playing=False)
+2026-12-18 18:20:26  watcher loaded (compiling=False, playing=False)
+2026-12-18 18:20:38  'tricks' ignored: already in play mode
+2026-12-18 18:21:13  started house collapse test
+2026-12-18 18:21:15  watcher loaded (compiling=False, playing=False)
+2026-12-18 18:21:17  watcher loaded (compiling=False, playing=False)
+2026-12-18 18:21:17  watcher loaded (compiling=False, playing=False)
+2026-12-18 18:25:08  'status' ignored: editor is compiling
+2026-12-18 18:25:19  'status' ignored: editor is compiling
+2026-12-18 18:25:29  'status' ignored: editor is compiling
+2026-12-18 18:25:39  'status' ignored: editor is compiling
+2026-12-18 18:25:49  'status' ignored: editor is compiling
+2026-12-18 18:26:00  'status' ignored: editor is compiling
+2026-12-18 18:26:10  'status' ignored: editor is compiling
+2026-12-18 18:26:20  'status' ignored: editor is compiling
+2026-12-18 18:26:30  'status' ignored: editor is compiling
+2026-12-18 18:26:40  'status' ignored: editor is compiling
+2026-12-18 18:26:49  'status' ignored: editor is compiling
+2026-12-18 18:26:59  'status' ignored: editor is compiling
+2026-12-18 18:27:09  'status' ignored: editor is compiling
+2026-12-18 18:27:19  'status' ignored: editor is compiling
+2026-12-18 18:27:29  'status' ignored: editor is compiling
+2026-12-18 18:27:39  'status' ignored: editor is compiling
+2026-12-18 18:27:49  'status' ignored: editor is compiling
+2026-12-18 18:30:49  'status' ignored: editor is compiling
+2026-12-18 18:34:29  'stop' ignored: editor is compiling
+2026-12-18 18:35:06  watcher loaded (compiling=False, playing=False)
+2026-12-18 18:35:09  status: playing=False, paused=False
+2026-12-18 18:35:10  watcher loaded (compiling=False, playing=False)
+2026-12-18 18:35:10  watcher loaded (compiling=False, playing=False)
+2026-12-18 18:35:15  started house collapse test
+2026-12-18 18:35:17  watcher loaded (compiling=False, playing=False)
+2026-12-18 18:35:20  watcher loaded (compiling=False, playing=False)
+2026-12-18 18:35:20  watcher loaded (compiling=False, playing=False)
+2026-12-18 18:36:19  started house collapse test
+2026-12-18 18:36:22  watcher loaded (compiling=False, playing=False)
+2026-12-18 18:36:24  watcher loaded (compiling=False, playing=False)
+2026-12-18 18:36:24  watcher loaded (compiling=False, playing=False)
+2026-12-18 18:36:42  watcher loaded (compiling=False, playing=False)
+2026-12-18 18:36:44  refreshed
+2026-12-18 18:36:44  watcher loaded (compiling=False, playing=False)
+2026-12-18 18:36:44  watcher loaded (compiling=False, playing=False)
+2026-12-18 18:36:52  started house collapse test
+2026-12-18 18:36:54  watcher loaded (compiling=False, playing=False)
+2026-12-18 18:36:57  watcher loaded (compiling=False, playing=False)
+2026-12-18 18:36:57  watcher loaded (compiling=False, playing=False)
+2026-12-18 18:37:22  started character shots
+2026-12-18 18:37:24  watcher loaded (compiling=False, playing=False)
+2026-12-18 18:37:27  watcher loaded (compiling=False, playing=False)
+2026-12-18 18:37:27  watcher loaded (compiling=False, playing=False)
+2026-12-18 18:37:53  started gameplay simulation
+2026-12-18 18:37:55  watcher loaded (compiling=False, playing=False)
+2026-12-18 18:37:58  watcher loaded (compiling=False, playing=False)
+2026-12-18 20:59:42  status: playing=True, paused=False
+2026-12-18 21:01:25  started newest boss simulation
+2026-12-18 21:01:29  watcher loaded (compiling=False, playing=False)
+2026-12-18 21:01:35  watcher loaded (compiling=False, playing=False)
+2026-12-18 21:01:35  watcher loaded (compiling=False, playing=False)
+2026-12-18 21:02:31  started newest boss simulation
+2026-12-18 21:02:33  watcher loaded (compiling=False, playing=False)
+2026-12-18 21:02:37  watcher loaded (compiling=False, playing=False)
+2026-12-18 21:02:37  watcher loaded (compiling=False, playing=False)
+2026-12-18 21:05:19  'newest' ignored: already in play mode
+2026-12-18 21:07:28  watcher loaded (compiling=False, playing=False)
+2026-12-18 21:07:32  watcher loaded (compiling=False, playing=False)
+2026-12-18 21:07:32  watcher loaded (compiling=False, playing=False)
+2026-12-18 21:07:42  refreshed
+2026-12-18 21:07:46  watcher loaded (compiling=False, playing=False)
+2026-12-18 21:07:48  watcher loaded (compiling=False, playing=False)
+2026-12-18 21:08:23  started newest boss simulation
+2026-12-18 21:08:25  watcher loaded (compiling=False, playing=False)
+2026-12-18 21:08:27  watcher loaded (compiling=False, playing=False)
+2026-12-18 21:08:27  watcher loaded (compiling=False, playing=False)
+2026-12-18 21:10:50  refreshed
+2026-12-18 21:11:04  started newest boss simulation
+2026-12-18 21:11:06  watcher loaded (compiling=False, playing=False)
+2026-12-18 21:11:08  watcher loaded (compiling=False, playing=False)
+2026-12-18 21:11:08  watcher loaded (compiling=False, playing=False)
+2026-12-18 21:12:18  started mission tests
+2026-12-18 21:12:20  watcher loaded (compiling=False, playing=False)
+2026-12-18 21:12:23  watcher loaded (compiling=False, playing=False)
+2026-12-18 21:12:23  watcher loaded (compiling=False, playing=False)
+2026-12-18 21:16:56  saved scene and assets
+2026-12-18 21:21:55  watcher loaded (compiling=False, playing=False)
+2026-12-18 21:21:58  watcher loaded (compiling=False, playing=False)
+2026-12-18 21:21:58  watcher loaded (compiling=False, playing=False)
+2026-12-18 21:27:27  'refresh' ignored: already in play mode
+2026-12-18 21:33:29  status: playing=True, paused=False
+2026-12-18 21:36:56  status: playing=True, paused=False
+2026-12-18 21:37:12  status: playing=True, paused=False
+2026-12-18 21:37:22  status: playing=True, paused=False
+2026-12-18 21:37:32  status: playing=True, paused=False
+2026-12-18 21:37:50  watcher loaded (compiling=False, playing=False)
+2026-12-18 21:37:54  status: playing=False, paused=False
+2026-12-18 21:37:54  watcher loaded (compiling=False, playing=False)
+2026-12-18 21:38:04  started kill shot test
+2026-12-18 21:38:06  watcher loaded (compiling=False, playing=False)
+2026-12-18 21:38:09  watcher loaded (compiling=False, playing=False)
+2026-12-18 21:38:09  watcher loaded (compiling=False, playing=False)
+2026-12-18 21:40:55  'refresh' ignored: already in play mode
+2026-12-18 21:44:37  status: playing=True, paused=False
+2026-12-18 21:45:04  'refresh' ignored: already in play mode
+2026-12-18 21:47:07  stopped play mode
+2026-12-18 21:47:13  watcher loaded (compiling=False, playing=False)
+2026-12-18 21:47:16  watcher loaded (compiling=False, playing=False)
+2026-12-18 21:47:18  refreshed
+2026-12-18 21:47:26  refreshed
+2026-12-18 21:47:35  refreshed
+2026-12-18 21:47:43  refreshed
+2026-12-18 21:47:51  refreshed
+2026-12-18 21:47:59  refreshed
+2026-12-18 21:48:06  refreshed
+2026-12-18 21:48:15  refreshed
+2026-12-18 21:48:23  refreshed
+2026-12-18 21:48:31  refreshed
+2026-12-18 21:48:39  refreshed
+2026-12-18 21:48:47  refreshed
+2026-12-18 21:48:55  refreshed
+2026-12-18 21:49:03  refreshed
+2026-12-18 21:49:12  refreshed
+2026-12-18 21:49:29  refreshed
+2026-12-18 21:51:43  started kill shot test
+2026-12-18 21:51:45  watcher loaded (compiling=False, playing=False)
+2026-12-18 21:51:48  watcher loaded (compiling=False, playing=False)
+2026-12-18 21:52:32  refreshed
+2026-12-18 21:52:38  watcher loaded (compiling=False, playing=False)
+2026-12-18 21:52:41  watcher loaded (compiling=False, playing=False)
+2026-12-18 21:52:45  started character shots
+2026-12-18 21:52:47  watcher loaded (compiling=False, playing=False)
+2026-12-18 21:52:50  watcher loaded (compiling=False, playing=False)
+2026-12-18 21:52:50  watcher loaded (compiling=False, playing=False)
+2026-12-18 21:53:00  stopped play mode
+2026-12-18 21:53:06  refreshed
+2026-12-18 21:53:44  started kill shot test
+2026-12-18 21:53:47  watcher loaded (compiling=False, playing=False)
+2026-12-18 21:53:49  watcher loaded (compiling=False, playing=False)
+2026-12-18 21:53:49  watcher loaded (compiling=False, playing=False)
+2026-12-18 21:54:54  refreshed
+2026-12-18 21:54:59  watcher loaded (compiling=False, playing=False)
+2026-12-18 21:55:02  started kill shot test
+2026-12-18 21:55:02  watcher loaded (compiling=False, playing=False)
+2026-12-18 21:55:02  watcher loaded (compiling=False, playing=False)
+2026-12-18 21:55:04  watcher loaded (compiling=False, playing=False)
+2026-12-18 21:55:07  watcher loaded (compiling=False, playing=False)
+2026-12-18 21:55:07  watcher loaded (compiling=False, playing=False)
+2026-12-18 21:55:46  refreshed
+2026-12-18 21:55:50  watcher loaded (compiling=False, playing=False)
+2026-12-18 21:55:52  watcher loaded (compiling=False, playing=False)
+2026-12-18 21:55:52  watcher loaded (compiling=False, playing=False)
+2026-12-18 21:55:56  started kill shot test
+2026-12-18 21:55:58  watcher loaded (compiling=False, playing=False)
+2026-12-18 21:56:01  watcher loaded (compiling=False, playing=False)
+2026-12-18 21:56:40  started gear tricks test
+2026-12-18 21:56:42  watcher loaded (compiling=False, playing=False)
+2026-12-18 21:56:45  watcher loaded (compiling=False, playing=False)
+2026-12-18 21:56:45  watcher loaded (compiling=False, playing=False)
+2026-12-18 21:58:12  refreshed
+2026-12-18 21:58:17  watcher loaded (compiling=False, playing=False)
+2026-12-18 21:58:19  watcher loaded (compiling=False, playing=False)
+2026-12-18 21:58:20  started gear tricks test
+2026-12-18 21:58:22  watcher loaded (compiling=False, playing=False)
+2026-12-18 21:58:25  watcher loaded (compiling=False, playing=False)
+2026-12-18 21:58:25  watcher loaded (compiling=False, playing=False)
+2026-12-18 21:59:43  refreshed
+2026-12-18 21:59:48  watcher loaded (compiling=False, playing=False)
+2026-12-18 21:59:50  started gear tricks test
+2026-12-18 21:59:50  watcher loaded (compiling=False, playing=False)
+2026-12-18 21:59:50  watcher loaded (compiling=False, playing=False)
+2026-12-18 21:59:52  watcher loaded (compiling=False, playing=False)
+2026-12-18 21:59:54  watcher loaded (compiling=False, playing=False)
+2026-12-18 21:59:54  watcher loaded (compiling=False, playing=False)
+2026-12-18 22:00:53  refreshed
+2026-12-18 22:00:57  watcher loaded (compiling=False, playing=False)
+2026-12-18 22:01:00  watcher loaded (compiling=False, playing=False)
+2026-12-18 22:01:00  watcher loaded (compiling=False, playing=False)
+2026-12-18 22:01:01  started gear tricks test
+2026-12-18 22:01:03  watcher loaded (compiling=False, playing=False)
+2026-12-18 22:01:05  watcher loaded (compiling=False, playing=False)
+2026-12-18 22:01:05  watcher loaded (compiling=False, playing=False)
+2026-12-18 22:02:06  refreshed
+2026-12-18 22:02:11  watcher loaded (compiling=False, playing=False)
+2026-12-18 22:02:13  started gear tricks test
+2026-12-18 22:02:14  watcher loaded (compiling=False, playing=False)
+2026-12-18 22:02:15  watcher loaded (compiling=False, playing=False)
+2026-12-18 22:02:18  watcher loaded (compiling=False, playing=False)
+2026-12-18 22:02:18  watcher loaded (compiling=False, playing=False)
+2026-12-18 22:03:14  started gear tricks test
+2026-12-18 22:03:17  watcher loaded (compiling=False, playing=False)
+2026-12-18 22:03:19  watcher loaded (compiling=False, playing=False)
+2026-12-18 22:03:19  watcher loaded (compiling=False, playing=False)
+2026-12-18 22:04:10  started mission tests
+2026-12-18 22:04:12  watcher loaded (compiling=False, playing=False)
+2026-12-18 22:04:15  watcher loaded (compiling=False, playing=False)
+2026-12-18 22:07:06  saved scene and assets
+2026-12-18 22:09:07  watcher loaded (compiling=False, playing=False)
+2026-12-18 22:09:10  watcher loaded (compiling=False, playing=False)
+2026-12-18 22:09:10  watcher loaded (compiling=False, playing=False)
+2026-12-18 22:15:08  'refresh' ignored: already in play mode
+2026-12-18 22:16:43  'killcam' ignored: already in play mode
+2026-12-18 22:18:17  status: playing=True, paused=False
+2026-12-18 22:18:27  status: playing=True, paused=False
+2026-12-18 22:18:37  status: playing=True, paused=False
+2026-12-18 22:18:47  status: playing=True, paused=False
+2026-12-18 22:18:57  status: playing=True, paused=False
+2026-12-18 22:19:07  status: playing=True, paused=False
+2026-12-18 22:19:17  status: playing=True, paused=False
+2026-12-18 22:19:26  status: playing=True, paused=False
+2026-12-18 22:19:37  status: playing=True, paused=False
+2026-12-18 22:19:47  status: playing=True, paused=False
+2026-12-18 22:19:57  status: playing=True, paused=False
+2026-12-18 22:20:07  status: playing=True, paused=False
+2026-12-18 22:20:17  status: playing=True, paused=False
+2026-12-18 22:20:27  status: playing=True, paused=False
+2026-12-18 22:20:37  status: playing=True, paused=False
+2026-12-18 22:20:47  status: playing=True, paused=False
+2026-12-18 22:21:00  status: playing=True, paused=False
+2026-12-18 22:21:10  status: playing=True, paused=False
+2026-12-18 22:21:20  status: playing=True, paused=False
+2026-12-18 22:21:30  status: playing=True, paused=False
+2026-12-18 22:21:40  status: playing=True, paused=False
+2026-12-18 22:21:51  status: playing=True, paused=False
+2026-12-18 22:22:01  status: playing=True, paused=False
+2026-12-18 22:22:10  status: playing=True, paused=False
+2026-12-18 22:22:20  status: playing=True, paused=False
+2026-12-18 22:22:31  status: playing=True, paused=False
+2026-12-18 22:22:40  status: playing=True, paused=False
+2026-12-18 22:22:51  status: playing=True, paused=False
+2026-12-18 22:23:01  status: playing=True, paused=False
+2026-12-18 22:23:11  status: playing=True, paused=False
+2026-12-18 22:23:20  status: playing=True, paused=False
+2026-12-18 22:23:30  status: playing=True, paused=False
+2026-12-18 22:26:09  watcher loaded (compiling=False, playing=False)
+2026-12-18 22:26:13  watcher loaded (compiling=False, playing=False)
+2026-12-18 22:26:13  watcher loaded (compiling=False, playing=False)
+2026-12-18 22:26:14  refreshed
+2026-12-18 22:26:30  started kill shot test
+2026-12-18 22:26:33  watcher loaded (compiling=False, playing=False)
+2026-12-18 22:26:36  watcher loaded (compiling=False, playing=False)
+2026-12-18 22:26:36  watcher loaded (compiling=False, playing=False)
+2026-12-18 22:27:48  refreshed
+2026-12-18 22:28:27  started kill shot test
+2026-12-18 22:28:30  watcher loaded (compiling=False, playing=False)
+2026-12-18 22:28:33  watcher loaded (compiling=False, playing=False)
+2026-12-18 22:28:33  watcher loaded (compiling=False, playing=False)
+2026-12-18 22:29:02  saved scene and assets
+2026-12-18 22:31:06  watcher loaded (compiling=False, playing=False)
+2026-12-18 22:31:09  watcher loaded (compiling=False, playing=False)
+2026-12-18 22:35:41  'refresh' ignored: already in play mode
+2026-12-18 22:37:46  status: playing=True, paused=False
+2026-12-18 22:37:56  status: playing=True, paused=False
+2026-12-18 22:38:06  status: playing=True, paused=False
+2026-12-18 22:38:16  status: playing=True, paused=False
+2026-12-18 22:38:27  status: playing=True, paused=False
+2026-12-18 22:38:37  status: playing=True, paused=False
+2026-12-18 22:38:47  status: playing=True, paused=False
+2026-12-18 22:38:56  status: playing=True, paused=False
+2026-12-18 22:39:06  status: playing=True, paused=False
+2026-12-18 22:39:16  status: playing=True, paused=False
+2026-12-18 22:39:26  status: playing=True, paused=False
+2026-12-18 22:39:37  status: playing=True, paused=False
+2026-12-18 22:39:47  status: playing=True, paused=False
+2026-12-18 22:39:56  status: playing=True, paused=False
+2026-12-18 22:40:07  status: playing=True, paused=False
+2026-12-18 22:40:17  status: playing=True, paused=False
+2026-12-18 22:41:49  watcher loaded (compiling=False, playing=False)
+2026-12-18 22:41:53  watcher loaded (compiling=False, playing=False)
+2026-12-18 22:41:53  watcher loaded (compiling=False, playing=False)
+2026-12-18 22:41:56  refreshed
+2026-12-18 22:42:10  started kill shot test
+2026-12-18 22:42:13  watcher loaded (compiling=False, playing=False)
+2026-12-18 22:42:16  watcher loaded (compiling=False, playing=False)
+2026-12-18 22:42:16  watcher loaded (compiling=False, playing=False)
+2026-12-18 22:42:53  started house collapse test
+2026-12-18 22:42:55  watcher loaded (compiling=False, playing=False)
+2026-12-18 22:42:58  watcher loaded (compiling=False, playing=False)
+2026-12-18 22:43:17  started mission tests
+2026-12-18 22:43:19  watcher loaded (compiling=False, playing=False)
+2026-12-18 22:43:22  watcher loaded (compiling=False, playing=False)
+2026-12-18 22:46:15  'refresh' ignored: already in play mode
+2026-12-18 22:47:52  'missions' ignored: already in play mode
+2026-12-18 22:48:09  watcher loaded (compiling=False, playing=False)
+2026-12-18 22:48:12  watcher loaded (compiling=False, playing=False)
+2026-12-18 22:48:12  watcher loaded (compiling=False, playing=False)
+2026-12-18 22:48:22  started mission tests
+2026-12-18 22:48:24  watcher loaded (compiling=False, playing=False)
+2026-12-18 22:48:27  watcher loaded (compiling=False, playing=False)
+2026-12-18 22:48:27  watcher loaded (compiling=False, playing=False)
+2026-12-18 22:53:21  saved scene and assets
+2026-12-18 23:53:48  watcher loaded (compiling=False, playing=False)
+2026-12-18 23:53:51  watcher loaded (compiling=False, playing=False)
+2026-12-18 23:53:51  watcher loaded (compiling=False, playing=False)
+2026-12-18 23:53:52  refreshed
+2026-12-18 23:53:56  watcher loaded (compiling=False, playing=False)
+2026-12-18 23:54:00  watcher loaded (compiling=False, playing=False)
+2026-12-18 23:54:00  watcher loaded (compiling=False, playing=False)
+2026-12-18 23:54:38  refreshed
+2026-12-18 23:54:44  watcher loaded (compiling=False, playing=False)
+2026-12-18 23:54:48  watcher loaded (compiling=False, playing=False)
+2026-12-18 23:54:48  watcher loaded (compiling=False, playing=False)
+2026-12-18 23:54:50  started touch controls test
+2026-12-18 23:54:52  watcher loaded (compiling=False, playing=False)
+2026-12-18 23:54:54  watcher loaded (compiling=False, playing=False)
+2026-12-18 23:55:28  refreshed
+2026-12-18 23:55:33  watcher loaded (compiling=False, playing=False)
+2026-12-18 23:55:36  watcher loaded (compiling=False, playing=False)
+2026-12-18 23:55:36  watcher loaded (compiling=False, playing=False)
+2026-12-18 23:55:39  started touch controls test
+2026-12-18 23:55:41  watcher loaded (compiling=False, playing=False)
+2026-12-18 23:55:44  watcher loaded (compiling=False, playing=False)
+2026-12-18 23:55:44  watcher loaded (compiling=False, playing=False)
+2026-12-18 23:56:19  refreshed
+2026-12-18 23:56:25  watcher loaded (compiling=False, playing=False)
+2026-12-18 23:56:28  watcher loaded (compiling=False, playing=False)
+2026-12-18 23:56:28  watcher loaded (compiling=False, playing=False)
+2026-12-18 23:57:00  refreshed
+2026-12-18 23:57:07  watcher loaded (compiling=False, playing=False)
+2026-12-18 23:57:10  watcher loaded (compiling=False, playing=False)
+2026-12-18 23:57:10  watcher loaded (compiling=False, playing=False)
+2026-12-18 23:58:50  saved scene and assets
+2026-12-18 23:58:56  starting iPhone build
+2026-12-19 00:04:42  watcher loaded (compiling=False, playing=False)
+2026-12-19 00:04:52  starting iPhone build
+2026-12-19 00:04:58  watcher loaded (compiling=False, playing=False)
+2026-12-19 00:04:58  watcher loaded (compiling=False, playing=False)
+2026-12-19 00:09:14  watcher loaded (compiling=False, playing=False)
+2026-12-19 00:09:17  watcher loaded (compiling=False, playing=False)
+2026-12-19 00:12:29  refreshed
+2026-12-19 00:12:36  watcher loaded (compiling=False, playing=False)
+2026-12-19 00:12:38  watcher loaded (compiling=False, playing=False)
+2026-12-19 00:12:38  watcher loaded (compiling=False, playing=False)
+2026-12-19 00:13:11  checking Xcode and devices
+2026-12-19 00:13:59  refreshed
+2026-12-19 00:14:02  watcher loaded (compiling=False, playing=False)
+2026-12-19 00:14:05  watcher loaded (compiling=False, playing=False)
+2026-12-19 00:14:05  watcher loaded (compiling=False, playing=False)
+2026-12-19 00:14:09  checking Xcode and devices
+2026-12-19 00:14:26  checking Xcode and devices
+2026-12-19 00:14:44  checking Xcode and devices
+2026-12-19 00:15:03  checking Xcode and devices
+2026-12-19 00:15:21  checking Xcode and devices
+2026-12-19 00:15:39  checking Xcode and devices
+2026-12-19 00:15:57  checking Xcode and devices
+2026-12-19 00:16:38  checking Xcode and devices
+2026-12-19 00:19:35  checking Xcode and devices
+2026-12-19 00:20:09  refreshed
+2026-12-19 00:20:13  watcher loaded (compiling=False, playing=False)
+2026-12-19 00:20:16  watcher loaded (compiling=False, playing=False)
+2026-12-19 00:20:20  checking Xcode and devices
+2026-12-19 00:22:54  checking Xcode and devices
+2026-12-19 00:24:43  refreshed
+2026-12-19 00:24:47  'iosdeploy' ignored: editor is compiling
+2026-12-19 00:25:06  watcher loaded (compiling=False, playing=False)
+2026-12-19 00:25:14  watcher loaded (compiling=False, playing=False)
+2026-12-19 00:25:14  watcher loaded (compiling=False, playing=False)
+2026-12-19 00:25:55  deploying to the iPhone
+2026-12-19 00:30:11  deploying to the iPhone
+2026-12-19 00:33:24  refreshed
+2026-12-19 00:33:33  watcher loaded (compiling=False, playing=False)
+2026-12-19 00:33:37  deploying to the iPhone
+2026-12-19 00:33:38  watcher loaded (compiling=False, playing=False)
+2026-12-19 00:33:38  watcher loaded (compiling=False, playing=False)
+2026-12-19 00:41:07  refreshed
+2026-12-19 00:41:11  watcher loaded (compiling=False, playing=False)
+2026-12-19 00:41:14  watcher loaded (compiling=False, playing=False)
+2026-12-19 00:41:14  watcher loaded (compiling=False, playing=False)
+2026-12-19 00:41:15  deploying to the iPhone
+2026-12-19 00:46:17  refreshed
+2026-12-19 00:46:22  watcher loaded (compiling=False, playing=False)
+2026-12-19 00:46:24  watcher loaded (compiling=False, playing=False)
+2026-12-19 00:46:24  watcher loaded (compiling=False, playing=False)
+2026-12-19 00:46:26  capturing the phone's console
+2026-12-19 00:48:14  refreshed
+2026-12-19 00:48:20  watcher loaded (compiling=False, playing=False)
+2026-12-19 00:48:23  watcher loaded (compiling=False, playing=False)
+2026-12-19 00:48:23  watcher loaded (compiling=False, playing=False)
+2026-12-19 00:48:24  made shader keeper materials
+2026-12-19 00:48:45  saved scene and assets
+2026-12-19 00:48:50  starting iPhone build
+2026-12-19 00:49:06  starting iPhone build
+2026-12-19 00:52:20  refreshed
+2026-12-19 00:52:26  watcher loaded (compiling=False, playing=False)
+2026-12-19 00:52:29  starting iPhone build
+2026-12-19 00:52:30  watcher loaded (compiling=False, playing=False)
+2026-12-19 00:52:30  watcher loaded (compiling=False, playing=False)
+2026-12-19 00:53:16  watcher loaded (compiling=False, playing=False)
+2026-12-19 00:53:20  deploying to the iPhone
+2026-12-19 00:53:20  watcher loaded (compiling=False, playing=False)
+2026-12-19 00:53:20  watcher loaded (compiling=False, playing=False)
+2026-12-19 00:54:53  capturing the phone's console
+2026-12-19 00:56:05  refreshed
+2026-12-19 00:56:12  watcher loaded (compiling=False, playing=False)
+2026-12-19 00:56:13  starting iPhone build
+2026-12-19 00:56:16  watcher loaded (compiling=False, playing=False)
+2026-12-19 00:56:16  watcher loaded (compiling=False, playing=False)
+2026-12-19 00:57:31  watcher loaded (compiling=False, playing=False)
+2026-12-19 00:57:33  watcher loaded (compiling=False, playing=False)
+2026-12-19 00:57:33  watcher loaded (compiling=False, playing=False)
+2026-12-19 01:00:32  deploying to the iPhone
+2026-12-19 01:02:03  capturing the phone's console
+2026-12-19 01:10:13  refreshed
+2026-12-19 01:10:21  watcher loaded (compiling=False, playing=False)
+2026-12-19 01:10:23  watcher loaded (compiling=False, playing=False)
+2026-12-19 01:10:23  watcher loaded (compiling=False, playing=False)
+2026-12-19 01:10:27  starting iPhone build
+2026-12-19 01:11:37  watcher loaded (compiling=False, playing=False)
+2026-12-19 01:11:39  watcher loaded (compiling=False, playing=False)
+2026-12-19 01:13:10  deploying to the iPhone
+2026-12-19 01:14:27  running the phone self-check
+2026-12-19 01:16:01  refreshed
+2026-12-19 01:16:04  watcher loaded (compiling=False, playing=False)
+2026-12-19 01:16:06  watcher loaded (compiling=False, playing=False)
+2026-12-19 01:16:08  starting iPhone build
+2026-12-19 01:16:49  watcher loaded (compiling=False, playing=False)
+2026-12-19 01:16:51  watcher loaded (compiling=False, playing=False)
+2026-12-19 01:16:51  watcher loaded (compiling=False, playing=False)
+2026-12-19 01:18:32  deploying to the iPhone
+2026-12-19 01:19:33  running the phone self-check
+2026-12-19 01:20:41  running the phone self-check
+2026-12-19 01:22:09  refreshed
+2026-12-19 01:22:13  watcher loaded (compiling=False, playing=False)
+2026-12-19 01:22:15  watcher loaded (compiling=False, playing=False)
+2026-12-19 01:22:15  watcher loaded (compiling=False, playing=False)
+2026-12-19 01:22:17  starting iPhone build
+2026-12-19 01:22:37  watcher loaded (compiling=False, playing=False)
+2026-12-19 01:22:39  watcher loaded (compiling=False, playing=False)
+2026-12-19 01:22:39  watcher loaded (compiling=False, playing=False)
+2026-12-19 01:24:41  deploying to the iPhone
+2026-12-19 01:25:39  running the phone self-check
+2026-12-19 01:26:25  capturing the phone's console
+2026-12-19 01:27:22  capturing the phone's console
+2026-12-19 01:28:49  refreshed
+2026-12-19 01:28:53  watcher loaded (compiling=False, playing=False)
+2026-12-19 01:28:55  watcher loaded (compiling=False, playing=False)
+2026-12-19 01:28:57  editor quality: Mobile
+2026-12-19 01:29:01  started character shots
+2026-12-19 01:29:03  watcher loaded (compiling=False, playing=False)
+2026-12-19 01:29:04  watcher loaded (compiling=False, playing=False)
+2026-12-19 01:29:04  watcher loaded (compiling=False, playing=False)
+2026-12-19 01:30:03  refreshed
+2026-12-19 01:30:06  watcher loaded (compiling=False, playing=False)
+2026-12-19 01:30:08  watcher loaded (compiling=False, playing=False)
+2026-12-19 01:30:08  watcher loaded (compiling=False, playing=False)
+2026-12-19 01:30:08  editor quality: PC
+2026-12-19 01:30:13  starting iPhone build
+2026-12-19 01:30:49  watcher loaded (compiling=False, playing=False)
+2026-12-19 01:30:51  watcher loaded (compiling=False, playing=False)
+2026-12-19 01:30:51  watcher loaded (compiling=False, playing=False)
+2026-12-19 01:32:14  deploying to the iPhone
+2026-12-19 01:34:05  running the phone self-check
+2026-12-19 01:34:56  capturing the phone's console
+2026-12-19 01:36:07  refreshed
+2026-12-19 01:36:12  watcher loaded (compiling=False, playing=False)
+2026-12-19 01:36:13  starting iPhone build
+2026-12-19 01:36:14  watcher loaded (compiling=False, playing=False)
+2026-12-19 01:36:14  watcher loaded (compiling=False, playing=False)
+2026-12-19 01:36:49  watcher loaded (compiling=False, playing=False)
+2026-12-19 01:36:51  watcher loaded (compiling=False, playing=False)
+2026-12-19 01:36:51  watcher loaded (compiling=False, playing=False)
+2026-12-19 01:36:54  deploying to the iPhone
+2026-12-19 01:38:50  running the phone self-check
+2026-12-19 01:40:30  refreshed
+2026-12-19 01:40:35  watcher loaded (compiling=False, playing=False)
+2026-12-19 01:40:37  watcher loaded (compiling=False, playing=False)
+2026-12-19 01:40:37  watcher loaded (compiling=False, playing=False)
+2026-12-19 01:40:38  starting iPhone build
+2026-12-19 01:41:18  watcher loaded (compiling=False, playing=False)
+2026-12-19 01:41:20  watcher loaded (compiling=False, playing=False)
+2026-12-19 01:41:20  deploying to the iPhone
+2026-12-19 01:43:08  running the phone self-check
+2026-12-19 01:43:11  running the phone self-check
+2026-12-19 01:44:19  refreshed
+2026-12-19 01:45:31  unknown command 'xcrun'
+2026-12-19 01:46:36  refreshed
+2026-12-19 01:46:40  watcher loaded (compiling=False, playing=False)
+2026-12-19 01:46:41  watcher loaded (compiling=False, playing=False)
+2026-12-19 01:46:41  watcher loaded (compiling=False, playing=False)
+2026-12-19 01:46:44  running xcrun
+2026-12-19 01:47:35  refreshed
+2026-12-19 01:47:38  watcher loaded (compiling=False, playing=False)
+2026-12-19 01:47:40  watcher loaded (compiling=False, playing=False)
+2026-12-19 01:47:40  watcher loaded (compiling=False, playing=False)
+2026-12-19 01:47:42  running mac.sh
+2026-12-19 01:49:04  built for the simulator
+2026-12-19 01:49:08  watcher loaded (compiling=False, playing=False)
+2026-12-19 01:49:09  watcher loaded (compiling=False, playing=False)
+2026-12-19 01:49:10  running mac.sh
+2026-12-19 01:52:28  running mac.sh
+2026-12-19 01:54:38  refreshed
+2026-12-19 01:54:42  watcher loaded (compiling=False, playing=False)
+2026-12-19 01:54:44  watcher loaded (compiling=False, playing=False)
+2026-12-19 01:54:44  watcher loaded (compiling=False, playing=False)
+2026-12-19 01:55:22  built for the simulator
+2026-12-19 01:55:28  watcher loaded (compiling=False, playing=False)
+2026-12-19 01:55:29  running mac.sh
+2026-12-19 01:55:30  watcher loaded (compiling=False, playing=False)
+2026-12-19 01:55:30  watcher loaded (compiling=False, playing=False)
+2026-12-19 01:58:50  refreshed
+2026-12-19 02:24:00  built for the simulator
+2026-12-19 02:24:03  watcher loaded (compiling=False, playing=False)
+2026-12-19 02:24:05  running mac.sh
+2026-12-19 02:24:05  watcher loaded (compiling=False, playing=False)
+2026-12-19 02:24:05  watcher loaded (compiling=False, playing=False)
+2026-12-19 02:26:34  refreshed
+2026-12-19 02:26:40  watcher loaded (compiling=False, playing=False)
+2026-12-19 02:26:42  watcher loaded (compiling=False, playing=False)
+2026-12-19 02:26:42  watcher loaded (compiling=False, playing=False)
+2026-12-19 02:49:42  built for the simulator
+2026-12-19 02:49:53  running mac.sh
+2026-12-19 02:51:59  refreshed
+2026-12-19 02:52:05  watcher loaded (compiling=False, playing=False)
+2026-12-19 02:52:07  watcher loaded (compiling=False, playing=False)
+2026-12-19 02:52:49  refreshed
+2026-12-19 02:53:31  refreshed
+2026-12-19 02:56:00  started expedition test
+2026-12-19 02:56:08  watcher loaded (compiling=False, playing=False)
+2026-12-19 02:56:10  watcher loaded (compiling=False, playing=False)
+2026-12-19 02:56:10  watcher loaded (compiling=False, playing=False)
+2026-12-19 02:58:49  refreshed
+2026-12-19 02:58:53  watcher loaded (compiling=False, playing=False)
+2026-12-19 02:58:55  watcher loaded (compiling=False, playing=False)
+2026-12-19 02:59:00  made shader keeper materials
+2026-12-19 02:59:08  started expedition test
+2026-12-19 02:59:09  watcher loaded (compiling=False, playing=False)
+2026-12-19 02:59:11  watcher loaded (compiling=False, playing=False)
+2026-12-19 03:04:55  stopped play mode
+2026-12-19 03:04:59  watcher loaded (compiling=False, playing=False)
+2026-12-19 03:05:01  watcher loaded (compiling=False, playing=False)
+2026-12-19 03:05:02  refreshed
+2026-12-19 03:05:09  started expedition test
+2026-12-19 03:05:11  watcher loaded (compiling=False, playing=False)
+2026-12-19 03:05:13  watcher loaded (compiling=False, playing=False)
+2026-12-19 03:05:13  watcher loaded (compiling=False, playing=False)
+2026-12-19 03:08:18  refreshed
+2026-12-19 03:08:22  watcher loaded (compiling=False, playing=False)
+2026-12-19 03:08:23  watcher loaded (compiling=False, playing=False)
+2026-12-19 03:08:29  started expedition test
+2026-12-19 03:08:30  watcher loaded (compiling=False, playing=False)
+2026-12-19 03:08:32  watcher loaded (compiling=False, playing=False)
+2026-12-19 03:08:32  watcher loaded (compiling=False, playing=False)
+2026-12-19 03:09:51  refreshed
+2026-12-19 03:10:27  refreshed
+2026-12-19 03:10:31  watcher loaded (compiling=False, playing=False)
+2026-12-19 03:10:32  watcher loaded (compiling=False, playing=False)
+2026-12-19 03:10:32  watcher loaded (compiling=False, playing=False)
+2026-12-19 03:10:36  started expedition test
+2026-12-19 03:10:37  watcher loaded (compiling=False, playing=False)
+2026-12-19 03:10:39  watcher loaded (compiling=False, playing=False)
+2026-12-19 03:13:11  refreshed
+2026-12-19 03:13:17  watcher loaded (compiling=False, playing=False)
+2026-12-19 03:13:18  watcher loaded (compiling=False, playing=False)
+2026-12-19 03:13:44  refreshed
+2026-12-19 03:13:47  watcher loaded (compiling=False, playing=False)
+2026-12-19 03:13:49  watcher loaded (compiling=False, playing=False)
+2026-12-19 03:13:49  started newest boss simulation
+2026-12-19 03:13:50  watcher loaded (compiling=False, playing=False)
+2026-12-19 03:13:52  watcher loaded (compiling=False, playing=False)
+2026-12-19 03:13:52  watcher loaded (compiling=False, playing=False)
+2026-12-19 03:15:34  refreshed
+2026-12-19 03:15:38  watcher loaded (compiling=False, playing=False)
+2026-12-19 03:15:39  watcher loaded (compiling=False, playing=False)
+2026-12-19 03:15:39  watcher loaded (compiling=False, playing=False)
+2026-12-19 03:15:41  started mission tests
+2026-12-19 03:15:42  watcher loaded (compiling=False, playing=False)
+2026-12-19 03:15:44  watcher loaded (compiling=False, playing=False)
+2026-12-19 03:15:44  watcher loaded (compiling=False, playing=False)
+2026-12-19 03:20:29  refreshed
+2026-12-19 03:20:33  watcher loaded (compiling=False, playing=False)
+2026-12-19 03:20:35  watcher loaded (compiling=False, playing=False)
+2026-12-19 03:20:35  watcher loaded (compiling=False, playing=False)
+2026-12-19 03:27:04  built for the simulator
+2026-12-19 03:27:09  watcher loaded (compiling=False, playing=False)
+2026-12-19 03:27:11  watcher loaded (compiling=False, playing=False)
+2026-12-19 03:27:11  watcher loaded (compiling=False, playing=False)
+2026-12-19 07:33:34  refreshed
+2026-12-19 07:34:28  built for the simulator
+2026-12-19 07:34:32  watcher loaded (compiling=False, playing=False)
+2026-12-19 07:34:33  running mac.sh
+2026-12-19 07:34:34  watcher loaded (compiling=False, playing=False)
+2026-12-19 07:34:34  watcher loaded (compiling=False, playing=False)
+2026-12-19 07:37:30  refreshed
+2026-12-19 07:37:35  watcher loaded (compiling=False, playing=False)
+2026-12-19 07:37:36  started touch controls test
+2026-12-19 07:37:36  watcher loaded (compiling=False, playing=False)
+2026-12-19 07:37:37  watcher loaded (compiling=False, playing=False)
+2026-12-19 07:37:39  watcher loaded (compiling=False, playing=False)
+2026-12-19 07:37:39  watcher loaded (compiling=False, playing=False)
+2026-12-19 07:37:57  started expedition test
+2026-12-19 07:37:59  watcher loaded (compiling=False, playing=False)
+2026-12-19 07:38:01  watcher loaded (compiling=False, playing=False)
+2026-12-19 07:39:01  started gear tricks test
+2026-12-19 07:39:02  watcher loaded (compiling=False, playing=False)
+2026-12-19 07:39:04  watcher loaded (compiling=False, playing=False)
+2026-12-19 07:39:04  watcher loaded (compiling=False, playing=False)
+2026-12-19 07:39:50  starting iPhone build
+2026-12-19 11:11:27  'iosdeploy' ignored: editor is compiling
+2026-12-19 11:11:33  watcher loaded (compiling=False, playing=False)
+2026-12-19 11:11:36  watcher loaded (compiling=False, playing=False)
+2026-12-19 11:11:36  watcher loaded (compiling=False, playing=False)
+2026-12-19 11:16:36  refreshed
+2026-12-19 11:16:47  watcher loaded (compiling=False, playing=False)
+2026-12-19 11:16:48  started newest boss simulation
+2026-12-19 11:16:49  watcher loaded (compiling=False, playing=False)
+2026-12-19 11:16:49  watcher loaded (compiling=False, playing=False)
+2026-12-19 11:16:50  watcher loaded (compiling=False, playing=False)
+2026-12-19 11:16:53  watcher loaded (compiling=False, playing=False)
+2026-12-19 11:19:29  refreshed
+2026-12-19 11:19:35  watcher loaded (compiling=False, playing=False)
+2026-12-19 11:19:38  watcher loaded (compiling=False, playing=False)
+2026-12-19 11:19:38  watcher loaded (compiling=False, playing=False)
+2026-12-19 11:19:43  refreshed
+2026-12-19 11:19:48  watcher loaded (compiling=False, playing=False)
+2026-12-19 11:19:49  started expedition test
+2026-12-19 11:19:50  watcher loaded (compiling=False, playing=False)
+2026-12-19 11:19:50  watcher loaded (compiling=False, playing=False)
+2026-12-19 11:19:51  watcher loaded (compiling=False, playing=False)
+2026-12-19 11:19:54  watcher loaded (compiling=False, playing=False)
+2026-12-19 11:33:42  watcher loaded (compiling=False, playing=False)
+2026-12-19 11:33:45  watcher loaded (compiling=False, playing=False)
+2026-12-19 11:33:45  watcher loaded (compiling=False, playing=False)
+2026-12-19 11:36:53  refreshed
+2026-12-19 11:37:01  watcher loaded (compiling=False, playing=False)
+2026-12-19 11:37:04  watcher loaded (compiling=False, playing=False)
+2026-12-19 11:37:04  watcher loaded (compiling=False, playing=False)
+2026-12-19 11:37:07  started drowned city test
+2026-12-19 11:37:10  watcher loaded (compiling=False, playing=False)
+2026-12-19 11:37:12  watcher loaded (compiling=False, playing=False)
+2026-12-19 11:37:12  watcher loaded (compiling=False, playing=False)
+2026-12-19 11:37:59  refreshed
+2026-12-19 11:38:05  watcher loaded (compiling=False, playing=False)
+2026-12-19 11:38:06  started drowned city test
+2026-12-19 11:38:08  watcher loaded (compiling=False, playing=False)
+2026-12-19 11:38:08  watcher loaded (compiling=False, playing=False)
+2026-12-19 11:38:11  watcher loaded (compiling=False, playing=False)
+2026-12-19 11:39:29  refreshed
+2026-12-19 11:39:43  watcher loaded (compiling=False, playing=False)
+2026-12-19 11:39:44  started newest boss simulation
+2026-12-19 11:39:46  watcher loaded (compiling=False, playing=False)
+2026-12-19 11:39:46  watcher loaded (compiling=False, playing=False)
+2026-12-19 11:39:47  watcher loaded (compiling=False, playing=False)
+2026-12-19 11:39:50  watcher loaded (compiling=False, playing=False)
+2026-12-19 11:39:50  watcher loaded (compiling=False, playing=False)
+2026-12-20 02:11:46  refreshed
+2026-12-20 07:41:55  watcher loaded (compiling=False, playing=False)
+2026-12-20 07:41:57  started newest boss simulation
+2026-12-20 07:41:59  watcher loaded (compiling=False, playing=False)
+2026-12-20 07:41:59  watcher loaded (compiling=False, playing=False)
+2026-12-20 07:42:00  watcher loaded (compiling=False, playing=False)
+2026-12-20 07:42:04  watcher loaded (compiling=False, playing=False)
+2026-12-20 07:42:04  watcher loaded (compiling=False, playing=False)
+2026-12-20 07:48:17  refreshed
+2026-12-20 07:48:24  watcher loaded (compiling=False, playing=False)
+2026-12-20 07:48:25  started newest boss simulation
+2026-12-20 07:48:27  watcher loaded (compiling=False, playing=False)
+2026-12-20 07:48:27  watcher loaded (compiling=False, playing=False)
+2026-12-20 07:48:27  watcher loaded (compiling=False, playing=False)
+2026-12-20 07:48:30  watcher loaded (compiling=False, playing=False)
+2026-12-20 07:48:30  watcher loaded (compiling=False, playing=False)
+2026-12-20 07:54:08  refreshed
+2026-12-20 07:54:14  watcher loaded (compiling=False, playing=False)
+2026-12-20 07:54:15  started newest boss simulation
+2026-12-20 07:54:17  watcher loaded (compiling=False, playing=False)
+2026-12-20 07:54:17  watcher loaded (compiling=False, playing=False)
+2026-12-20 07:54:17  watcher loaded (compiling=False, playing=False)
+2026-12-20 07:54:20  watcher loaded (compiling=False, playing=False)
+2026-12-20 07:54:20  watcher loaded (compiling=False, playing=False)
+2026-12-20 07:59:55  refreshed
+2026-12-20 08:00:01  watcher loaded (compiling=False, playing=False)
+2026-12-20 08:00:02  started newest boss simulation
+2026-12-20 08:00:04  watcher loaded (compiling=False, playing=False)
+2026-12-20 08:00:04  watcher loaded (compiling=False, playing=False)
+2026-12-20 08:00:05  watcher loaded (compiling=False, playing=False)
+2026-12-20 08:00:08  watcher loaded (compiling=False, playing=False)
+2026-12-20 08:00:08  watcher loaded (compiling=False, playing=False)
+2026-12-20 08:05:48  refreshed
+2026-12-20 08:05:53  watcher loaded (compiling=False, playing=False)
+2026-12-20 08:05:55  started newest boss simulation
+2026-12-20 08:05:56  watcher loaded (compiling=False, playing=False)
+2026-12-20 08:05:56  watcher loaded (compiling=False, playing=False)
+2026-12-20 08:05:58  watcher loaded (compiling=False, playing=False)
+2026-12-20 08:06:01  watcher loaded (compiling=False, playing=False)
+2026-12-20 08:07:41  refreshed
+2026-12-20 08:07:47  watcher loaded (compiling=False, playing=False)
+2026-12-20 08:07:49  started newest boss simulation
+2026-12-20 08:07:50  watcher loaded (compiling=False, playing=False)
+2026-12-20 08:07:50  watcher loaded (compiling=False, playing=False)
+2026-12-20 08:07:51  watcher loaded (compiling=False, playing=False)
+2026-12-20 08:07:54  watcher loaded (compiling=False, playing=False)
+2026-12-20 08:13:28  refreshed
+2026-12-20 08:13:34  watcher loaded (compiling=False, playing=False)
+2026-12-20 08:13:36  started newest boss simulation
+2026-12-20 08:13:38  watcher loaded (compiling=False, playing=False)
+2026-12-20 08:13:38  watcher loaded (compiling=False, playing=False)
+2026-12-20 08:13:39  watcher loaded (compiling=False, playing=False)
+2026-12-20 08:13:42  watcher loaded (compiling=False, playing=False)
+2026-12-20 08:13:42  watcher loaded (compiling=False, playing=False)
+2026-12-20 08:19:37  refreshed
+2026-12-20 08:19:45  watcher loaded (compiling=False, playing=False)
+2026-12-20 08:19:48  watcher loaded (compiling=False, playing=False)
+2026-12-20 08:19:48  watcher loaded (compiling=False, playing=False)
+2026-12-20 08:19:49  started newest boss simulation
+2026-12-20 08:19:52  watcher loaded (compiling=False, playing=False)
+2026-12-20 08:19:55  watcher loaded (compiling=False, playing=False)
+2026-12-20 08:19:55  watcher loaded (compiling=False, playing=False)
+2026-12-20 08:21:14  refreshed
+2026-12-20 08:21:20  watcher loaded (compiling=False, playing=False)
+2026-12-20 08:21:22  started bonefields test
+2026-12-20 08:21:23  watcher loaded (compiling=False, playing=False)
+2026-12-20 08:21:23  watcher loaded (compiling=False, playing=False)
+2026-12-20 08:21:24  watcher loaded (compiling=False, playing=False)
+2026-12-20 08:21:27  watcher loaded (compiling=False, playing=False)
+2026-12-20 08:21:27  watcher loaded (compiling=False, playing=False)
+2026-12-20 08:22:00  refreshed
+2026-12-20 08:22:07  watcher loaded (compiling=False, playing=False)
+2026-12-20 08:23:13  started bonefields test
+2026-12-20 08:23:16  watcher loaded (compiling=False, playing=False)
+2026-12-20 08:23:18  watcher loaded (compiling=False, playing=False)
+2026-12-20 08:23:20  watcher loaded (compiling=False, playing=False)
+2026-12-20 08:23:20  watcher loaded (compiling=False, playing=False)
+2026-12-20 08:23:29  'bones' ignored: already in play mode
+2026-12-20 08:24:46  refreshed
+2026-12-20 08:24:51  watcher loaded (compiling=False, playing=False)
+2026-12-20 08:24:52  started bonefields test
+2026-12-20 08:24:53  watcher loaded (compiling=False, playing=False)
+2026-12-20 08:24:53  watcher loaded (compiling=False, playing=False)
+2026-12-20 08:24:54  watcher loaded (compiling=False, playing=False)
+2026-12-20 08:24:56  watcher loaded (compiling=False, playing=False)
+2026-12-20 08:24:56  watcher loaded (compiling=False, playing=False)
+2026-12-20 08:28:29  refreshed
+2026-12-20 08:30:42  refreshed
+2026-12-20 08:30:47  watcher loaded (compiling=False, playing=False)
+2026-12-20 08:30:49  watcher loaded (compiling=False, playing=False)
+2026-12-20 08:30:49  watcher loaded (compiling=False, playing=False)
+2026-12-20 08:31:42  refreshed
+2026-12-20 08:31:46  watcher loaded (compiling=False, playing=False)
+2026-12-20 08:31:48  watcher loaded (compiling=False, playing=False)
+2026-12-20 08:31:48  watcher loaded (compiling=False, playing=False)
+2026-12-20 08:31:56  started shifter test
+2026-12-20 08:31:58  watcher loaded (compiling=False, playing=False)
+2026-12-20 08:32:00  watcher loaded (compiling=False, playing=False)
+2026-12-20 08:35:11  refreshed
+2026-12-20 08:35:15  watcher loaded (compiling=False, playing=False)
+2026-12-20 08:35:17  watcher loaded (compiling=False, playing=False)
+2026-12-20 08:35:17  watcher loaded (compiling=False, playing=False)
+2026-12-20 08:35:20  started shifter test
+2026-12-20 08:35:22  watcher loaded (compiling=False, playing=False)
+2026-12-20 08:35:24  watcher loaded (compiling=False, playing=False)
+2026-12-20 08:38:20  refreshed
+2026-12-20 08:38:24  watcher loaded (compiling=False, playing=False)
+2026-12-20 08:38:26  watcher loaded (compiling=False, playing=False)
+2026-12-20 08:38:26  watcher loaded (compiling=False, playing=False)
+2026-12-20 08:38:28  started shifter test
+2026-12-20 08:38:30  watcher loaded (compiling=False, playing=False)
+2026-12-20 08:38:32  watcher loaded (compiling=False, playing=False)
+2026-12-20 08:38:32  watcher loaded (compiling=False, playing=False)
+2026-12-20 08:41:00  refreshed
+2026-12-20 08:41:04  watcher loaded (compiling=False, playing=False)
+2026-12-20 08:41:07  watcher loaded (compiling=False, playing=False)
+2026-12-20 08:41:10  started shifter test
+2026-12-20 08:41:12  watcher loaded (compiling=False, playing=False)
+2026-12-20 08:41:14  watcher loaded (compiling=False, playing=False)
+2026-12-20 08:41:14  watcher loaded (compiling=False, playing=False)
+2026-12-20 08:44:08  refreshed
+2026-12-20 08:44:12  watcher loaded (compiling=False, playing=False)
+2026-12-20 08:44:14  watcher loaded (compiling=False, playing=False)
+2026-12-20 08:44:14  watcher loaded (compiling=False, playing=False)
+2026-12-20 08:44:17  started shifter test
+2026-12-20 08:44:19  watcher loaded (compiling=False, playing=False)
+2026-12-20 08:44:21  watcher loaded (compiling=False, playing=False)
+2026-12-20 08:44:21  watcher loaded (compiling=False, playing=False)
+2026-12-20 08:46:52  refreshed
+2026-12-20 08:46:56  watcher loaded (compiling=False, playing=False)
+2026-12-20 08:46:58  watcher loaded (compiling=False, playing=False)
+2026-12-20 08:46:58  watcher loaded (compiling=False, playing=False)
+2026-12-20 08:49:20  started shifter test
+2026-12-20 08:49:26  watcher loaded (compiling=False, playing=False)
+2026-12-20 08:49:29  watcher loaded (compiling=False, playing=False)
+2026-12-20 08:49:29  watcher loaded (compiling=False, playing=False)
+2026-12-20 08:52:07  refreshed
+2026-12-20 08:52:11  watcher loaded (compiling=False, playing=False)
+2026-12-20 08:52:13  watcher loaded (compiling=False, playing=False)
+2026-12-20 08:52:13  watcher loaded (compiling=False, playing=False)
+2026-12-20 08:52:21  started shifter test
+2026-12-20 08:52:23  watcher loaded (compiling=False, playing=False)
+2026-12-20 08:52:26  watcher loaded (compiling=False, playing=False)
+2026-12-20 08:52:26  watcher loaded (compiling=False, playing=False)
+2026-12-20 08:55:02  refreshed
+2026-12-20 08:55:07  watcher loaded (compiling=False, playing=False)
+2026-12-20 08:55:09  watcher loaded (compiling=False, playing=False)
+2026-12-20 08:55:09  watcher loaded (compiling=False, playing=False)
+2026-12-20 08:55:19  started shifter test
+2026-12-20 08:55:21  watcher loaded (compiling=False, playing=False)
+2026-12-20 08:55:23  watcher loaded (compiling=False, playing=False)
+2026-12-20 08:55:23  watcher loaded (compiling=False, playing=False)
+2026-12-20 08:57:54  started mission tests
+2026-12-20 08:58:01  watcher loaded (compiling=False, playing=False)
+2026-12-20 08:58:03  watcher loaded (compiling=False, playing=False)
+2026-12-20 08:58:03  watcher loaded (compiling=False, playing=False)
+2026-12-20 09:02:56  started drowned city test
+2026-12-20 09:02:58  watcher loaded (compiling=False, playing=False)
+2026-12-20 09:03:00  watcher loaded (compiling=False, playing=False)
+2026-12-20 09:03:00  watcher loaded (compiling=False, playing=False)
+2026-12-20 09:09:12  refreshed
+2026-12-20 09:09:18  refreshed
+2026-12-20 09:11:30  refreshed
+2026-12-20 09:11:36  watcher loaded (compiling=False, playing=False)
+2026-12-20 09:11:39  watcher loaded (compiling=False, playing=False)
+2026-12-20 09:11:39  watcher loaded (compiling=False, playing=False)
+2026-12-20 09:12:13  refreshed
+2026-12-20 09:12:18  watcher loaded (compiling=False, playing=False)
+2026-12-20 09:12:20  watcher loaded (compiling=False, playing=False)
+2026-12-20 09:12:27  started newest boss simulation
+2026-12-20 09:12:29  watcher loaded (compiling=False, playing=False)
+2026-12-20 09:12:31  watcher loaded (compiling=False, playing=False)
+2026-12-20 09:12:31  watcher loaded (compiling=False, playing=False)
+2026-12-20 09:15:30  refreshed
+2026-12-20 09:15:35  watcher loaded (compiling=False, playing=False)
+2026-12-20 09:15:37  watcher loaded (compiling=False, playing=False)
+2026-12-20 09:15:37  watcher loaded (compiling=False, playing=False)
+2026-12-20 09:15:44  started newest boss simulation
+2026-12-20 09:15:46  watcher loaded (compiling=False, playing=False)
+2026-12-20 09:15:49  watcher loaded (compiling=False, playing=False)
+2026-12-20 09:15:49  watcher loaded (compiling=False, playing=False)
+2026-12-20 09:19:58  refreshed
+2026-12-20 09:20:03  watcher loaded (compiling=False, playing=False)
+2026-12-20 09:20:06  watcher loaded (compiling=False, playing=False)
+2026-12-20 09:20:06  watcher loaded (compiling=False, playing=False)
+2026-12-20 09:20:11  started newest boss simulation
+2026-12-20 09:20:13  watcher loaded (compiling=False, playing=False)
+2026-12-20 09:20:16  watcher loaded (compiling=False, playing=False)
+2026-12-20 09:20:16  watcher loaded (compiling=False, playing=False)
+2026-12-20 09:25:37  stopped play mode
+2026-12-20 09:25:42  watcher loaded (compiling=False, playing=False)
+2026-12-20 09:25:45  watcher loaded (compiling=False, playing=False)
+2026-12-20 09:25:45  refreshed
+2026-12-20 09:25:59  started newest boss simulation
+2026-12-20 09:26:02  watcher loaded (compiling=False, playing=False)
+2026-12-20 09:26:04  watcher loaded (compiling=False, playing=False)
+2026-12-20 09:26:04  watcher loaded (compiling=False, playing=False)
+2026-12-20 09:28:37  refreshed
+2026-12-20 09:28:42  watcher loaded (compiling=False, playing=False)
+2026-12-20 09:28:44  watcher loaded (compiling=False, playing=False)
+2026-12-20 09:28:44  watcher loaded (compiling=False, playing=False)
+2026-12-20 09:28:51  started newest boss simulation
+2026-12-20 09:28:53  watcher loaded (compiling=False, playing=False)
+2026-12-20 09:28:56  watcher loaded (compiling=False, playing=False)
+2026-12-20 09:28:56  watcher loaded (compiling=False, playing=False)
+2026-12-20 09:32:21  started newest boss simulation
+2026-12-20 09:32:24  watcher loaded (compiling=False, playing=False)
+2026-12-20 09:32:26  watcher loaded (compiling=False, playing=False)
+2026-12-20 09:32:26  watcher loaded (compiling=False, playing=False)
+2026-12-20 09:35:50  refreshed
+2026-12-20 09:35:54  watcher loaded (compiling=False, playing=False)
+2026-12-20 09:35:57  watcher loaded (compiling=False, playing=False)
+2026-12-20 09:35:57  watcher loaded (compiling=False, playing=False)
+2026-12-20 09:36:04  started newest boss simulation
+2026-12-20 09:36:06  watcher loaded (compiling=False, playing=False)
+2026-12-20 09:36:09  watcher loaded (compiling=False, playing=False)
+2026-12-20 09:36:09  watcher loaded (compiling=False, playing=False)
+2026-12-20 09:37:31  'refresh' ignored: already in play mode
+2026-12-20 09:37:38  watcher loaded (compiling=False, playing=False)
+2026-12-20 09:37:41  watcher loaded (compiling=False, playing=False)
+2026-12-20 09:37:41  watcher loaded (compiling=False, playing=False)
+2026-12-20 09:37:43  stopped play mode
+2026-12-20 09:37:50  started newest boss simulation
+2026-12-20 09:37:52  watcher loaded (compiling=False, playing=False)
+2026-12-20 09:37:55  watcher loaded (compiling=False, playing=False)
+2026-12-20 09:37:55  watcher loaded (compiling=False, playing=False)
+2026-12-20 09:42:01  refreshed
+2026-12-20 09:42:06  watcher loaded (compiling=False, playing=False)
+2026-12-20 09:42:09  watcher loaded (compiling=False, playing=False)
+2026-12-20 09:42:09  watcher loaded (compiling=False, playing=False)
+2026-12-20 09:42:16  started mission tests
+2026-12-20 09:42:18  watcher loaded (compiling=False, playing=False)
+2026-12-20 09:42:21  watcher loaded (compiling=False, playing=False)
+2026-12-20 09:42:21  watcher loaded (compiling=False, playing=False)
+2026-12-20 09:46:00  'menushots' ignored: already in play mode
+2026-12-20 09:47:12  started menu screenshots
+2026-12-20 09:47:15  watcher loaded (compiling=False, playing=False)
+2026-12-20 09:47:18  watcher loaded (compiling=False, playing=False)
+2026-12-20 09:47:18  watcher loaded (compiling=False, playing=False)
+2026-12-20 09:47:54  refreshed
+2026-12-20 09:47:59  watcher loaded (compiling=False, playing=False)
+2026-12-20 09:48:02  watcher loaded (compiling=False, playing=False)
+2026-12-20 09:48:02  watcher loaded (compiling=False, playing=False)
+2026-12-20 09:48:09  started menu screenshots
+2026-12-20 09:48:12  watcher loaded (compiling=False, playing=False)
+2026-12-20 09:48:15  watcher loaded (compiling=False, playing=False)
+2026-12-20 09:48:15  watcher loaded (compiling=False, playing=False)
+2026-12-20 12:34:54  watcher loaded (compiling=False, playing=False)
+2026-12-20 12:34:59  watcher loaded (compiling=False, playing=False)
+2026-12-20 12:34:59  watcher loaded (compiling=False, playing=False)
+2026-12-20 12:39:56  started expedition test
+2026-12-20 12:40:00  watcher loaded (compiling=False, playing=False)
+2026-12-20 12:40:05  watcher loaded (compiling=False, playing=False)
+2026-12-20 12:40:05  watcher loaded (compiling=False, playing=False)
+2026-12-20 12:43:33  refreshed
+2026-12-20 12:43:42  watcher loaded (compiling=False, playing=False)
+2026-12-20 12:43:46  watcher loaded (compiling=False, playing=False)
+2026-12-20 12:43:47  watcher loaded (compiling=False, playing=False)
+2026-12-20 12:43:51  started ride test
+2026-12-20 12:43:55  watcher loaded (compiling=False, playing=False)
+2026-12-20 12:44:00  watcher loaded (compiling=False, playing=False)
+2026-12-20 12:44:00  watcher loaded (compiling=False, playing=False)
+2026-12-20 12:45:47  refreshed
+2026-12-20 12:45:54  watcher loaded (compiling=False, playing=False)
+2026-12-20 12:45:58  watcher loaded (compiling=False, playing=False)
+2026-12-20 12:45:58  watcher loaded (compiling=False, playing=False)
+2026-12-20 12:46:00  started ride test
+2026-12-20 12:46:04  watcher loaded (compiling=False, playing=False)
+2026-12-20 12:46:09  watcher loaded (compiling=False, playing=False)
+2026-12-20 12:46:09  watcher loaded (compiling=False, playing=False)
+2026-12-20 12:47:38  refreshed
+2026-12-20 12:47:45  watcher loaded (compiling=False, playing=False)
+2026-12-20 12:47:49  watcher loaded (compiling=False, playing=False)
+2026-12-20 12:47:49  watcher loaded (compiling=False, playing=False)
+2026-12-20 12:47:52  started ride test
+2026-12-20 12:47:56  watcher loaded (compiling=False, playing=False)
+2026-12-20 12:48:01  watcher loaded (compiling=False, playing=False)
+2026-12-20 12:48:01  watcher loaded (compiling=False, playing=False)
+2026-12-20 12:49:36  started ride test
+2026-12-20 12:49:43  watcher loaded (compiling=False, playing=False)
+2026-12-20 12:49:48  watcher loaded (compiling=False, playing=False)
+2026-12-20 12:49:48  watcher loaded (compiling=False, playing=False)
+2026-12-20 12:52:03  refreshed
+2026-12-20 12:52:10  watcher loaded (compiling=False, playing=False)
+2026-12-20 12:52:15  watcher loaded (compiling=False, playing=False)
+2026-12-20 12:52:15  watcher loaded (compiling=False, playing=False)
+2026-12-20 12:52:17  started ride test
+2026-12-20 12:52:21  watcher loaded (compiling=False, playing=False)
+2026-12-20 12:52:25  watcher loaded (compiling=False, playing=False)
+2026-12-20 12:52:25  watcher loaded (compiling=False, playing=False)
+2026-12-20 12:54:11  refreshed
+2026-12-20 12:54:18  watcher loaded (compiling=False, playing=False)
+2026-12-20 12:54:23  watcher loaded (compiling=False, playing=False)
+2026-12-20 12:54:23  watcher loaded (compiling=False, playing=False)
+2026-12-20 12:54:24  started ride test
+2026-12-20 12:54:28  watcher loaded (compiling=False, playing=False)
+2026-12-20 12:54:33  watcher loaded (compiling=False, playing=False)
+2026-12-20 12:54:33  watcher loaded (compiling=False, playing=False)
+2026-12-20 12:57:05  refreshed
+2026-12-20 12:57:15  watcher loaded (compiling=False, playing=False)
+2026-12-20 12:57:19  refreshed
+2026-12-20 12:57:20  watcher loaded (compiling=False, playing=False)
+2026-12-20 12:57:20  watcher loaded (compiling=False, playing=False)
+2026-12-20 12:57:28  started ride test
+2026-12-20 12:57:32  watcher loaded (compiling=False, playing=False)
+2026-12-20 12:57:37  watcher loaded (compiling=False, playing=False)
+2026-12-20 12:57:37  watcher loaded (compiling=False, playing=False)
+2026-12-20 12:59:29  refreshed
+2026-12-20 12:59:37  watcher loaded (compiling=False, playing=False)
+2026-12-20 12:59:41  watcher loaded (compiling=False, playing=False)
+2026-12-20 12:59:41  watcher loaded (compiling=False, playing=False)
+2026-12-20 12:59:43  started ride test
+2026-12-20 12:59:47  watcher loaded (compiling=False, playing=False)
+2026-12-20 12:59:52  watcher loaded (compiling=False, playing=False)
+2026-12-20 12:59:52  watcher loaded (compiling=False, playing=False)
+2026-12-20 13:00:31  watcher loaded (compiling=False, playing=False)
+2026-12-20 13:00:36  watcher loaded (compiling=False, playing=False)
+2026-12-20 13:00:36  watcher loaded (compiling=False, playing=False)
+2026-12-20 13:00:58  refreshed
+2026-12-20 13:01:12  started ride test
+2026-12-20 13:01:17  watcher loaded (compiling=False, playing=False)
+2026-12-20 13:01:22  watcher loaded (compiling=False, playing=False)
+2026-12-20 13:01:22  watcher loaded (compiling=False, playing=False)
+2026-12-20 13:02:33  refreshed
+2026-12-20 13:02:41  watcher loaded (compiling=False, playing=False)
+2026-12-20 13:02:45  watcher loaded (compiling=False, playing=False)
+2026-12-20 13:02:45  watcher loaded (compiling=False, playing=False)
+2026-12-20 13:02:47  started ride test
+2026-12-20 13:02:51  watcher loaded (compiling=False, playing=False)
+2026-12-20 13:02:56  watcher loaded (compiling=False, playing=False)
+2026-12-20 13:02:56  watcher loaded (compiling=False, playing=False)
+2026-12-20 13:04:00  refreshed
+2026-12-20 13:06:38  started ride test
+2026-12-20 13:06:50  refreshed
+2026-12-20 13:06:57  watcher loaded (compiling=False, playing=False)
+2026-12-20 13:07:03  watcher loaded (compiling=False, playing=False)
+2026-12-20 13:07:03  watcher loaded (compiling=False, playing=False)
+2026-12-20 13:07:04  started ride test
+2026-12-20 13:07:08  watcher loaded (compiling=False, playing=False)
+2026-12-20 13:07:13  watcher loaded (compiling=False, playing=False)
+2026-12-20 13:07:13  watcher loaded (compiling=False, playing=False)
+2026-12-20 13:09:15  refreshed
+2026-12-20 13:09:23  watcher loaded (compiling=False, playing=False)
+2026-12-20 13:09:28  watcher loaded (compiling=False, playing=False)
+2026-12-20 13:09:28  watcher loaded (compiling=False, playing=False)
+2026-12-20 13:09:29  started ride test
+2026-12-20 13:09:34  watcher loaded (compiling=False, playing=False)
+2026-12-20 13:09:39  watcher loaded (compiling=False, playing=False)
+2026-12-20 13:09:39  watcher loaded (compiling=False, playing=False)
+2026-12-20 13:10:49  refreshed
+2026-12-20 13:10:57  watcher loaded (compiling=False, playing=False)
+2026-12-20 13:11:02  watcher loaded (compiling=False, playing=False)
+2026-12-20 13:11:02  watcher loaded (compiling=False, playing=False)
+2026-12-20 13:11:04  started ride test
+2026-12-20 13:11:08  watcher loaded (compiling=False, playing=False)
+2026-12-20 13:11:14  watcher loaded (compiling=False, playing=False)
+2026-12-20 13:11:14  watcher loaded (compiling=False, playing=False)
+2026-12-20 13:12:50  refreshed
+2026-12-20 13:13:05  watcher loaded (compiling=False, playing=False)
+2026-12-20 13:13:09  started ride test
+2026-12-20 13:13:11  watcher loaded (compiling=False, playing=False)
+2026-12-20 13:13:11  watcher loaded (compiling=False, playing=False)
+2026-12-20 13:13:14  watcher loaded (compiling=False, playing=False)
+2026-12-20 13:13:19  watcher loaded (compiling=False, playing=False)
+2026-12-20 13:13:19  watcher loaded (compiling=False, playing=False)
+2026-12-20 13:14:59  refreshed
+2026-12-20 13:15:13  watcher loaded (compiling=False, playing=False)
+2026-12-20 13:15:18  started ride test
+2026-12-20 13:15:19  watcher loaded (compiling=False, playing=False)
+2026-12-20 13:15:19  watcher loaded (compiling=False, playing=False)
+2026-12-20 13:15:22  watcher loaded (compiling=False, playing=False)
+2026-12-20 13:15:28  watcher loaded (compiling=False, playing=False)
+2026-12-20 13:15:28  watcher loaded (compiling=False, playing=False)
+2026-12-20 13:16:34  refreshed
+2026-12-20 13:16:42  watcher loaded (compiling=False, playing=False)
+2026-12-20 13:16:47  watcher loaded (compiling=False, playing=False)
+2026-12-20 13:16:47  watcher loaded (compiling=False, playing=False)
+2026-12-20 13:16:48  started ride test
+2026-12-20 13:16:53  watcher loaded (compiling=False, playing=False)
+2026-12-20 13:16:59  watcher loaded (compiling=False, playing=False)
+2026-12-20 13:16:59  watcher loaded (compiling=False, playing=False)
+2026-12-20 13:20:00  refreshed
+2026-12-20 13:20:11  watcher loaded (compiling=False, playing=False)
+2026-12-20 13:20:16  refreshed
+2026-12-20 13:20:17  watcher loaded (compiling=False, playing=False)
+2026-12-20 13:20:17  watcher loaded (compiling=False, playing=False)
+2026-12-20 13:20:22  started ride test
+2026-12-20 13:20:27  watcher loaded (compiling=False, playing=False)
+2026-12-20 13:20:33  watcher loaded (compiling=False, playing=False)
+2026-12-20 13:20:33  watcher loaded (compiling=False, playing=False)
+2026-12-20 13:22:15  refreshed
+2026-12-20 13:22:24  watcher loaded (compiling=False, playing=False)
+2026-12-20 13:22:28  started ride test
+2026-12-20 13:22:29  watcher loaded (compiling=False, playing=False)
+2026-12-20 13:22:29  watcher loaded (compiling=False, playing=False)
+2026-12-20 13:22:33  watcher loaded (compiling=False, playing=False)
+2026-12-20 13:22:39  watcher loaded (compiling=False, playing=False)
+2026-12-20 13:22:39  watcher loaded (compiling=False, playing=False)
+2026-12-20 13:25:00  refreshed
+2026-12-20 13:25:09  watcher loaded (compiling=False, playing=False)
+2026-12-20 13:25:14  started expedition test
+2026-12-20 13:25:15  watcher loaded (compiling=False, playing=False)
+2026-12-20 13:25:15  watcher loaded (compiling=False, playing=False)
+2026-12-20 13:25:19  watcher loaded (compiling=False, playing=False)
+2026-12-20 13:25:25  watcher loaded (compiling=False, playing=False)
+2026-12-20 13:25:25  watcher loaded (compiling=False, playing=False)
+2026-12-20 13:29:12  refreshed
+2026-12-20 13:29:21  watcher loaded (compiling=False, playing=False)
+2026-12-20 13:29:26  started expedition test
+2026-12-20 13:29:27  watcher loaded (compiling=False, playing=False)
+2026-12-20 13:29:27  watcher loaded (compiling=False, playing=False)
+2026-12-20 13:29:31  watcher loaded (compiling=False, playing=False)
+2026-12-20 13:29:37  watcher loaded (compiling=False, playing=False)
+2026-12-20 13:29:37  watcher loaded (compiling=False, playing=False)
+2026-12-20 13:32:37  refreshed
+2026-12-20 13:32:46  watcher loaded (compiling=False, playing=False)
+2026-12-20 13:32:51  started expedition test
+2026-12-20 13:32:52  watcher loaded (compiling=False, playing=False)
+2026-12-20 13:32:52  watcher loaded (compiling=False, playing=False)
+2026-12-20 13:32:56  watcher loaded (compiling=False, playing=False)
+2026-12-20 13:33:02  watcher loaded (compiling=False, playing=False)
+2026-12-20 13:33:02  watcher loaded (compiling=False, playing=False)
+2026-12-20 13:36:51  refreshed
+2026-12-20 13:37:00  watcher loaded (compiling=False, playing=False)
+2026-12-20 13:37:06  watcher loaded (compiling=False, playing=False)
+2026-12-20 13:37:06  watcher loaded (compiling=False, playing=False)
+2026-12-20 13:37:22  refreshed
+2026-12-20 13:37:31  watcher loaded (compiling=False, playing=False)
+2026-12-20 13:37:36  started shifter test
+2026-12-20 13:37:36  watcher loaded (compiling=False, playing=False)
+2026-12-20 13:37:41  watcher loaded (compiling=False, playing=False)
+2026-12-20 13:37:47  watcher loaded (compiling=False, playing=False)
+2026-12-20 13:37:47  watcher loaded (compiling=False, playing=False)
+2026-12-20 13:53:31  stopped play mode
+2026-12-20 13:53:44  watcher loaded (compiling=False, playing=False)
+2026-12-20 13:53:50  refreshed
+2026-12-20 13:53:51  watcher loaded (compiling=False, playing=False)
+2026-12-20 13:53:51  watcher loaded (compiling=False, playing=False)
+2026-12-20 13:53:54  started shifter test
+2026-12-20 13:53:59  watcher loaded (compiling=False, playing=False)
+2026-12-20 13:54:05  watcher loaded (compiling=False, playing=False)
+2026-12-20 13:54:05  watcher loaded (compiling=False, playing=False)
+2026-12-20 13:56:13  refreshed
+2026-12-20 13:56:22  watcher loaded (compiling=False, playing=False)
+2026-12-20 13:56:27  started shifter test
+2026-12-20 13:56:28  watcher loaded (compiling=False, playing=False)
+2026-12-20 13:56:28  watcher loaded (compiling=False, playing=False)
+2026-12-20 13:56:33  watcher loaded (compiling=False, playing=False)
+2026-12-20 13:56:39  watcher loaded (compiling=False, playing=False)
+2026-12-20 13:56:39  watcher loaded (compiling=False, playing=False)
+2026-12-20 13:59:14  refreshed
+2026-12-20 13:59:24  watcher loaded (compiling=False, playing=False)
+2026-12-20 13:59:29  started shifter test
+2026-12-20 13:59:30  watcher loaded (compiling=False, playing=False)
+2026-12-20 13:59:30  watcher loaded (compiling=False, playing=False)
+2026-12-20 13:59:35  watcher loaded (compiling=False, playing=False)
+2026-12-20 13:59:41  watcher loaded (compiling=False, playing=False)
+2026-12-20 13:59:41  watcher loaded (compiling=False, playing=False)
+2026-12-20 14:01:28  'refresh' ignored: already in play mode
+2026-12-20 14:04:06  'shifter' ignored: already in play mode
+2026-12-20 14:04:33  status: playing=True, paused=False
+2026-12-20 14:05:01  stopped play mode
+2026-12-20 14:05:11  watcher loaded (compiling=False, playing=False)
+2026-12-20 14:05:18  refreshed
+2026-12-20 14:05:18  watcher loaded (compiling=False, playing=False)
+2026-12-20 14:05:18  watcher loaded (compiling=False, playing=False)
+2026-12-20 14:05:23  started shifter test
+2026-12-20 14:05:29  watcher loaded (compiling=False, playing=False)
+2026-12-20 14:05:35  watcher loaded (compiling=False, playing=False)
+2026-12-20 14:05:35  watcher loaded (compiling=False, playing=False)
+2026-12-20 14:07:43  started newest boss simulation
+2026-12-20 14:07:49  watcher loaded (compiling=False, playing=False)
+2026-12-20 14:07:56  watcher loaded (compiling=False, playing=False)
+2026-12-20 14:07:56  watcher loaded (compiling=False, playing=False)
+2026-12-20 14:10:52  started mission tests
+2026-12-20 14:10:58  watcher loaded (compiling=False, playing=False)
+2026-12-20 14:11:05  watcher loaded (compiling=False, playing=False)
+2026-12-20 14:11:05  watcher loaded (compiling=False, playing=False)
+2026-12-20 14:16:05  started ride test
+2026-12-20 14:16:12  watcher loaded (compiling=False, playing=False)
+2026-12-20 14:16:18  watcher loaded (compiling=False, playing=False)
+2026-12-20 14:16:18  watcher loaded (compiling=False, playing=False)
+2026-12-20 14:17:39  started expedition test
+2026-12-20 14:17:45  watcher loaded (compiling=False, playing=False)
+2026-12-20 14:17:52  watcher loaded (compiling=False, playing=False)
+2026-12-20 22:25:43  watcher loaded (compiling=False, playing=False)
+2026-12-20 22:25:53  watcher loaded (compiling=False, playing=False)
+2026-12-20 22:25:53  watcher loaded (compiling=False, playing=False)
+2026-12-20 22:30:07  watcher loaded (compiling=False, playing=False)
+2026-12-20 22:30:14  watcher loaded (compiling=False, playing=False)
+2026-12-20 22:30:14  watcher loaded (compiling=False, playing=False)
+2026-12-20 22:33:24  watcher loaded (compiling=False, playing=False)
+2026-12-20 22:33:31  watcher loaded (compiling=False, playing=False)
+2026-12-20 22:33:31  watcher loaded (compiling=False, playing=False)
+2026-12-21 10:24:03  status: playing=True, paused=False
+2026-12-21 10:28:23  status: playing=True, paused=False
+2026-12-21 10:28:40  stopped play mode
+2026-12-21 10:28:59  watcher loaded (compiling=False, playing=False)
+2026-12-21 10:29:06  watcher loaded (compiling=False, playing=False)
+2026-12-21 10:29:06  watcher loaded (compiling=False, playing=False)
+2026-12-21 10:29:09  refreshed
+2026-12-21 10:29:20  refreshed
+2026-12-21 10:29:29  watcher loaded (compiling=False, playing=False)
+2026-12-21 10:29:36  watcher loaded (compiling=False, playing=False)
+2026-12-21 10:29:36  watcher loaded (compiling=False, playing=False)
+2026-12-21 10:29:39  started tiers test
+2026-12-21 10:29:45  watcher loaded (compiling=False, playing=False)
+2026-12-21 10:29:52  watcher loaded (compiling=False, playing=False)
+2026-12-21 10:29:52  watcher loaded (compiling=False, playing=False)
+2026-12-21 10:31:14  status: playing=True, paused=False
+2026-12-21 10:31:26  stopped play mode
+2026-12-21 10:31:38  watcher loaded (compiling=False, playing=False)
+2026-12-21 10:31:45  watcher loaded (compiling=False, playing=False)
+2026-12-21 10:31:45  watcher loaded (compiling=False, playing=False)
+2026-12-21 10:31:45  refreshed
+2026-12-21 10:31:51  started tiers test
+2026-12-21 10:31:57  watcher loaded (compiling=False, playing=False)
+2026-12-21 10:32:04  watcher loaded (compiling=False, playing=False)
+2026-12-22 22:22:25  watcher loaded (compiling=False, playing=False)
+2026-12-22 22:22:33  watcher loaded (compiling=False, playing=False)
+2026-12-22 22:27:02  watcher loaded (compiling=False, playing=False)
+2026-12-22 22:27:10  watcher loaded (compiling=False, playing=False)
+2026-12-22 22:27:10  watcher loaded (compiling=False, playing=False)
+2026-12-26 17:35:06  watcher loaded (compiling=False, playing=False)
+2026-12-26 17:35:18  watcher loaded (compiling=False, playing=False)
+2026-12-26 17:35:41  watcher loaded (compiling=False, playing=False)
+2026-12-26 17:35:44  watcher loaded (compiling=False, playing=False)
+2026-12-26 17:35:44  watcher loaded (compiling=False, playing=False)
+2026-12-26 17:38:14  'refresh' ignored: already in play mode
+2026-12-26 17:44:07  stopped play mode
+2026-12-26 17:44:19  watcher loaded (compiling=False, playing=False)
+2026-12-26 17:44:25  refreshed
+2026-12-26 17:44:25  watcher loaded (compiling=False, playing=False)
+2026-12-26 17:44:39  refreshed
+2026-12-26 17:44:44  watcher loaded (compiling=False, playing=False)
+2026-12-26 17:44:46  watcher loaded (compiling=False, playing=False)
+2026-12-26 17:47:28  started tiers test
+2026-12-26 17:47:34  watcher loaded (compiling=False, playing=False)
+2026-12-26 17:47:37  watcher loaded (compiling=False, playing=False)
+2026-12-26 17:47:37  watcher loaded (compiling=False, playing=False)
+2026-12-26 17:51:40  refreshed
+2026-12-26 17:51:45  watcher loaded (compiling=False, playing=False)
+2026-12-26 17:51:48  watcher loaded (compiling=False, playing=False)
+2026-12-26 17:51:53  started mission tests
+2026-12-26 17:51:55  watcher loaded (compiling=False, playing=False)
+2026-12-26 17:51:57  watcher loaded (compiling=False, playing=False)
+2026-12-26 17:53:58  'missions' ignored: already in play mode
+2026-12-26 17:57:03  started gameplay simulation
+2026-12-26 17:57:05  watcher loaded (compiling=False, playing=False)
+2026-12-26 17:57:08  watcher loaded (compiling=False, playing=False)
+2026-12-26 17:57:08  watcher loaded (compiling=False, playing=False)
+2026-12-26 18:09:33  started newest boss simulation
+2026-12-26 18:09:36  watcher loaded (compiling=False, playing=False)
+2026-12-26 18:09:40  watcher loaded (compiling=False, playing=False)
+2026-12-26 18:09:40  watcher loaded (compiling=False, playing=False)
+2026-12-26 18:11:39  status: playing=False, paused=False
+2026-12-26 18:12:05  refreshed
+2026-12-26 18:14:25  started tiers test
+2026-12-26 18:14:32  watcher loaded (compiling=False, playing=False)
+2026-12-26 18:14:36  watcher loaded (compiling=False, playing=False)
+2026-12-26 18:14:36  watcher loaded (compiling=False, playing=False)
+2026-12-26 18:17:31  started shifter test
+2026-12-26 18:17:38  watcher loaded (compiling=False, playing=False)
+2026-12-26 18:17:41  watcher loaded (compiling=False, playing=False)
+2026-12-26 18:17:41  watcher loaded (compiling=False, playing=False)
+2026-12-26 18:20:32  started gear tricks test
+2026-12-26 18:20:38  watcher loaded (compiling=False, playing=False)
+2026-12-26 18:20:40  watcher loaded (compiling=False, playing=False)
+2026-12-26 18:20:40  watcher loaded (compiling=False, playing=False)
+2026-12-26 18:21:41  started touch controls test
+2026-12-26 18:21:43  watcher loaded (compiling=False, playing=False)
+2026-12-26 18:21:46  watcher loaded (compiling=False, playing=False)
+2026-12-26 18:21:46  watcher loaded (compiling=False, playing=False)
+2026-12-26 18:22:04  started kill shot test
+2026-12-26 18:22:06  watcher loaded (compiling=False, playing=False)
+2026-12-26 18:22:09  watcher loaded (compiling=False, playing=False)
+2026-12-26 18:22:45  refreshed
+2026-12-26 18:22:53  watcher loaded (compiling=False, playing=False)
+2026-12-26 18:22:55  watcher loaded (compiling=False, playing=False)
+2026-12-26 18:22:55  watcher loaded (compiling=False, playing=False)
+2026-12-26 18:23:04  started kill shot test
+2026-12-26 18:23:06  watcher loaded (compiling=False, playing=False)
+2026-12-26 18:23:09  watcher loaded (compiling=False, playing=False)
+2026-12-26 18:24:51  refreshed
+2026-12-26 18:24:56  watcher loaded (compiling=False, playing=False)
+2026-12-26 18:24:58  watcher loaded (compiling=False, playing=False)
+2026-12-26 18:25:08  started kill shot test
+2026-12-26 18:25:10  watcher loaded (compiling=False, playing=False)
+2026-12-26 18:25:13  watcher loaded (compiling=False, playing=False)
+2026-12-26 18:26:38  refreshed
+2026-12-26 18:26:43  watcher loaded (compiling=False, playing=False)
+2026-12-26 18:26:45  watcher loaded (compiling=False, playing=False)
+2026-12-26 18:26:55  started kill shot test
+2026-12-26 18:26:57  watcher loaded (compiling=False, playing=False)
+2026-12-26 18:27:00  watcher loaded (compiling=False, playing=False)
+2026-12-26 18:27:00  watcher loaded (compiling=False, playing=False)
+2026-12-26 18:28:20  started house collapse test
+2026-12-26 18:28:25  watcher loaded (compiling=False, playing=False)
+2026-12-26 18:28:28  watcher loaded (compiling=False, playing=False)
+2026-12-26 18:28:49  started ride test
+2026-12-26 18:28:51  watcher loaded (compiling=False, playing=False)
+2026-12-26 18:28:54  watcher loaded (compiling=False, playing=False)
+2026-12-26 18:28:54  watcher loaded (compiling=False, playing=False)
+2026-12-26 18:29:50  refreshed
+2026-12-26 18:29:55  watcher loaded (compiling=False, playing=False)
+2026-12-26 18:29:58  watcher loaded (compiling=False, playing=False)
+2026-12-26 18:30:08  started house collapse test
+2026-12-26 18:30:10  watcher loaded (compiling=False, playing=False)
+2026-12-26 18:30:13  watcher loaded (compiling=False, playing=False)
+2026-12-26 18:30:13  watcher loaded (compiling=False, playing=False)
+2026-12-26 18:31:47  started expedition test
+2026-12-26 18:31:53  watcher loaded (compiling=False, playing=False)
+2026-12-26 18:31:56  watcher loaded (compiling=False, playing=False)
+2026-12-26 18:33:09  started drowned city test
+2026-12-26 18:33:12  watcher loaded (compiling=False, playing=False)
+2026-12-26 18:33:15  watcher loaded (compiling=False, playing=False)
+2026-12-26 18:33:38  started bonefields test
+2026-12-26 18:33:40  watcher loaded (compiling=False, playing=False)
+2026-12-26 18:33:42  watcher loaded (compiling=False, playing=False)
+2026-12-26 18:33:42  watcher loaded (compiling=False, playing=False)
+2026-12-26 18:34:11  started newest boss simulation
+2026-12-26 18:34:13  watcher loaded (compiling=False, playing=False)
+2026-12-26 18:34:16  watcher loaded (compiling=False, playing=False)
+2026-12-26 18:34:16  watcher loaded (compiling=False, playing=False)
+2026-12-26 18:36:08  started newest boss simulation
+2026-12-26 18:36:10  watcher loaded (compiling=False, playing=False)
+2026-12-26 18:36:13  watcher loaded (compiling=False, playing=False)
+2026-12-26 18:39:55  started newest boss simulation
+2026-12-26 18:39:57  watcher loaded (compiling=False, playing=False)
+2026-12-26 18:40:00  watcher loaded (compiling=False, playing=False)
+2026-12-26 18:40:00  watcher loaded (compiling=False, playing=False)
+2026-12-26 18:43:23  refreshed
+2026-12-26 18:43:31  watcher loaded (compiling=False, playing=False)
+2026-12-26 18:43:33  watcher loaded (compiling=False, playing=False)
+2026-12-26 18:43:33  watcher loaded (compiling=False, playing=False)
+2026-12-26 18:43:39  started tiers test
+2026-12-26 18:43:41  watcher loaded (compiling=False, playing=False)
+2026-12-26 18:43:43  watcher loaded (compiling=False, playing=False)
+2026-12-26 18:43:43  watcher loaded (compiling=False, playing=False)
+2026-12-26 18:45:25  started mission tests
+2026-12-26 18:45:31  watcher loaded (compiling=False, playing=False)
+2026-12-26 18:45:34  watcher loaded (compiling=False, playing=False)
+2026-12-26 18:51:52  started mission tests
+2026-12-26 18:51:58  watcher loaded (compiling=False, playing=False)
+2026-12-26 18:52:01  watcher loaded (compiling=False, playing=False)
+2026-12-26 18:52:01  watcher loaded (compiling=False, playing=False)
+2026-12-26 18:58:03  refreshed
+2026-12-26 18:58:10  watcher loaded (compiling=False, playing=False)
+2026-12-26 18:58:13  watcher loaded (compiling=False, playing=False)
+2026-12-26 18:58:19  started mission tests
+2026-12-26 18:58:21  watcher loaded (compiling=False, playing=False)
+2026-12-26 18:58:24  watcher loaded (compiling=False, playing=False)
+2026-12-26 19:01:07  'refresh' ignored: already in play mode
+2026-12-26 19:03:40  watcher loaded (compiling=False, playing=False)
+2026-12-26 19:03:43  watcher loaded (compiling=False, playing=False)
+2026-12-26 19:03:43  watcher loaded (compiling=False, playing=False)
+2026-12-26 19:03:46  started mission tests
+2026-12-26 19:03:48  watcher loaded (compiling=False, playing=False)
+2026-12-26 19:03:51  watcher loaded (compiling=False, playing=False)
+2026-12-26 19:09:04  started gameplay simulation
+2026-12-26 19:09:06  watcher loaded (compiling=False, playing=False)
+2026-12-26 19:09:11  watcher loaded (compiling=False, playing=False)
+2026-12-26 19:09:11  watcher loaded (compiling=False, playing=False)
+2026-12-26 19:22:33  refreshed
+2026-12-26 19:22:41  watcher loaded (compiling=False, playing=False)
+2026-12-26 19:22:44  watcher loaded (compiling=False, playing=False)
+2026-12-26 19:22:44  watcher loaded (compiling=False, playing=False)
+2026-12-26 19:22:49  started newest boss simulation
+2026-12-26 19:22:51  watcher loaded (compiling=False, playing=False)
+2026-12-26 19:22:54  watcher loaded (compiling=False, playing=False)
+2026-12-26 19:24:36  started newest boss simulation
+2026-12-26 19:24:39  watcher loaded (compiling=False, playing=False)
+2026-12-26 19:24:41  watcher loaded (compiling=False, playing=False)
+2026-12-26 19:24:47  'newest' ignored: already in play mode
+2026-12-26 19:26:04  refreshed
+2026-12-26 19:26:10  watcher loaded (compiling=False, playing=False)
+2026-12-26 19:26:12  watcher loaded (compiling=False, playing=False)
+2026-12-26 19:26:21  started newest boss simulation
+2026-12-26 19:26:23  watcher loaded (compiling=False, playing=False)
+2026-12-26 19:26:26  watcher loaded (compiling=False, playing=False)
+2026-12-26 19:26:26  watcher loaded (compiling=False, playing=False)
+2026-12-26 19:26:32  'newest' ignored: already in play mode
+2026-12-26 19:26:51  'newest' ignored: already in play mode
+2026-12-26 19:27:21  started newest boss simulation
+2026-12-26 19:27:23  watcher loaded (compiling=False, playing=False)
+2026-12-26 19:27:26  watcher loaded (compiling=False, playing=False)
+2026-12-26 19:27:41  'newest' ignored: already in play mode
+2026-12-26 19:27:56  'newest' ignored: already in play mode
+2026-12-26 19:30:21  watcher loaded (compiling=False, playing=False)
+2026-12-26 19:30:24  watcher loaded (compiling=False, playing=False)
+2026-12-26 19:30:24  watcher loaded (compiling=False, playing=False)
+2026-12-26 19:42:06  'refresh' ignored: editor is compiling
+2026-12-26 19:45:55  'status' ignored: editor is compiling
+2026-12-26 19:50:19  'stop' ignored: editor is compiling
+2026-12-26 19:51:18  watcher loaded (compiling=False, playing=False)
+2026-12-26 19:51:22  watcher loaded (compiling=False, playing=False)
+2026-12-26 19:51:22  watcher loaded (compiling=False, playing=False)
+2026-12-26 19:51:28  started expedition test
+2026-12-26 19:51:30  watcher loaded (compiling=False, playing=False)
+2026-12-26 19:51:33  watcher loaded (compiling=False, playing=False)
+2026-12-26 19:53:09  refreshed
+2026-12-26 19:53:14  watcher loaded (compiling=False, playing=False)
+2026-12-26 19:53:17  watcher loaded (compiling=False, playing=False)
+2026-12-26 19:53:17  watcher loaded (compiling=False, playing=False)
+2026-12-26 19:53:23  started expedition test
+2026-12-26 19:53:25  watcher loaded (compiling=False, playing=False)
+2026-12-26 19:53:28  watcher loaded (compiling=False, playing=False)
+2026-12-26 19:53:28  watcher loaded (compiling=False, playing=False)
+2026-12-26 19:55:01  refreshed
+2026-12-26 19:55:06  watcher loaded (compiling=False, playing=False)
+2026-12-26 19:55:09  watcher loaded (compiling=False, playing=False)
+2026-12-26 19:55:14  started expedition test
+2026-12-26 19:55:16  watcher loaded (compiling=False, playing=False)
+2026-12-26 19:55:19  watcher loaded (compiling=False, playing=False)
+2026-12-26 19:55:19  watcher loaded (compiling=False, playing=False)
+2026-12-26 19:56:58  refreshed
+2026-12-26 19:57:05  watcher loaded (compiling=False, playing=False)
+2026-12-26 19:57:08  watcher loaded (compiling=False, playing=False)
+2026-12-26 19:57:12  started expedition test
+2026-12-26 19:57:15  watcher loaded (compiling=False, playing=False)
+2026-12-26 19:57:18  watcher loaded (compiling=False, playing=False)
+2026-12-26 19:57:18  watcher loaded (compiling=False, playing=False)
+2026-12-26 20:00:57  refreshed
+2026-12-26 20:01:05  watcher loaded (compiling=False, playing=False)
+2026-12-26 20:01:08  watcher loaded (compiling=False, playing=False)
+2026-12-26 20:01:08  watcher loaded (compiling=False, playing=False)
+2026-12-26 20:01:11  started menu screenshots
+2026-12-26 20:01:13  watcher loaded (compiling=False, playing=False)
+2026-12-26 20:01:17  watcher loaded (compiling=False, playing=False)
+2026-12-26 20:01:17  watcher loaded (compiling=False, playing=False)
+2026-12-26 20:08:03  refreshed
+2026-12-26 20:08:12  watcher loaded (compiling=False, playing=False)
+2026-12-26 20:08:14  watcher loaded (compiling=False, playing=False)
+2026-12-26 20:08:32  refreshed
+2026-12-26 20:09:26  refreshed
+2026-12-26 20:09:31  watcher loaded (compiling=False, playing=False)
+2026-12-26 20:09:33  watcher loaded (compiling=False, playing=False)
+2026-12-26 20:10:11  refreshed
+2026-12-26 20:11:18  refreshed
+2026-12-26 20:11:23  watcher loaded (compiling=False, playing=False)
+2026-12-26 20:11:26  watcher loaded (compiling=False, playing=False)
+2026-12-26 20:11:33  started salt coast test
+2026-12-26 20:11:36  watcher loaded (compiling=False, playing=False)
+2026-12-26 20:11:39  watcher loaded (compiling=False, playing=False)
+2026-12-26 20:11:39  watcher loaded (compiling=False, playing=False)
+2026-12-26 20:14:12  refreshed
+2026-12-26 20:14:22  watcher loaded (compiling=False, playing=False)
+2026-12-26 20:14:25  watcher loaded (compiling=False, playing=False)
+2026-12-26 20:14:25  watcher loaded (compiling=False, playing=False)
+2026-12-26 20:14:31  started salt coast test
+2026-12-26 20:14:33  watcher loaded (compiling=False, playing=False)
+2026-12-26 20:14:36  watcher loaded (compiling=False, playing=False)
+2026-12-26 20:19:33  refreshed
+2026-12-26 20:19:39  watcher loaded (compiling=False, playing=False)
+2026-12-26 20:19:42  watcher loaded (compiling=False, playing=False)
+2026-12-26 20:19:42  watcher loaded (compiling=False, playing=False)
+2026-12-26 20:19:47  started salt coast test
+2026-12-26 20:19:50  watcher loaded (compiling=False, playing=False)
+2026-12-26 20:19:53  watcher loaded (compiling=False, playing=False)
+2026-12-26 20:19:53  watcher loaded (compiling=False, playing=False)

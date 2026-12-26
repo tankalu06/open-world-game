@@ -1,0 +1,22 @@
+Tiers 2026-12-26 18:43
+  Gildmere centre (0.00, 0.00, 148.80), radius 72, Crownreach radius 30; walk points: Ashmarch 469, Gildmere 66, Crownreach 18
+  ok: Gildmere's walkways are open ground at 70 m (57/66)
+  ok: Crownreach's walkways are open ground at 112 m (10/18)
+  screenshot tiers_overview.png
+  screenshot tiers_side.png
+  screenshot gildmere_street.png
+  screenshot gildmere_market.png
+  screenshot crown_palace.png
+  screenshot crown_overview.png
+  screenshot ashmarch_slum.png
+  screenshot ashmarch_up.png
+  ok: townsfolk spawned (71)
+  ok: every body has a humanoid rig (71/71)
+  ok: they stand on the ground (67/71)
+  after 12 s: 21 walked somewhere, 67 on the ground, 0 dropped a tier
+  ok: they walk their streets and stay on their tier
+  screenshot npc_ashmarch.png
+  screenshot npc_gildmere.png
+  screenshot npc_queen.png
+  screenshot npc_walk.png
+RESULT: no problems found

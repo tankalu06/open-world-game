@@ -1,0 +1,21 @@
+Kill shot and trees 2026-12-26 18:27
+  ok: there are breakable trees in the ward
+  screenshot tree_breaking.png
+  screenshot tree_broken.png
+  tree at (90.69, 0.00, 10.52); movers: 
+  tree 5 m tall broke into 5 pieces; stump True, still moving 0, floating 0
+  ok: a tree hit by a titan snaps: a stump stays and the rest breaks into pieces
+  ok: the pieces settle and freeze
+  ok: nothing from the tree is left floating (0)
+  ok: the Tide is there to kill
+  severed forearm: dropped, 1 flesh pieces
+  ok: a severed forearm falls as a piece of the lifelike body
+  screenshot limb_severed.png
+  screenshot kill_1_face.png
+  screenshot kill_2_nape.png
+  screenshot kill_3_fall.png
+  kill shot: played 1, face True, nape True, fall True, battle cry reached 1.00, time scale after 1.00
+  ok: killing a Primal plays the kill shot: your face, then the nape, then the fall
+  ok: your face twists into a battle cry for the kill (1.00)
+  ok: time and the camera are back to normal afterwards
+RESULT: no problems found

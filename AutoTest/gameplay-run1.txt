@@ -1,0 +1,376 @@
+Gameplay simulation 2026-12-16 17:25: a bot plays through the real controls (hooks, gas, slash, lock-on)
+--- Training course, swinging for real
+  3 hook shots, 3 hooked on, top speed 55 m/s, highest 22 m, 0.9 s on the ground, 143 m down the course in 5 s
+  ok: hooks fire and bite (3/3)
+  ok: swinging gains height (22 m)
+  ok: swinging builds speed (55 m/s)
+  ok: keeps moving down the course (143 m)
+  ok: never ends up stuck inside a building (0 times)
+  rings flown through by the bot: 0/6  (bot skill, not a game check)
+  ok: keeps flowing (0 slow 4-second stretches)
+--- Dummies: lock-on strike and a manual slash
+  ok: the lock-on ring finds the dummy's nape
+  ok: lock-on strike fells a dummy (1.0 s)
+      press 1: 1.6 m from the nape at 33 m/s (last message: CLEAN KILL   27 m/s)
+      press 2: 1.9 m from the nape at 4 m/s (last message: Too shallow!)
+    manual slash: 2 presses, got within 1.6 m of the nape, blades 76%, speed now 0 m/s, last message: Too shallow!
+  FAIL: a timed slash at speed fells a dummy
+  ok: training finished by the bot (step 6)
+--- The Tide: the bot fights it with real lock-on strikes
+  ok: a high perch exists near the fight (34 m away, 62 m up)
+    aiming at Nape (Nape), lock-on has Nape, striking False, player at (-7.16, 0.00, -208.94), candidates Nape:1deg/13m ArmLeft:40deg/8m EyeLeft:5deg/15m ArmRight:39deg/8m EyeRight:6deg/15m 
+    aiming at Nape (Nape), lock-on has Nape, striking False, player at (-6.76, 0.00, -220.90), candidates Nape:0deg/11m ArmLeft:53deg/6m EyeLeft:8deg/12m ArmRight:52deg/5m EyeRight:8deg/12m 
+    aiming at LegLeft (LegLeft), lock-on has LegLeft, striking False, player at (-8.00, 0.00, -222.19), candidates LegLeft:1deg/4m ArmLeft:28deg/9m EyeLeft:64deg/14m ArmRight:61deg/6m EyeRight:68deg/14m 
+  5 slams, 5 knee windows, 4 brought it down, 79 strikes, 1 blade swaps, 0 shockwave hits while high, 0 deaths, 65 s
+  ok: the bot beats The Tide with lock-on strikes (65 s)
+  ok: staying high really avoids the shockwave
+  knee window success rate: 4/5 (the window is 7.5 s; lock-on cooldown is 3.5 s)
+  ok: boss mission won
+--- The Weaver: the bot rides a hook to its cord and cuts it mid-swing
+  ok: a perch exists near the Weaver (33 m away, 16 m up)
+  3 cords cast, 3 chased, 3 severed, 3 slashes at cords, 3 nape strikes, 0 blade swaps, 2 hits taken, 0 deaths, 2 re-perches, 15 s
+  ok: the bot severs cords mid-swing with real slashes (3)
+  ok: the bot beats The Weaver (15 s)
+  ok: boss mission won
+--- The Lantern: the bot hides from the flares and strikes from behind while it's dark
+  ok: a perch exists near the Lantern (25 m away, 18 m up)
+    t 0 Stalk: bot at (23, 18, -101) (25 m, behind -0.34), exposed False, hooks Idle/Idle, goal none, lock -, cuts 0
+    t 3 Stalk: bot at (23, 17, -101) (19 m, in front 1.00), exposed True, hooks Idle/Idle, goal none, lock ArmLeft, cuts 0
+    t 5 Charge: bot at (29, 13, -95) (22 m, in front 1.00), exposed True, hooks Attached/Attached, goal (31, 13, -94), lock -, cuts 0
+    t 11 Stalk: bot at (11, 12, -109) (1 m, behind -0.88), exposed False, hooks Idle/Idle, goal none, lock -, cuts 1
+    t 13 Stalk: bot at (29, 20, -89) (15 m, in front 1.00), exposed True, hooks Idle/Idle, goal none, lock ArmRight, cuts 1
+    t 16 Flare: bot at (16, 16, -74) (25 m, in front 0.80), exposed True, hooks Idle/Idle, goal none, lock -, cuts 1
+    t 18 Recharge: bot at (15, 13, -88) (12 m, in front 1.00), exposed True, hooks Idle/Idle, goal none, lock Nape, cuts 1
+    t 21 Recharge: bot at (15, 13, -88) (12 m, in front 1.00), exposed True, hooks Idle/Idle, goal none, lock Nape, cuts 1
+    t 24 Stalk: bot at (16, 15, -74) (21 m, in front 1.00), exposed True, hooks Idle/Idle, goal none, lock ArmLeft, cuts 1
+    t 26 Charge: bot at (24, 11, -79) (10 m, in front 0.95), exposed True, hooks Attached/Attached, goal (38, 3, -78), lock -, cuts 1
+    t 29 Recharge: bot at (29, 9, -80) (13 m, in front 1.00), exposed True, hooks Idle/Idle, goal none, lock Nape, cuts 1
+    t 31 Stalk: bot at (14, 18, -62) (20 m, in front 1.00), exposed True, hooks Idle/Idle, goal none, lock ArmLeft, cuts 2
+    t 34 Flare: bot at (-5, 0, -52) (35 m, in front 1.00), exposed False, hooks Idle/Idle, goal none, lock -, cuts 2
+  4 flares, 1 stunned the bot, 4 dives into cover, 0 flanking runs, 4 dark windows, 2 used, 13 strikes, 0 blade swaps, 0 deaths, 5 re-perches, 36 s
+  ok: the bot beats The Lantern from behind (36 s)
+  ok: hiding works: not every flare caught the bot (1/4)
+  ok: boss mission won
+--- The Hollow: the bot baits it into smoke, reads the column and strikes as it reforms
+  ok: a perch exists near the Hollow (20 m away, 21 m up)
+    t 0 Haunt: bot at (57, 21, -80), 29 m from it, hooks Idle/Idle, lock -, cuts 0
+    t 3 Drift: bot at (58, 14, -78), 22 m from it, hooks Attached/Attached, lock -, cuts 0
+    t 6 Reform: bot at (52, 11, -62), 12 m from it, hooks Idle/Idle, lock Nape, cuts 0
+    t 9 Reform: bot at (88, 13, -125), 50 m from it, hooks Idle/Idle, lock Nape, cuts 1
+    t 12 Reform: bot at (88, 0, -123), 8 m from it, hooks Idle/Idle, lock Nape, cuts 1
+    t 15 Drift: bot at (87, 0, -124), 8 m from it, hooks Idle/Idle, lock -, cuts 1
+    t 18 Dissolve: bot at (79, 11, -124), 11 m from it, hooks Idle/Idle, lock -, cuts 1
+    t 21 Reform: bot at (86, 12, -143), 16 m from it, hooks Idle/Idle, lock Nape, cuts 1
+    t 25 Reform: bot at (76, 0, -170), 8 m from it, hooks Idle/Idle, lock Nape, cuts 1
+    t 28 Drift: bot at (76, 3, -171), 10 m from it, hooks Attached/Attached, lock -, cuts 1
+    t 31 Haunt: bot at (51, 11, -186), 12 m from it, hooks Idle/Idle, lock Nape, cuts 1
+    t 34 Reform: bot at (14, 0, -212), 16 m from it, hooks Idle/Idle, lock Nape, cuts 1
+    t 37 Drift: bot at (16, 0, -189), 7 m from it, hooks Idle/Idle, lock -, cuts 1
+    t 40 Drift: bot at (15, 0, -188), 14 m from it, hooks Idle/Idle, lock -, cuts 1
+    t 43 Reform: bot at (-5, 11, -178), 12 m from it, hooks Idle/Idle, lock Nape, cuts 1
+    t 46 Lash: bot at (10, 0, -183), 2 m from it, hooks Idle/Idle, lock Nape, cuts 2
+    t 49 Reform: bot at (5, 0, -183), 7 m from it, hooks Idle/Idle, lock Nape, cuts 2
+    t 52 Reform: bot at (7, 0, -175), 8 m from it, hooks Idle/Idle, lock Nape, cuts 2
+    t 55 Drift: bot at (1, 4, -164), 21 m from it, hooks Idle/Idle, lock -, cuts 2
+  14 dissolves, 14 reforms, 14 windows, 2 used, 38 strikes, 5 lashes hit the bot, 5 hits taken, 0 blade swaps, 0 deaths, 56 s
+  ok: the bot catches The Hollow as it reforms (56 s)
+  ok: boss mission won
+--- The Glass: the bot dodges its dash, cuts a leg while it skids, then the nape
+  ok: a perch exists by the market (10 m away, 18 m up)
+    t 0 Prowl: bot at (-8, 18, -51), 83 m from it, hooks Idle/Idle, lock -, cuts 0
+    t 3 Prowl: bot at (-8, 17, -51), 51 m from it, hooks Idle/Idle, lock EyeLeft, cuts 0
+    t 6 Skid: bot at (-17, 11, -56), 33 m from it, hooks Idle/Idle, lock LegRight, cuts 0
+    t 9 Fallen: bot at (6, 0, -75), 2 m from it, hooks Idle/Idle, lock Nape, cuts 0
+    t 12 Prowl: bot at (0, 8, -80), 12 m from it, hooks Idle/Idle, lock EyeLeft, cuts 1
+    t 15 Glint: bot at (-15, 22, -66), 36 m from it, hooks Idle/Idle, lock ArmRight, cuts 1
+    t 18 Fallen: bot at (-17, 0, -94), 2 m from it, hooks Idle/Idle, lock Nape, cuts 1
+    t 21 Fallen: bot at (-18, 0, -94), 2 m from it, hooks Idle/Idle, lock Nape, cuts 1
+    t 25 Prowl: bot at (-17, 9, -95), 20 m from it, hooks Idle/Idle, lock ArmRight, cuts 1
+    t 28 Glint: bot at (20, 17, -103), 38 m from it, hooks Idle/Idle, lock ArmLeft, cuts 1
+    t 31 Fallen: bot at (49, 0, -97), 1 m from it, hooks Idle/Idle, lock Nape, cuts 1
+    t 34 Fallen: bot at (49, 0, -97), 1 m from it, hooks Idle/Idle, lock Nape, cuts 1
+    t 37 Prowl: bot at (50, 5, -97), 20 m from it, hooks Idle/Idle, lock ArmRight, cuts 1
+    t 40 Dash: bot at (33, 21, -62), 36 m from it, hooks Idle/Idle, lock EyeLeft, cuts 1
+    t 43 Fallen: bot at (4, 0, -59), 2 m from it, hooks Idle/Idle, lock Nape, cuts 1
+    t 46 Fallen: bot at (4, 1, -58), 2 m from it, hooks Idle/Idle, lock Nape, cuts 1
+    t 49 Prowl: bot at (36, 20, -85), 27 m from it, hooks Idle/Idle, lock LegRight, cuts 2
+    t 52 Skid: bot at (53, 1, -106), 2 m from it, hooks Idle/Idle, lock LegRight, cuts 2
+    t 55 Fallen: bot at (53, 0, -106), 2 m from it, hooks Idle/Idle, lock Nape, cuts 2
+  0 shard volleys, 0 shards hit, 5 dashes, 0 hit the bot, 2 dodge runs, 5 skids, 5 shattered a leg, 5 shatters, 2 lock-ons dodged, 65 strikes, 0 blade swaps, 0 deaths, 4 re-perches, 56 s
+  ok: the bot shatters The Glass (56 s)
+  ok: dodging works: not every dash ran the bot down (0/5)
+  ok: boss mission won
+--- The Warden: the bot baits a block, swings round behind it and strikes the nape
+  ok: a perch exists near the Warden (25 m away, 18 m up)
+    t 0 Guard: bot at (-16, 18, -139), 25 m, not behind, hooks Idle/Idle, lock -, cuts 0
+    t 3 Block: bot at (26, 2, -115), 27 m, behind, hooks Idle/Idle, lock Nape, cuts 0
+    t 6 Bash: bot at (11, 0, -117), 11 m, behind, hooks Idle/Idle, lock EyeLeft, cuts 0
+    t 9 Block: bot at (-7, 9, -111), 11 m, behind, hooks Attached/Attached, lock -, cuts 0
+    t 12 Guard: bot at (-3, 0, -117), 4 m, not behind, hooks Idle/Idle, lock LegLeft, cuts 1
+    t 15 Slam: bot at (10, 0, -114), 12 m, not behind, hooks Idle/Idle, lock -, cuts 1
+    t 18 Block: bot at (0, 10, -122), 1 m, behind, hooks Idle/Idle, lock Nape, cuts 1
+    t 21 Guard: bot at (-36, 24, -100), 39 m, not behind, hooks Idle/Idle, lock LegLeft, cuts 2
+    t 24 Block: bot at (8, 5, -126), 14 m, behind, hooks Idle/Idle, lock -, cuts 2
+  4 blocks (4 strikes, 1 hooks, 1 blades), 0 counters, 7 flanking runs, 1 bashes (0 hit), 0 slams hit, 22 strikes, 0 hits taken, 0 blade swaps, 0 deaths, 0 re-perches, 26 s
+  ok: the bot baits The Warden and cuts it down from behind (26 s)
+  ok: boss mission won
+--- The Burrower: the bot keeps off the streets, hooks high when the cracks spread and cuts it while it's stuck
+  ok: a perch exists near the Burrower (25 m away, 19 m up)
+    t 0 Crawl: bot at (-47, 19, -51), hooks Idle/Idle, lock -, cuts 0
+    t 3 Crawl: bot at (-46, 10, -51), hooks Idle/Idle, lock EyeLeft, cuts 0
+    t 6 Tell: bot at (-35, 20, -60), hooks Idle/Idle, lock -, cuts 0
+    t 9 Dig: bot at (-33, 8, -61), hooks Idle/Idle, lock -, cuts 1
+    t 12 Dig: bot at (-33, 8, -67), hooks Idle/Idle, lock EyeLeft, cuts 1
+    t 15 Lodged: bot at (-19, 10, -77), hooks Idle/Idle, lock Nape, cuts 1
+    t 18 Erupt: bot at (-18, 14, -87), hooks Attached/Attached, lock -, cuts 2
+    t 21 Tell: bot at (9, 15, -93), hooks Attached/Attached, lock -, cuts 2
+  5 eruptions, 1 hit the bot, 12 climbs to safety, 1 swipes, 3 times lodged, 2 used, 3 strikes, 1 hits taken, 0 blade swaps, 0 deaths, 1 re-perches, 23 s
+  ok: the bot digs out The Burrower (23 s)
+  ok: hooking high works: not every eruption caught the bot (1/5)
+  ok: boss mission won
+--- The Mimic: the bot reads each copied power and strikes while it changes over
+  ok: a perch exists near the Mimic (25 m away, 21 m up)
+    t 0 Copying/Tide/Idle (20s): bot at (74, 21, -56), 32 m, hooks Idle/Idle, lock -, cuts 0
+    t 3 Copying/Tide/Active (17s): bot at (74, 20, -56), 32 m, hooks Idle/Idle, lock ArmLeft, cuts 0
+    t 6 Copying/Tide/Idle (14s): bot at (74, 20, -56), 32 m, hooks Idle/Idle, lock ArmRight, cuts 0
+    t 9 Copying/Tide/Active (11s): bot at (74, 20, -56), 32 m, hooks Idle/Idle, lock ArmLeft, cuts 0
+    t 12 Copying/Tide/Idle (8s): bot at (74, 20, -56), 32 m, hooks Idle/Idle, lock ArmRight, cuts 0
+    t 15 Copying/Tide/Active (5s): bot at (74, 20, -56), 32 m, hooks Idle/Idle, lock ArmLeft, cuts 0
+    t 19 Copying/Tide/Idle (1s): bot at (74, 20, -56), 32 m, hooks Idle/Idle, lock ArmRight, cuts 0
+    t 22 Changeover/Tide/Idle (0s): bot at (55, 21, -34), 22 m, hooks Idle/Idle, lock Nape, cuts 0
+    t 25 Copying/Lantern/Windup (18s): bot at (53, 10, -40), 10 m, hooks Idle/Idle, lock LegRight, cuts 1
+    t 28 Copying/Lantern/Idle (15s): bot at (65, 21, -23), 29 m, hooks Idle/Idle, lock ArmLeft, cuts 1
+    t 31 Copying/Lantern/Windup (12s): bot at (62, 14, -16), 29 m, hooks Attached/Attached, lock -, cuts 1
+    t 34 Copying/Lantern/Idle (9s): bot at (62, 13, -16), 28 m, hooks Idle/Idle, lock ArmLeft, cuts 1
+    t 37 Copying/Lantern/Idle (6s): bot at (62, 13, -16), 28 m, hooks Idle/Idle, lock ArmLeft, cuts 1
+    t 40 Copying/Lantern/Windup (3s): bot at (62, 13, -16), 28 m, hooks Idle/Idle, lock ArmLeft, cuts 1
+    t 43 Changeover/Lantern/Idle (0s): bot at (61, 16, -20), 27 m, hooks Idle/Idle, lock Nape, cuts 1
+    t 46 Copying/Glass/Idle (20s): bot at (53, 18, -42), 18 m, hooks Idle/Idle, lock Nape, cuts 1
+    t 49 Copying/Glass/Active (17s): bot at (58, 14, -36), 31 m, hooks Attached/Attached, lock -, cuts 1
+    t 52 Copying/Glass/Idle (14s): bot at (59, 20, -81), 29 m, hooks Idle/Idle, lock ArmRight, cuts 1
+    t 55 Copying/Glass/Idle (10s): bot at (47, 0, -83), 13 m, hooks Idle/Idle, lock ArmRight, cuts 1
+    t 58 Copying/Glass/Windup (7s): bot at (36, 19, -85), 28 m, hooks Idle/Idle, lock ArmRight, cuts 1
+    t 61 Copying/Glass/Idle (4s): bot at (33, 21, -60), 29 m, hooks Idle/Idle, lock ArmRight, cuts 1
+    t 65 Copying/Glass/Active (1s): bot at (33, 20, -60), 20 m, hooks Idle/Idle, lock LegLeft, cuts 1
+    t 68 Copying/Hollow/Idle (20s): bot at (42, 11, -48), 11 m, hooks Idle/Idle, lock -, cuts 2
+    t 71 Copying/Hollow/Active (17s): bot at (56, 18, -34), 20 m, hooks Idle/Idle, lock ArmRight, cuts 2
+    t 74 Copying/Hollow/Idle (14s): bot at (56, 18, -34), 20 m, hooks Idle/Idle, lock ArmRight, cuts 2
+    t 77 Copying/Hollow/Idle (10s): bot at (56, 18, -34), 20 m, hooks Idle/Idle, lock ArmRight, cuts 2
+    t 80 Copying/Hollow/Windup (7s): bot at (56, 18, -34), 20 m, hooks Idle/Idle, lock ArmRight, cuts 2
+    t 83 Copying/Hollow/Idle (4s): bot at (56, 18, -34), 21 m, hooks Idle/Idle, lock ArmRight, cuts 2
+    t 86 Copying/Hollow/Active (1s): bot at (56, 18, -34), 20 m, hooks Idle/Idle, lock ArmLeft, cuts 2
+  4 copies, 15 copied moves, 1 hit the bot, 7 dodges, 4 changeovers, 2 used, 4 strikes, 1 hits taken, 0 blade swaps, 0 deaths, 5 re-perches, 88 s
+  ok: the bot breaks The Mimic (88 s)
+  ok: boss mission won
+--- The Sovereign: the bot survives the swarm, cuts the swollen sac, then the nape
+  ok: a perch exists near the Sovereign (35 m away, 17 m up)
+    t 0 Command: bot at (18, 17, 48), 39 m, swarm 0, hooks Idle/Idle, lock -, cuts 0, hp 100
+    t 3 Tone: bot at (17, 16, 48), 38 m, swarm 0, hooks Idle/Idle, lock EyeLeft, cuts 0, hp 100
+    t 6 Ringing: bot at (12, 9, 64), 48 m, swarm 2, hooks Attached/Attached, lock EyeLeft, cuts 0, hp 100
+    t 9 Command: bot at (10, 4, 64), 47 m, swarm 2, hooks Idle/Idle, lock EyeRight, cuts 0, hp 100
+    t 12 Command: bot at (17, 16, 48), 38 m, swarm 2, hooks Idle/Idle, lock EyeLeft, cuts 0, hp 100
+    t 15 Command: bot at (17, 16, 48), 38 m, swarm 2, hooks Idle/Idle, lock EyeLeft, cuts 0, hp 100
+    t 18 Tone: bot at (13, 0, 74), 58 m, swarm 2, hooks Idle/Idle, lock -, cuts 0, hp 100
+    t 22 Ringing: bot at (10, 7, 64), 48 m, swarm 3, hooks Attached/Attached, lock EyeRight, cuts 0, hp 100
+    t 25 Command: bot at (17, 16, 48), 38 m, swarm 3, hooks Idle/Idle, lock EyeRight, cuts 0, hp 100
+    t 28 Command: bot at (17, 16, 48), 38 m, swarm 3, hooks Idle/Idle, lock EyeLeft, cuts 0, hp 100
+    t 31 Command: bot at (17, 16, 48), 38 m, swarm 3, hooks Idle/Idle, lock EyeLeft, cuts 0, hp 100
+    t 34 Tone: bot at (13, 0, 75), 58 m, swarm 3, hooks Idle/Idle, lock -, cuts 0, hp 100
+    t 37 Ringing: bot at (9, 6, 65), 48 m, swarm 3, hooks Attached/Attached, lock EyeLeft, cuts 0, hp 100
+    t 40 Command: bot at (17, 16, 48), 38 m, swarm 3, hooks Idle/Idle, lock EyeLeft, cuts 0, hp 100
+    t 43 Command: bot at (17, 16, 48), 38 m, swarm 3, hooks Idle/Idle, lock EyeLeft, cuts 0, hp 100
+    t 46 Command: bot at (14, 4, 70), 54 m, swarm 3, hooks Idle/Idle, lock Nape, cuts 0, hp 100
+    t 49 Ringing: bot at (11, 2, 67), 50 m, swarm 3, hooks Attached/Attached, lock Nape, cuts 0, hp 100
+    t 52 Ringing: bot at (9, 4, 64), 47 m, swarm 3, hooks Attached/Attached, lock EyeRight, cuts 0, hp 100
+    t 55 Command: bot at (8, 14, 59), 44 m, swarm 3, hooks Idle/Idle, lock EyeLeft, cuts 0, hp 100
+    t 58 Command: bot at (8, 12, 59), 44 m, swarm 3, hooks Idle/Idle, lock EyeRight, cuts 0, hp 100
+    t 61 Tone: bot at (8, 12, 59), 44 m, swarm 3, hooks Idle/Idle, lock EyeRight, cuts 0, hp 100
+    t 64 Ringing: bot at (6, 16, 58), 44 m, swarm 3, hooks Attached/Attached, lock EyeLeft, cuts 0, hp 100
+    t 67 Command: bot at (7, 16, 58), 44 m, swarm 3, hooks Idle/Idle, lock EyeRight, cuts 0, hp 100
+    t 70 Command: bot at (7, 12, 58), 43 m, swarm 3, hooks Idle/Idle, lock EyeLeft, cuts 0, hp 100
+    t 73 Command: bot at (7, 12, 58), 43 m, swarm 3, hooks Idle/Idle, lock Nape, cuts 0, hp 100
+    t 76 Tone: bot at (7, 12, 58), 43 m, swarm 3, hooks Idle/Idle, lock EyeLeft, cuts 0, hp 100
+    t 79 Ringing: bot at (6, 16, 58), 44 m, swarm 3, hooks Attached/Attached, lock EyeLeft, cuts 0, hp 100
+    t 82 Swat: bot at (-12, 17, 25), 22 m, swarm 3, hooks Idle/Idle, lock -, cuts 0, hp 100
+    t 85 Command: bot at (17, 16, 48), 38 m, swarm 3, hooks Idle/Idle, lock EyeLeft, cuts 0, hp 100
+    t 89 Command: bot at (17, 16, 48), 38 m, swarm 3, hooks Idle/Idle, lock EyeLeft, cuts 0, hp 100
+    t 92 Tone: bot at (17, 17, 50), 40 m, swarm 3, hooks Attached/Attached, lock -, cuts 0, hp 100
+    t 95 Ringing: bot at (10, 7, 64), 48 m, swarm 3, hooks Attached/Attached, lock EyeRight, cuts 0, hp 100
+    t 98 Ringing: bot at (10, 7, 64), 48 m, swarm 3, hooks Attached/Attached, lock EyeLeft, cuts 0, hp 100
+    t 101 Command: bot at (15, 12, 62), 48 m, swarm 3, hooks Idle/Idle, lock EyeRight, cuts 0, hp 100
+    t 104 Command: bot at (15, 12, 62), 48 m, swarm 3, hooks Idle/Idle, lock EyeLeft, cuts 0, hp 100
+    t 107 Tone: bot at (15, 12, 62), 48 m, swarm 3, hooks Idle/Idle, lock Nape, cuts 0, hp 100
+    t 110 Ringing: bot at (4, 20, 33), 25 m, swarm 3, hooks Idle/Idle, lock ThroatSac, cuts 0, hp 100
+      strike (Shaken) ended: hit at 29 m/s (0 climbs), blades say "THROAT-SAC CUT!  Its hold is broken: cut down the lost swarm (3)"
+    t 113 Shaken: bot at (2, 0, 25), 7 m, swarm 3 (lost), hooks Idle/Idle, lock Nape, cuts 0, hp 100
+      strike (Shaken) ended: hit at 25 m/s (9 climbs), blades say "CLEAN KILL   25 m/s"
+    t 116 Shaken: bot at (11, 3, 35), 20 m, swarm 2 (lost), hooks Idle/Idle, lock Nape, cuts 0, hp 100
+    t 119 Shaken: bot at (12, 0, 33), 20 m, swarm 2 (lost), hooks Idle/Idle, lock Nape, cuts 0, hp 100
+      prey Swarm_Wanderer_3 15 m, lock on Swarm_Wanderer_3, since kill 3.8 s
+      strike (Shaken) ended: hit at 24 m/s (140 climbs), blades say "GOOD KILL   24 m/s"
+    t 122 Shaken: bot at (11, 2, 44), 29 m, swarm 1 (lost), hooks Idle/Idle, lock ArmRight, cuts 0, hp 100
+      prey Swarm_Wanderer_2 6 m, lock on Swarm_Wanderer_2, since kill 0.8 s
+    t 125 Shaken: bot at (11, 0, 45), 29 m, swarm 1 (lost), hooks Idle/Idle, lock Nape, cuts 0, hp 100
+      prey Swarm_Wanderer_2 8 m, lock on Swarm_Wanderer_2, since kill 3.9 s
+      strike (Shaken) ended: hit at 2 m/s (168 climbs), blades say "Too shallow!"
+    t 128 Shaken: bot at (13, 17, 52), 40 m, swarm 1 (lost), hooks Idle/Idle, lock Nape, cuts 0, hp 100
+      strike (Kneel) ended: hit at 31 m/s (196 climbs), blades say "CLEAN KILL   31 m/s"
+    t 131 Kneel: bot at (8, 4, 45), 28 m, swarm 0 (lost), hooks Idle/Idle, lock Nape, cuts 0, hp 100
+    t 134 Kneel: bot at (17, 16, 48), 38 m, swarm 0 (lost), hooks Idle/Idle, lock Nape, cuts 0, hp 100
+      strike (Swat) ended: hit at 24 m/s (196 climbs), blades say "DEEP CUT  1/3  It's calling more of them!"
+    t 137 Swat: bot at (2, 15, 24), 17 m, swarm 0, hooks Idle/Idle, lock -, cuts 1, hp 100
+    t 141 Command: bot at (17, 16, 48), 38 m, swarm 0, hooks Idle/Idle, lock EyeLeft, cuts 1, hp 55
+    t 144 Command: bot at (17, 16, 48), 38 m, swarm 0, hooks Idle/Idle, lock EyeLeft, cuts 1, hp 64
+    t 147 Tone: bot at (14, 14, 64), 50 m, swarm 0, hooks Idle/Idle, lock -, cuts 1, hp 100
+    t 150 Ringing: bot at (10, 7, 64), 48 m, swarm 3, hooks Attached/Attached, lock EyeRight, cuts 1, hp 100
+    t 153 Command: bot at (18, 17, 48), 39 m, swarm 3, hooks Idle/Idle, lock -, cuts 1, hp 100
+    t 156 Command: bot at (17, 16, 48), 38 m, swarm 3, hooks Idle/Idle, lock EyeLeft, cuts 1, hp 100
+    t 159 Tone: bot at (17, 17, 50), 40 m, swarm 3, hooks Attached/Attached, lock -, cuts 1, hp 100
+    t 162 Ringing: bot at (10, 7, 64), 48 m, swarm 4, hooks Attached/Attached, lock EyeLeft, cuts 1, hp 100
+    t 165 Command: bot at (9, 6, 64), 48 m, swarm 4, hooks Idle/Idle, lock Nape, cuts 1, hp 100
+    t 168 Command: bot at (17, 16, 48), 38 m, swarm 4, hooks Idle/Idle, lock EyeLeft, cuts 1, hp 100
+    t 171 Command: bot at (17, 16, 48), 38 m, swarm 4, hooks Idle/Idle, lock EyeLeft, cuts 1, hp 100
+    t 174 Ringing: bot at (11, 4, 70), 53 m, swarm 4, hooks Attached/Attached, lock Nape, cuts 1, hp 100
+    t 177 Ringing: bot at (10, 7, 64), 48 m, swarm 4, hooks Attached/Attached, lock EyeRight, cuts 1, hp 100
+    t 180 Command: bot at (17, 16, 48), 38 m, swarm 4, hooks Idle/Idle, lock EyeLeft, cuts 1, hp 100
+    t 183 Command: bot at (17, 16, 48), 38 m, swarm 4, hooks Idle/Idle, lock Nape, cuts 1, hp 100
+    t 186 Tone: bot at (14, 0, 73), 57 m, swarm 4, hooks Idle/Idle, lock -, cuts 1, hp 100
+    t 190 Ringing: bot at (10, 7, 64), 48 m, swarm 4, hooks Attached/Attached, lock EyeLeft, cuts 1, hp 100
+    t 193 Command: bot at (17, 16, 48), 38 m, swarm 4, hooks Idle/Idle, lock EyeRight, cuts 1, hp 100
+    t 196 Command: bot at (17, 16, 48), 38 m, swarm 4, hooks Idle/Idle, lock Nape, cuts 1, hp 100
+    t 199 Tone: bot at (15, 19, 60), 48 m, swarm 4, hooks Idle/Idle, lock -, cuts 1, hp 100
+    t 202 Ringing: bot at (9, 6, 64), 48 m, swarm 4, hooks Attached/Attached, lock EyeLeft, cuts 1, hp 100
+    t 205 Command: bot at (9, 3, 64), 47 m, swarm 4, hooks Attached/Attached, lock -, cuts 1, hp 100
+    t 208 Command: bot at (9, 10, 64), 48 m, swarm 4, hooks Attached/Attached, lock -, cuts 1, hp 100
+    t 211 Command: bot at (9, 9, 64), 48 m, swarm 4, hooks Attached/Attached, lock -, cuts 1, hp 100
+    t 214 Ringing: bot at (7, 3, 64), 47 m, swarm 4, hooks Attached/Attached, lock EyeRight, cuts 1, hp 100
+    t 217 Ringing: bot at (6, 3, 64), 47 m, swarm 4, hooks Attached/Attached, lock EyeLeft, cuts 1, hp 100
+    t 220 Command: bot at (5, 3, 67), 49 m, swarm 4, hooks Attached/Attached, lock -, cuts 1, hp 59
+    t 223 Command: bot at (5, 4, 65), 48 m, swarm 4, hooks Attached/Attached, lock -, cuts 1, hp 59
+    t 226 Tone: bot at (-23, 0, 67), 54 m, swarm 4, hooks Idle/Idle, lock -, cuts 1, hp 33
+    t 229 Ringing: bot at (-21, 4, 59), 46 m, swarm 4, hooks Attached/Attached, lock EyeRight, cuts 1, hp 34
+    t 232 Command: bot at (-31, 15, 81), 72 m, swarm 4, hooks Idle/Idle, lock Nape, cuts 1, hp 81
+    t 235 Command: bot at (-17, 28, 80), 71 m, swarm 4, hooks Idle/Idle, lock -, cuts 1, hp 100
+    t 238 Tone: bot at (14, 16, 63), 50 m, swarm 4, hooks Idle/Idle, lock -, cuts 1, hp 100
+    t 241 Ringing: bot at (10, 4, 64), 47 m, swarm 4, hooks Attached/Attached, lock Nape, cuts 1, hp 100
+    t 244 Command: bot at (14, 9, 64), 49 m, swarm 4, hooks Attached/Attached, lock -, cuts 1, hp 100
+    t 247 Command: bot at (17, 2, 66), 51 m, swarm 4, hooks Attached/Attached, lock -, cuts 1, hp 100
+    t 251 Tone: bot at (30, 15, 66), 58 m, swarm 4, hooks Idle/Idle, lock EyeLeft, cuts 1, hp 74
+    t 254 Ringing: bot at (30, 15, 66), 58 m, swarm 4, hooks Retracting/Retracting, lock EyeLeft, cuts 1, hp 87
+    t 257 Command: bot at (30, 15, 66), 58 m, swarm 4, hooks Retracting/Retracting, lock EyeLeft, cuts 1, hp 100
+    t 260 Command: bot at (30, 15, 66), 58 m, swarm 4, hooks Idle/Idle, lock EyeLeft, cuts 1, hp 100
+    t 263 Command: bot at (30, 15, 66), 58 m, swarm 4, hooks Idle/Idle, lock EyeLeft, cuts 1, hp 100
+    t 266 Ringing: bot at (30, 15, 66), 58 m, swarm 4, hooks Retracting/Retracting, lock EyeLeft, cuts 1, hp 100
+    t 269 Ringing: bot at (30, 15, 66), 58 m, swarm 4, hooks Flying/Flying, lock EyeLeft, cuts 1, hp 100
+    t 272 Command: bot at (30, 15, 66), 58 m, swarm 4, hooks Idle/Idle, lock EyeLeft, cuts 1, hp 100
+    t 275 Command: bot at (30, 15, 66), 58 m, swarm 4, hooks Idle/Idle, lock EyeLeft, cuts 1, hp 100
+    t 278 Tone: bot at (30, 15, 66), 58 m, swarm 4, hooks Idle/Idle, lock EyeLeft, cuts 1, hp 100
+    t 281 Ringing: bot at (30, 15, 66), 58 m, swarm 4, hooks Retracting/Retracting, lock EyeLeft, cuts 1, hp 100
+    t 284 Command: bot at (30, 15, 66), 58 m, swarm 4, hooks Idle/Idle, lock EyeLeft, cuts 1, hp 100
+    t 287 Command: bot at (30, 15, 66), 58 m, swarm 4, hooks Idle/Idle, lock EyeLeft, cuts 1, hp 100
+    t 290 Tone: bot at (30, 15, 66), 58 m, swarm 4, hooks Idle/Idle, lock EyeLeft, cuts 1, hp 100
+    t 293 Ringing: bot at (30, 15, 66), 58 m, swarm 4, hooks Retracting/Retracting, lock EyeLeft, cuts 1, hp 100
+    t 296 Command: bot at (30, 15, 66), 58 m, swarm 4, hooks Idle/Idle, lock EyeLeft, cuts 1, hp 100
+    t 299 Command: bot at (30, 15, 66), 58 m, swarm 4, hooks Idle/Idle, lock EyeLeft, cuts 1, hp 100
+    t 302 Command: bot at (30, 15, 66), 58 m, swarm 4, hooks Idle/Idle, lock EyeLeft, cuts 1, hp 100
+    t 305 Ringing: bot at (30, 15, 66), 58 m, swarm 4, hooks Retracting/Retracting, lock EyeLeft, cuts 1, hp 100
+    t 308 Ringing: bot at (30, 15, 66), 58 m, swarm 4, hooks Flying/Flying, lock EyeLeft, cuts 1, hp 100
+    t 312 Command: bot at (30, 15, 66), 58 m, swarm 4, hooks Idle/Idle, lock EyeLeft, cuts 1, hp 100
+    t 315 Command: bot at (30, 15, 66), 58 m, swarm 4, hooks Idle/Idle, lock EyeLeft, cuts 1, hp 100
+    t 318 Ringing: bot at (30, 15, 66), 58 m, swarm 4, hooks Idle/Idle, lock EyeLeft, cuts 1, hp 100
+    t 321 Ringing: bot at (30, 15, 66), 58 m, swarm 4, hooks Flying/Flying, lock EyeLeft, cuts 1, hp 100
+    t 324 Command: bot at (30, 15, 66), 58 m, swarm 4, hooks Idle/Idle, lock EyeLeft, cuts 1, hp 100
+    t 327 Command: bot at (30, 15, 66), 58 m, swarm 4, hooks Idle/Idle, lock EyeLeft, cuts 1, hp 100
+    t 330 Tone: bot at (30, 15, 66), 58 m, swarm 4, hooks Idle/Idle, lock EyeLeft, cuts 1, hp 100
+    t 333 Ringing: bot at (30, 15, 66), 58 m, swarm 4, hooks Flying/Flying, lock EyeLeft, cuts 1, hp 100
+    t 336 Command: bot at (30, 15, 66), 58 m, swarm 4, hooks Idle/Idle, lock EyeLeft, cuts 1, hp 100
+    t 339 Command: bot at (30, 15, 66), 58 m, swarm 4, hooks Idle/Idle, lock EyeLeft, cuts 1, hp 100
+    t 342 Tone: bot at (30, 15, 66), 58 m, swarm 4, hooks Idle/Idle, lock EyeLeft, cuts 1, hp 100
+    t 345 Ringing: bot at (30, 15, 66), 58 m, swarm 4, hooks Retracting/Retracting, lock EyeLeft, cuts 1, hp 100
+    t 348 Command: bot at (30, 15, 66), 58 m, swarm 4, hooks Idle/Idle, lock EyeLeft, cuts 1, hp 100
+    t 351 Command: bot at (30, 15, 66), 58 m, swarm 4, hooks Idle/Idle, lock EyeLeft, cuts 1, hp 100
+    t 354 Command: bot at (30, 15, 66), 58 m, swarm 4, hooks Idle/Idle, lock EyeLeft, cuts 1, hp 100
+    t 357 Ringing: bot at (30, 15, 66), 58 m, swarm 4, hooks Flying/Flying, lock EyeLeft, cuts 1, hp 100
+    t 361 Ringing: bot at (30, 15, 66), 58 m, swarm 4, hooks Retracting/Retracting, lock EyeLeft, cuts 1, hp 100
+    t 364 Command: bot at (30, 15, 66), 58 m, swarm 4, hooks Idle/Idle, lock EyeLeft, cuts 1, hp 100
+    t 367 Command: bot at (30, 15, 66), 58 m, swarm 4, hooks Idle/Idle, lock EyeLeft, cuts 1, hp 100
+    t 370 Tone: bot at (30, 15, 66), 58 m, swarm 4, hooks Idle/Idle, lock EyeLeft, cuts 1, hp 100
+    t 373 Ringing: bot at (30, 15, 66), 58 m, swarm 4, hooks Flying/Flying, lock EyeLeft, cuts 1, hp 100
+    t 376 Command: bot at (30, 15, 66), 58 m, swarm 4, hooks Idle/Idle, lock EyeLeft, cuts 1, hp 100
+    t 379 Command: bot at (30, 15, 66), 58 m, swarm 4, hooks Idle/Idle, lock EyeLeft, cuts 1, hp 100
+    t 382 Tone: bot at (30, 15, 66), 58 m, swarm 4, hooks Idle/Idle, lock EyeLeft, cuts 1, hp 100
+    t 385 Ringing: bot at (30, 15, 66), 58 m, swarm 4, hooks Flying/Flying, lock EyeLeft, cuts 1, hp 100
+    t 388 Command: bot at (30, 15, 66), 58 m, swarm 4, hooks Idle/Idle, lock EyeLeft, cuts 1, hp 100
+    t 391 Command: bot at (30, 15, 66), 58 m, swarm 4, hooks Idle/Idle, lock EyeLeft, cuts 1, hp 100
+    t 394 Tone: bot at (30, 15, 66), 58 m, swarm 4, hooks Idle/Idle, lock EyeLeft, cuts 1, hp 100
+    t 397 Ringing: bot at (30, 15, 66), 58 m, swarm 4, hooks Retracting/Retracting, lock EyeLeft, cuts 1, hp 100
+    t 400 Ringing: bot at (30, 15, 66), 58 m, swarm 4, hooks Retracting/Retracting, lock EyeLeft, cuts 1, hp 100
+    t 403 Command: bot at (30, 15, 66), 58 m, swarm 4, hooks Idle/Idle, lock EyeLeft, cuts 1, hp 100
+    t 406 Command: bot at (30, 15, 66), 58 m, swarm 4, hooks Idle/Idle, lock EyeLeft, cuts 1, hp 100
+    t 409 Tone: bot at (30, 15, 66), 58 m, swarm 4, hooks Idle/Idle, lock EyeLeft, cuts 1, hp 100
+    t 412 Ringing: bot at (30, 15, 66), 58 m, swarm 4, hooks Flying/Flying, lock EyeLeft, cuts 1, hp 100
+    t 415 Command: bot at (30, 15, 66), 58 m, swarm 4, hooks Idle/Idle, lock EyeLeft, cuts 1, hp 100
+    t 419 Command: bot at (30, 15, 66), 58 m, swarm 4, hooks Idle/Idle, lock EyeLeft, cuts 1, hp 100
+    t 422 Tone: bot at (30, 15, 66), 58 m, swarm 4, hooks Idle/Idle, lock EyeLeft, cuts 1, hp 100
+    t 425 Ringing: bot at (30, 15, 66), 58 m, swarm 4, hooks Retracting/Retracting, lock EyeLeft, cuts 1, hp 100
+    t 428 Command: bot at (30, 15, 66), 58 m, swarm 4, hooks Idle/Idle, lock EyeLeft, cuts 1, hp 100
+    t 431 Command: bot at (30, 15, 66), 58 m, swarm 4, hooks Idle/Idle, lock EyeLeft, cuts 1, hp 100
+    t 434 Tone: bot at (30, 15, 66), 58 m, swarm 4, hooks Idle/Idle, lock EyeLeft, cuts 1, hp 100
+    t 437 Ringing: bot at (30, 15, 66), 58 m, swarm 4, hooks Retracting/Retracting, lock EyeLeft, cuts 1, hp 100
+    t 440 Command: bot at (30, 15, 66), 58 m, swarm 4, hooks Retracting/Retracting, lock EyeLeft, cuts 1, hp 100
+    t 443 Command: bot at (30, 15, 66), 58 m, swarm 4, hooks Idle/Idle, lock EyeLeft, cuts 1, hp 100
+    t 446 Command: bot at (30, 15, 66), 58 m, swarm 4, hooks Idle/Idle, lock EyeLeft, cuts 1, hp 100
+    t 449 Ringing: bot at (30, 15, 66), 58 m, swarm 4, hooks Retracting/Retracting, lock EyeLeft, cuts 1, hp 100
+    t 452 Ringing: bot at (30, 15, 66), 58 m, swarm 4, hooks Flying/Flying, lock EyeLeft, cuts 1, hp 100
+    t 455 Command: bot at (30, 15, 66), 58 m, swarm 4, hooks Idle/Idle, lock EyeLeft, cuts 1, hp 100
+    t 458 Command: bot at (30, 15, 66), 58 m, swarm 4, hooks Idle/Idle, lock EyeLeft, cuts 1, hp 100
+    t 461 Tone: bot at (30, 15, 66), 58 m, swarm 4, hooks Idle/Idle, lock EyeLeft, cuts 1, hp 100
+    t 465 Ringing: bot at (30, 15, 66), 58 m, swarm 4, hooks Flying/Flying, lock EyeLeft, cuts 1, hp 100
+    t 468 Command: bot at (30, 15, 66), 58 m, swarm 4, hooks Idle/Idle, lock EyeLeft, cuts 1, hp 100
+    t 471 Command: bot at (30, 15, 66), 58 m, swarm 4, hooks Idle/Idle, lock EyeLeft, cuts 1, hp 100
+    t 474 Tone: bot at (30, 15, 66), 58 m, swarm 4, hooks Idle/Idle, lock EyeLeft, cuts 1, hp 100
+    t 477 Ringing: bot at (30, 15, 66), 58 m, swarm 4, hooks Retracting/Retracting, lock EyeLeft, cuts 1, hp 100
+    t 480 Command: bot at (30, 15, 66), 58 m, swarm 4, hooks Idle/Idle, lock EyeLeft, cuts 1, hp 100
+    t 483 Command: bot at (30, 15, 66), 58 m, swarm 4, hooks Idle/Idle, lock EyeLeft, cuts 1, hp 100
+    t 486 Command: bot at (30, 15, 66), 58 m, swarm 4, hooks Idle/Idle, lock EyeLeft, cuts 1, hp 100
+    t 489 Ringing: bot at (30, 15, 66), 58 m, swarm 4, hooks Retracting/Retracting, lock EyeLeft, cuts 1, hp 100
+    t 492 Ringing: bot at (30, 15, 66), 58 m, swarm 4, hooks Flying/Flying, lock EyeLeft, cuts 1, hp 100
+    t 495 Command: bot at (30, 15, 66), 58 m, swarm 4, hooks Idle/Idle, lock EyeLeft, cuts 1, hp 100
+    t 498 Command: bot at (30, 15, 66), 58 m, swarm 4, hooks Idle/Idle, lock EyeLeft, cuts 1, hp 100
+    t 501 Tone: bot at (30, 15, 66), 58 m, swarm 4, hooks Idle/Idle, lock EyeLeft, cuts 1, hp 100
+    t 504 Ringing: bot at (30, 15, 66), 58 m, swarm 4, hooks Retracting/Retracting, lock EyeLeft, cuts 1, hp 100
+    t 507 Command: bot at (30, 15, 66), 58 m, swarm 4, hooks Idle/Idle, lock EyeLeft, cuts 1, hp 100
+    t 510 Command: bot at (30, 15, 66), 58 m, swarm 4, hooks Idle/Idle, lock EyeLeft, cuts 1, hp 100
+    t 513 Tone: bot at (30, 15, 66), 58 m, swarm 4, hooks Idle/Idle, lock EyeLeft, cuts 1, hp 100
+    t 517 Ringing: bot at (30, 15, 66), 58 m, swarm 4, hooks Retracting/Retracting, lock EyeLeft, cuts 1, hp 100
+    t 520 Command: bot at (30, 15, 66), 58 m, swarm 4, hooks Idle/Idle, lock EyeLeft, cuts 1, hp 100
+    t 523 Command: bot at (30, 15, 66), 58 m, swarm 4, hooks Idle/Idle, lock EyeLeft, cuts 1, hp 100
+    t 526 Tone: bot at (30, 15, 66), 58 m, swarm 4, hooks Idle/Idle, lock EyeLeft, cuts 1, hp 100
+    t 529 Ringing: bot at (30, 15, 66), 58 m, swarm 4, hooks Flying/Flying, lock EyeLeft, cuts 1, hp 100
+    t 532 Command: bot at (30, 15, 66), 58 m, swarm 4, hooks Idle/Idle, lock EyeLeft, cuts 1, hp 100
+    t 535 Command: bot at (30, 15, 66), 58 m, swarm 4, hooks Idle/Idle, lock EyeLeft, cuts 1, hp 100
+    t 538 Command: bot at (30, 15, 66), 58 m, swarm 4, hooks Idle/Idle, lock EyeLeft, cuts 1, hp 100
+    t 541 Ringing: bot at (30, 15, 66), 58 m, swarm 4, hooks Retracting/Retracting, lock EyeLeft, cuts 1, hp 100
+    t 544 Ringing: bot at (30, 15, 66), 58 m, swarm 4, hooks Retracting/Retracting, lock EyeLeft, cuts 1, hp 100
+    t 547 Command: bot at (30, 15, 66), 58 m, swarm 4, hooks Idle/Idle, lock EyeLeft, cuts 1, hp 100
+    t 550 Command: bot at (30, 15, 66), 58 m, swarm 4, hooks Idle/Idle, lock EyeLeft, cuts 1, hp 100
+    t 553 Tone: bot at (30, 15, 66), 58 m, swarm 4, hooks Idle/Idle, lock EyeLeft, cuts 1, hp 100
+    t 556 Ringing: bot at (30, 15, 66), 58 m, swarm 4, hooks Flying/Flying, lock EyeLeft, cuts 1, hp 100
+    t 559 Command: bot at (30, 15, 66), 58 m, swarm 4, hooks Idle/Idle, lock EyeLeft, cuts 1, hp 100
+    t 563 Command: bot at (30, 15, 66), 58 m, swarm 4, hooks Idle/Idle, lock EyeLeft, cuts 1, hp 100
+    t 566 Tone: bot at (30, 15, 66), 58 m, swarm 4, hooks Idle/Idle, lock EyeLeft, cuts 1, hp 100
+    t 569 Ringing: bot at (30, 15, 66), 58 m, swarm 4, hooks Retracting/Retracting, lock EyeLeft, cuts 1, hp 100
+    t 572 Command: bot at (30, 15, 66), 58 m, swarm 4, hooks Idle/Idle, lock EyeLeft, cuts 1, hp 100
+    t 575 Command: bot at (30, 15, 66), 58 m, swarm 4, hooks Idle/Idle, lock EyeLeft, cuts 1, hp 100
+    t 578 Tone: bot at (30, 15, 66), 58 m, swarm 4, hooks Idle/Idle, lock EyeLeft, cuts 1, hp 100
+    t 581 Ringing: bot at (30, 15, 66), 58 m, swarm 4, hooks Retracting/Retracting, lock EyeLeft, cuts 1, hp 100
+    t 584 Ringing: bot at (30, 15, 66), 58 m, swarm 4, hooks Flying/Flying, lock EyeLeft, cuts 1, hp 100
+    t 587 Command: bot at (30, 15, 66), 58 m, swarm 4, hooks Idle/Idle, lock EyeLeft, cuts 1, hp 100
+    t 590 Command: bot at (30, 15, 66), 58 m, swarm 4, hooks Idle/Idle, lock EyeLeft, cuts 1, hp 100
+    t 593 Ringing: bot at (30, 15, 66), 58 m, swarm 4, hooks Idle/Idle, lock EyeLeft, cuts 1, hp 100
+    t 596 Ringing: bot at (30, 15, 66), 58 m, swarm 4, hooks Flying/Flying, lock EyeLeft, cuts 1, hp 100
+    t 599 Command: bot at (30, 15, 66), 58 m, swarm 4, hooks Idle/Idle, lock EyeLeft, cuts 1, hp 100
+  43 tones (0 blasts hit the bot), 7 titans called, 43 sac windows, 1 sac cuts, 1 kneels, 5 lost titans hunted (5 stalls, 0 with no perch), 52 strikes, 18 dodges from the swarm, 1 grabs, 1 swats hit, 4 hits taken, 0 blade swaps, 0 deaths, 19 re-perches, 600 s
+  FAIL: the bot brings down The Sovereign (600 s)
+  FAIL: boss mission won
+RESULT: 3 problem(s) found

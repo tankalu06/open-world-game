@@ -1,0 +1,4 @@
+07:39:50  fog variants: keep all
+07:39:50  building 1 scene(s) for iPhone into /Users/ashanthikalutota/UnityProjects/TitanGame/Builds/iOS (the first iOS build re-imports textures for the phone: this can take a while)
+11:11:12  RESULT: Succeeded  (0 errors, 4 warnings, 211.4 min, 1531 MB)
+11:11:22  switched the editor back to Mac

@@ -1,0 +1,24 @@
+Character shots 2026-12-19 01:29
+  ok: the character model is on the player
+  ok: it has skinned meshes (9)
+  model height 24.55 m, feet at -13.14 m from the player's feet
+    oversized: GasJet (24.55, 24.55, 26.42) at (0.00, 0.00, 12.50)
+    oversized: GasJet (24.55, 24.55, 26.42) at (0.00, 0.00, 12.50)
+  ok: no block-body parts left on the old rig (0)
+  screenshot char_front.png
+  screenshot char_side.png
+  screenshot char_back.png
+  screenshot char_face.png
+    under the feet: Street (Streets) mat Ward_8F7A5E_Flat layer 6 colour RGBA(0.560, 0.480, 0.370, 1.000) top 0.08
+    under the feet: Fields (Belt) mat WardMerged layer 0 colour RGBA(1.000, 1.000, 1.000, 1.000) top 0.33
+    under the feet: RingStreet (Streets) mat Ward_8F7A5E_Flat layer 6 colour RGBA(0.560, 0.480, 0.370, 1.000) top 0.07
+    under the feet: Ground (City) mat Ward_666B47 layer 5 colour RGBA(0.400, 0.420, 0.280, 1.000) top 0.00
+    under the feet: RingStreet (Streets) mat Ward_8F7A5E_Flat layer 6 colour RGBA(0.560, 0.480, 0.370, 1.000) top 0.07
+  screenshot char_run.png
+  screenshot char_fly.png
+  ok: a hook caught a house for the swing shot
+  screenshot char_swing.png
+  ok: blades are sheathed while not fighting
+  screenshot char_slash.png
+  ok: slashing draws the blades
+RESULT: no problems found

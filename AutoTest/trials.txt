@@ -1,0 +1,21 @@
+--- Gear Trials
+  ok: trials script running
+  ok: 16 gates hung round the city
+  ok: every gate hangs in open air
+  gate heights: 13 13 13 10 7 10 19 10 7 10 10 13 13 7 7 16
+  course 1013 m, par 42.2 s, 0 of 15 legs need flying round something
+  ok: the gates mostly see one another (0 legs blocked)
+  ok: you start near the first gate
+  ok: the clock waits for the first gate
+  screenshot trials_course.png
+  ok: flying through gate 1 starts the clock (next gate 2)
+  ok: flying past a gate (over it) doesn't count
+  ok: T restarts the run
+  trial: 41.60 s flown, 3 style gates, final 40.10 s, medal GOLD
+  ok: flying the last gate finishes the trial
+  ok: tricks through gates take time off
+  ok: inside par earns gold (GOLD)
+  ok: best time saved (36.61 s)
+  screenshot trials_result.png
+  ok: every gate has walls above it to hook and swing from (16/16)
+RESULT: no problems found

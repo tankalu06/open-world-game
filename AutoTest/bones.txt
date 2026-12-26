@@ -1,0 +1,17 @@
+Bonefields 2026-12-26 18:33
+  ok: the Bonefields are built and the mission is running
+  start (40.00, 1.12, -519.99), grounded True, 22 ribs, 33 vents
+  ok: you arrive on the ash
+  ok: your horse is with you
+  screenshot bones_arrival.png
+  screenshot bones_ribs.png
+  screenshot bones_skull.png
+  ok: reaching the skeleton moves on (step 1)
+  screenshot bones_vent.png
+  vent threw you 29.2 m up
+  ok: a blowing vent throws you up (29 m)
+  ok: standing on the skull moves on (step 3, grounded True)
+  ok: going into the rib cage wakes the swarm (step 4)
+  ok: titans on the ash (6/6)
+  ok: getting back to your horse completes the mission
+RESULT: no problems found

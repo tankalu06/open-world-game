@@ -1,0 +1,118 @@
+Newest boss simulation 2026-12-16 17:14 (sovereign)
+--- The Sovereign: the bot survives the swarm, cuts the swollen sac, then the nape
+  ok: a perch exists near the Sovereign (35 m away, 17 m up)
+    t 0 Command: bot at (18, 17, 48), 39 m, swarm 0, hooks Idle/Idle, lock -, cuts 0, hp 100
+    t 3 Tone: bot at (17, 16, 48), 38 m, swarm 0, hooks Idle/Idle, lock EyeLeft, cuts 0, hp 100
+    t 6 Ringing: bot at (13, 9, 63), 48 m, swarm 2, hooks Attached/Attached, lock EyeLeft, cuts 0, hp 100
+    t 9 Command: bot at (11, 5, 64), 47 m, swarm 2, hooks Idle/Idle, lock EyeLeft, cuts 0, hp 100
+    t 12 Command: bot at (17, 16, 48), 38 m, swarm 2, hooks Idle/Idle, lock EyeRight, cuts 0, hp 100
+    t 15 Command: bot at (17, 16, 48), 38 m, swarm 2, hooks Idle/Idle, lock EyeLeft, cuts 0, hp 100
+    t 18 Tone: bot at (13, 0, 74), 58 m, swarm 2, hooks Idle/Idle, lock -, cuts 0, hp 100
+    t 21 Ringing: bot at (10, 7, 64), 48 m, swarm 3, hooks Attached/Attached, lock EyeRight, cuts 0, hp 100
+    t 25 Command: bot at (17, 16, 48), 38 m, swarm 3, hooks Idle/Idle, lock EyeRight, cuts 0, hp 100
+    t 28 Command: bot at (17, 16, 48), 38 m, swarm 3, hooks Idle/Idle, lock EyeLeft, cuts 0, hp 100
+    t 31 Command: bot at (17, 16, 48), 38 m, swarm 3, hooks Idle/Idle, lock EyeLeft, cuts 0, hp 100
+    t 34 Ringing: bot at (13, 0, 75), 58 m, swarm 3, hooks Idle/Idle, lock -, cuts 0, hp 100
+    t 37 Ringing: bot at (9, 6, 65), 48 m, swarm 3, hooks Attached/Attached, lock EyeLeft, cuts 0, hp 100
+    t 40 Command: bot at (10, 7, 64), 48 m, swarm 3, hooks Attached/Attached, lock EyeRight, cuts 0, hp 100
+    t 43 Command: bot at (-11, 0, 83), 66 m, swarm 3, hooks Idle/Idle, lock -, cuts 0, hp 65
+    t 46 Tone: bot at (17, 17, 50), 40 m, swarm 3, hooks Attached/Attached, lock -, cuts 0, hp 65
+    t 49 Ringing: bot at (10, 7, 64), 48 m, swarm 3, hooks Attached/Attached, lock EyeLeft, cuts 0, hp 100
+    t 52 Ringing: bot at (10, 7, 64), 48 m, swarm 3, hooks Attached/Attached, lock EyeRight, cuts 0, hp 100
+    t 55 Command: bot at (17, 16, 48), 38 m, swarm 3, hooks Idle/Idle, lock EyeLeft, cuts 0, hp 100
+    t 58 Command: bot at (17, 16, 48), 38 m, swarm 3, hooks Idle/Idle, lock EyeRight, cuts 0, hp 100
+    t 61 Tone: bot at (14, 16, 63), 50 m, swarm 3, hooks Idle/Idle, lock -, cuts 0, hp 100
+    t 64 Ringing: bot at (9, 6, 64), 47 m, swarm 3, hooks Attached/Attached, lock EyeLeft, cuts 0, hp 100
+    t 67 Command: bot at (9, 2, 65), 48 m, swarm 3, hooks Idle/Idle, lock Nape, cuts 0, hp 100
+    t 70 Command: bot at (17, 16, 48), 38 m, swarm 3, hooks Idle/Idle, lock EyeLeft, cuts 0, hp 100
+    t 73 Command: bot at (17, 16, 48), 38 m, swarm 3, hooks Idle/Idle, lock Nape, cuts 0, hp 100
+    t 76 Tone: bot at (13, 0, 73), 57 m, swarm 3, hooks Idle/Idle, lock -, cuts 0, hp 100
+    t 80 Ringing: bot at (10, 7, 64), 48 m, swarm 3, hooks Attached/Attached, lock EyeRight, cuts 0, hp 100
+    t 83 Command: bot at (17, 16, 48), 38 m, swarm 3, hooks Idle/Idle, lock Nape, cuts 0, hp 100
+    t 86 Command: bot at (17, 16, 48), 38 m, swarm 3, hooks Idle/Idle, lock Nape, cuts 0, hp 100
+    t 89 Command: bot at (17, 16, 48), 38 m, swarm 3, hooks Idle/Idle, lock EyeLeft, cuts 0, hp 100
+    t 92 Ringing: bot at (13, 0, 75), 58 m, swarm 3, hooks Attached/Attached, lock -, cuts 0, hp 100
+    t 95 Ringing: bot at (9, 6, 64), 47 m, swarm 3, hooks Attached/Attached, lock EyeLeft, cuts 0, hp 100
+    t 98 Command: bot at (17, 16, 48), 38 m, swarm 3, hooks Idle/Idle, lock EyeLeft, cuts 0, hp 100
+    t 101 Command: bot at (17, 16, 48), 38 m, swarm 3, hooks Idle/Idle, lock EyeRight, cuts 0, hp 100
+    t 104 Tone: bot at (16, 19, 53), 43 m, swarm 3, hooks Idle/Idle, lock -, cuts 0, hp 100
+    t 107 Ringing: bot at (10, 7, 64), 48 m, swarm 3, hooks Attached/Attached, lock EyeRight, cuts 0, hp 100
+    t 110 Command: bot at (10, 7, 64), 48 m, swarm 3, hooks Attached/Attached, lock EyeRight, cuts 0, hp 100
+    t 113 Command: bot at (17, 16, 48), 38 m, swarm 3, hooks Idle/Idle, lock EyeRight, cuts 0, hp 100
+    t 117 Command: bot at (17, 16, 48), 38 m, swarm 3, hooks Idle/Idle, lock Nape, cuts 0, hp 100
+    t 120 Tone: bot at (13, 13, 65), 50 m, swarm 3, hooks Idle/Idle, lock -, cuts 0, hp 100
+    t 123 Ringing: bot at (7, 6, 64), 47 m, swarm 3, hooks Idle/Idle, lock EyeLeft, cuts 0, hp 100
+    t 126 Command: bot at (6, 3, 65), 47 m, swarm 3, hooks Idle/Idle, lock Nape, cuts 0, hp 100
+    t 129 Command: bot at (17, 16, 48), 38 m, swarm 3, hooks Idle/Idle, lock EyeLeft, cuts 0, hp 100
+    t 132 Command: bot at (17, 16, 48), 38 m, swarm 3, hooks Idle/Idle, lock EyeLeft, cuts 0, hp 100
+    t 135 Tone: bot at (15, 0, 73), 57 m, swarm 3, hooks Idle/Idle, lock -, cuts 0, hp 100
+    t 138 Ringing: bot at (11, 4, 64), 47 m, swarm 3, hooks Attached/Attached, lock EyeRight, cuts 0, hp 100
+    t 141 Command: bot at (10, 12, 63), 48 m, swarm 3, hooks Idle/Idle, lock Nape, cuts 0, hp 100
+    t 144 Command: bot at (10, 12, 63), 48 m, swarm 3, hooks Idle/Idle, lock EyeLeft, cuts 0, hp 100
+    t 147 Command: bot at (10, 12, 63), 48 m, swarm 3, hooks Idle/Idle, lock EyeLeft, cuts 0, hp 100
+    t 150 Ringing: bot at (10, 13, 62), 46 m, swarm 3, hooks Attached/Attached, lock EyeLeft, cuts 0, hp 100
+      strike (Shaken) ended: hit at 23 m/s (0 climbs), blades say "THROAT-SAC CUT!  Its hold is broken: cut down the lost swarm (3)"
+    t 153 Shaken: bot at (1, 16, 23), 17 m, swarm 3 (lost), hooks Idle/Idle, lock Nape, cuts 0, hp 100
+    t 156 Shaken: bot at (9, 2, 26), 12 m, swarm 3 (lost), hooks Idle/Idle, lock ArmRight, cuts 0, hp 100
+      prey Swarm_Erratic_2 9 m, lock on Swarm_Erratic_2, since kill 1.7 s
+    t 159 Shaken: bot at (21, 12, 32), 28 m, swarm 3 (lost), hooks Idle/Idle, lock Nape, cuts 0, hp 100
+      prey Swarm_Erratic_2 16 m, lock on Swarm_Erratic_2, since kill 2.7 s
+      strike (Shaken) ended: hit at 30 m/s (40 climbs), blades say "CLEAN KILL   30 m/s"
+    t 162 Shaken: bot at (13, 0, 20), 13 m, swarm 2 (lost), hooks Idle/Idle, lock Nape, cuts 0, hp 100
+    t 165 Shaken: bot at (3, 10, 16), 10 m, swarm 2 (lost), hooks Idle/Idle, lock Nape, cuts 0, hp 100
+      prey Swarm_Erratic_3 5 m, lock on Swarm_Erratic_3, since kill 3.5 s
+      strike (Shaken) ended: hit at 16 m/s (40 climbs), blades say "GOOD KILL   16 m/s"
+    t 168 Shaken: bot at (3, 0, 21), 4 m, swarm 1 (lost), hooks Idle/Idle, lock Nape, cuts 0, hp 100
+      prey Swarm_Wanderer_1 23 m, lock on Swarm_Wanderer_1, since kill 2.6 s
+      strike (Kneel) ended: hit at 6 m/s (74 climbs), blades say "WEAK KILL   6 m/s"
+    t 171 Kneel: bot at (3, 2, 44), 26 m, swarm 0 (lost), hooks Idle/Idle, lock Nape, cuts 0, hp 100
+    t 175 Kneel: bot at (17, 16, 48), 38 m, swarm 0 (lost), hooks Idle/Idle, lock Nape, cuts 0, hp 100
+      strike (Swat) ended: hit at 24 m/s (74 climbs), blades say "DEEP CUT  1/3  It's calling more of them!"
+    t 178 Swat: bot at (2, 14, 23), 15 m, swarm 0, hooks Idle/Idle, lock -, cuts 1, hp 100
+    t 181 Command: bot at (17, 16, 48), 38 m, swarm 0, hooks Idle/Idle, lock EyeLeft, cuts 1, hp 55
+    t 184 Command: bot at (17, 16, 48), 38 m, swarm 0, hooks Idle/Idle, lock EyeLeft, cuts 1, hp 67
+    t 187 Tone: bot at (14, 10, 67), 52 m, swarm 0, hooks Idle/Idle, lock -, cuts 1, hp 100
+    t 190 Ringing: bot at (5, 10, 47), 31 m, swarm 3, hooks Attached/Attached, lock EyeRight, cuts 1, hp 100
+      strike (Shaken) ended: hit at 21 m/s (74 climbs), blades say "THROAT-SAC CUT!  Its hold is broken: cut down the lost swarm (3)"
+    t 193 Shaken: bot at (1, 0, 24), 6 m, swarm 3 (lost), hooks Idle/Idle, lock LegLeft, cuts 1, hp 100
+      prey Swarm_Wanderer_6 42 m, lock on Swarm_Wanderer_6, since kill 1.5 s
+    t 196 Shaken: bot at (10, 15, -38), 58 m, swarm 3 (lost), hooks Idle/Idle, lock Nape, cuts 1, hp 100
+      prey Swarm_Wanderer_6 23 m, lock on Swarm_Wanderer_6, since kill 2.6 s
+      strike (Shaken) ended: hit at 30 m/s (74 climbs), blades say "CLEAN KILL   30 m/s"
+    t 199 Shaken: bot at (4, 0, -17), 35 m, swarm 2 (lost), hooks Idle/Idle, lock Nape, cuts 1, hp 100
+      prey Swarm_Wanderer_5 37 m, lock on Swarm_Wanderer_5, since kill 2.3 s
+    t 202 Shaken: bot at (34, 6, -6), 42 m, swarm 2 (lost), hooks Idle/Idle, lock Nape, cuts 1, hp 100
+      prey Swarm_Wanderer_5 6 m, lock on Swarm_Wanderer_5, since kill 3.2 s
+      strike (Shaken) ended: hit at 22 m/s (74 climbs), blades say "GOOD KILL   22 m/s"
+    t 205 Shaken: bot at (-14, 10, 9), 19 m, swarm 1 (lost), hooks Attached/Attached, lock -, cuts 1, hp 100
+      prey Swarm_Wanderer_4 67 m, lock on -, since kill 2.8 s
+      strike (Kneel) ended: hit at 34 m/s (137 climbs), blades say "CLEAN KILL   34 m/s"
+    t 208 Kneel: bot at (17, 16, 48), 38 m, swarm 0 (lost), hooks Idle/Idle, lock Nape, cuts 1, hp 100
+    t 211 Kneel: bot at (22, 15, 44), 38 m, swarm 0 (lost), hooks Idle/Idle, lock Nape, cuts 1, hp 100
+      strike (Swat) ended: hit at 24 m/s (137 climbs), blades say "DEEP CUT  2/3  It's calling more of them!"
+    t 214 Swat: bot at (1, 9, 27), 13 m, swarm 0, hooks Idle/Idle, lock -, cuts 2, hp 100
+    t 217 Command: bot at (17, 16, 48), 38 m, swarm 0, hooks Idle/Idle, lock EyeLeft, cuts 2, hp 55
+    t 220 Command: bot at (17, 16, 48), 38 m, swarm 0, hooks Idle/Idle, lock EyeLeft, cuts 2, hp 73
+    t 223 Ringing: bot at (9, 6, 65), 48 m, swarm 4, hooks Attached/Attached, lock EyeLeft, cuts 2, hp 100
+      strike (Shaken) ended: hit at 19 m/s (137 climbs), blades say "THROAT-SAC CUT!  Its hold is broken: cut down the lost swarm (4)"
+    t 226 Shaken: bot at (1, 15, 23), 16 m, swarm 4 (lost), hooks Idle/Idle, lock Nape, cuts 2, hp 100
+    t 229 Shaken: bot at (1, 0, 24), 6 m, swarm 4 (lost), hooks Idle/Idle, lock Nape, cuts 2, hp 100
+      prey Swarm_Wanderer_8 25 m, lock on Swarm_Wanderer_8, since kill 3.2 s
+      strike (Shaken) ended: hit at 26 m/s (148 climbs), blades say "CLEAN KILL   26 m/s"
+    t 232 Shaken: bot at (-26, 0, 16), 26 m, swarm 3 (lost), hooks Idle/Idle, lock Nape, cuts 2, hp 100
+    t 235 Shaken: bot at (-45, 15, -13), 56 m, swarm 3 (lost), hooks Idle/Idle, lock Nape, cuts 2, hp 100
+      prey Swarm_Wanderer_7 15 m, lock on Swarm_Wanderer_7, since kill 2.3 s
+      strike (Shaken) ended: hit at 17 m/s (178 climbs), blades say "GOOD KILL   17 m/s"
+    t 239 Shaken: bot at (-27, 0, -13), 41 m, swarm 2 (lost), hooks Idle/Idle, lock Nape, cuts 2, hp 100
+      strike (Shaken) ended: hit at 30 m/s (218 climbs), blades say "GOOD KILL   30 m/s"
+    t 242 Shaken: bot at (25, 7, -11), 39 m, swarm 1 (lost), hooks Flying/Flying, lock ArmRight, cuts 2, hp 100
+      prey Swarm_Wanderer_9 75 m, lock on Primal_TheSovereign, since kill 0.1 s
+    t 245 Shaken: bot at (23, 0, 44), 34 m, swarm 1 (lost), hooks Idle/Idle, lock LegRight, cuts 2, hp 100
+      prey Swarm_Wanderer_9 27 m, lock on Swarm_Wanderer_9, since kill 3.2 s
+      strike (Kneel) ended: hit at 33 m/s (290 climbs), blades say "CLEAN KILL   33 m/s"
+    t 248 Kneel: bot at (2, 0, 60), 42 m, swarm 0 (lost), hooks Idle/Idle, lock Nape, cuts 2, hp 100
+    t 251 Kneel: bot at (13, 15, 32), 24 m, swarm 0 (lost), hooks Idle/Idle, lock Nape, cuts 2, hp 100
+  13 tones (0 blasts hit the bot), 10 titans called, 13 sac windows, 3 sac cuts, 3 kneels, 15 lost titans hunted (10 stalls, 0 with no perch), 128 strikes, 14 dodges from the swarm, 1 grabs, 2 swats hit, 3 hits taken, 1 blade swaps, 0 deaths, 26 re-perches, 252 s
+  ok: the bot brings down The Sovereign (252 s)
+  ok: boss mission won
+RESULT: no problems found

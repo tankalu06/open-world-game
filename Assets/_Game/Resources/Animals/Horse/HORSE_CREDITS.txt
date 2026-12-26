@@ -1,0 +1,5 @@
+Horse model
+Base mesh and gallop morph cycle: Mirada, for ROME / "3 Dreams of Black" (Apache-2.0), via three.js examples
+and the "basic-horse" repackaging by yumin0117 (Apache-2.0): https://github.com/yumin0117/basic-horse
+Changes for The Last Wall: rest pose re-based, tail stub removed, skeleton + skin weights, walk/trot/idle
+animation, coat texture (bay, black points, star, one sock), saddle, blanket, girth, stirrups and bridle.

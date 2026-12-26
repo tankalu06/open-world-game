@@ -1,0 +1,31 @@
+Ride 2026-12-26 18:28
+  ok: mounted
+  stand: gait idle, speed 0.0 (top 0.0) m/s, rider-seat gap 0.68
+  screenshot ride_stand_follow.png
+  screenshot ride_stand_side.png
+  screenshot ride_mane_r.png
+  renderers on without cards: Horse,TailCards,Blanket,Cantle,Girth,Browband,CheekRing,Eye eyeL,Eye eyeR,Noseband,Pommel,Saddle,StirrupL,StirrupLeatherL,StirrupLeatherR,StirrupR,Rein0,Rein1,
+  screenshot ride_mane_nocards.png
+  screenshot ride_mane_l.png
+  screenshot ride_tail.png
+  screenshot ride_stand_front.png
+  screenshot ride_stand_back.png
+  walk: gait walk, speed 1.8 (top 1.8) m/s, rider-seat gap 0.66
+  ok: walk gives a walk (got walk at 1.8 m/s)
+  screenshot ride_walk_follow.png
+  screenshot ride_walk_side.png
+  trot: gait trot, speed 5.9 (top 5.9) m/s, rider-seat gap 0.88
+  ok: trot gives a trot (got trot at 5.9 m/s)
+  screenshot ride_trot_follow.png
+  screenshot ride_trot_side.png
+  gallop: gait gallop, speed 13.0 (top 13.0) m/s, rider-seat gap 1.49
+  ok: gallop gives a gallop (got gallop at 13.0 m/s)
+  screenshot ride_gallop_follow.png
+  screenshot ride_gallop_side.png
+  screenshot ride_gallop_front.png
+  screenshot ride_gallop_back.png
+  sprint: gait sprint, speed 19.0 (top 19.0) m/s, rider-seat gap 2.03
+  ok: Shift sprints flat out (19.0 m/s)
+  screenshot ride_sprint_follow.png
+  screenshot ride_sprint_side.png
+RESULT: no problems found

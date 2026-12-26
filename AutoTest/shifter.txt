@@ -1,0 +1,38 @@
+Shifter 2026-12-26 18:17
+  ok: the shifter is on the player and unlocked
+  ok: pressing T turns you into the Hollow
+  titan at (0.00, 0.00, 40.00), height 30, nape 23.1
+  ok: a 30 m titan standing on the street (y 0.0)
+  ok: you're hidden inside it
+  ok: you ride in its nape
+  screenshot shifter_view.png
+  screenshot shifter_side.png
+  screenshot shifter_swing.png
+  ok: it walks (11.0 m in 2 s), feet on the ground
+  run: top 26.0 m/s, covered 69 m in 3 s
+  ok: Shift runs fast (26.0 m/s)
+  ok: R grabs a titan (round 1)
+  holding Titan (h 15), its chest 0.8 m from the fist, feet 20.6 m off the ground
+  ok: it dangles from the fist, feet below the hand
+  hold shot: hollow at (34.73, 0.00, -8.86), fist (25.61, 29.90, -7.33), victim root (24.95, 20.60, -7.67), chest 30.8, head 33.5, hips 28.1, mesh y 18.8..36.3
+  screenshot shifter_hold.png
+  thrown: landed 139 m away, dead True, ground gap 3.1
+  ok: a punch while holding throws it, and the fall kills it
+  ok: R grabs a titan (round 2)
+  holding Titan_Erratic_3 (h 27), its chest 1.4 m from the fist, feet 13.0 m off the ground
+  ok: it dangles from the fist, feet below the hand
+  ok: R again crushes it in the fist
+  screenshot shifter_punch_view.png
+  screenshot shifter_punch.png
+    t 13: target Titan_Wanderer_5 h 29 at 82.9 m, angle 1, strength 100
+  houses crushed on the way: 58
+  fought 17 s: 4 crushed, mission kills 4, strength 100, closest 9 m, you dead False
+  ok: punches kill titans (4)
+  ok: you stay hidden in the nape the whole fight
+  ok: titans hit the Hollow, not you
+  screenshot shifter_fight.png
+  ok: T again lets you out, visible and free
+  ok: you land safely (grounded True, y 0.0)
+  ok: the heart needs time before the next shift (43 s)
+  screenshot shifter_after.png
+RESULT: no problems found

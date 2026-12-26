@@ -1,0 +1,8 @@
+01:46:45  xcrun devicectl device info lockState --device 00008120-001115991E01A01E
+Current device lock state:
+? deviceIdentifier: 510F853E-F344-5D52-B0E8-B51CF66707DA
+? passcodeRequired: false
+? unlockedSinceBoot: true
+(exit 0)
+
+XCRUN DONE

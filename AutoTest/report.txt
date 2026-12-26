@@ -1,0 +1,33 @@
+Auto-test 2026-12-16 17:56  city radius 240 m  editor focused: True
+Scene: 1688 mesh renderers (415 trim), 2708 colliders, 413 crushable buildings
+--- 1. Flythrough (frame rate is only meaningful if Unity is visible on screen)
+view 01 high over market, looking at gate: 10 fps (slowest frame 101 ms)  batches 969  setpass 907  tris 467k  shadow casters 11  -> view01.png
+view 02 high, looking north at the cliff: 10 fps (slowest frame 101 ms)  batches 1734  setpass 1534  tris 640k  shadow casters 12  -> view02.png
+view 03 high east: 10 fps (slowest frame 101 ms)  batches 1907  setpass 1726  tris 657k  shadow casters 12  -> view03.png
+view 04 high west: 10 fps (slowest frame 101 ms)  batches 1884  setpass 1698  tris 634k  shadow casters 16  -> view04.png
+view 05 on the wall top by the gate: 10 fps (slowest frame 101 ms)  batches 2118  setpass 1915  tris 653k  shadow casters 19  -> view05.png
+view 06 rooftop level, inner ring: 10 fps (slowest frame 101 ms)  batches 1420  setpass 1156  tris 648k  shadow casters 263  -> view06.png
+view 07 street level, ring street: 10 fps (slowest frame 101 ms)  batches 835  setpass 733  tris 467k  shadow casters 192  -> view07.png
+view 08 avenue, street level, facing gate: 10 fps (slowest frame 101 ms)  batches 461  setpass 408  tris 337k  shadow casters 181  -> view08.png
+view 09 avenue near gate, facing market: 10 fps (slowest frame 102 ms)  batches 2122  setpass 1912  tris 774k  shadow casters 125  -> view09.png
+view 10 green belt, low: 10 fps (slowest frame 102 ms)  batches 2068  setpass 1866  tris 808k  shadow casters 177  -> view10.png
+Worst view: 10 fps
+--- 2. Physics probes
+Drops: 160, fell through 0, embedded 0. Landed on: Ground 97, Gable 46, Cornice 6, RockCore 6, Rock 2, Needles 1, Spire 1, Rampart 1, 
+PASSED THROUGH DormerRoof (House) at 49 m/s (from (-21.07, 23.64, -52.72) to (-27.99, 19.13, -67.91))
+Flings: 150 at 35-55 m/s, passed through 1, ended inside something 0
+--- 2b. Gap scan (narrow pits between buildings)
+Gap scan: 8041 street-level spots checked, 0 narrow pits
+--- 2c. World edge
+World edge: 6/6 runs stopped by the boundary
+--- 2d. Rooftops (stand still and walk along pitched roofs)
+Roofs: 410 pitched roof slabs, tested 14 (steepest 51 degrees): stood still on 14, walked along 12, worst drift 0.05 m
+  walking along a 37 degree roof fell 0.2 m; walking along a 36 degree roof fell 1.1 m; 
+PROBLEM: walking along roofs drops the player off
+--- 3. Titans (45 s at double speed, player held safely above the market)
+Titans: 4 in play, 0 got stuck, 4 buildings crushed
+Frame rate with titans moving and crushing: avg 9 fps, worst frame 927 ms, 244 frames slower than 30 fps
+Titans inside solid buildings: 0
+Killed 4 titans at once: avg 9 fps over 6 s, worst frame 891 ms, 53 frames slower than 30 fps
+  HITCH: a frame took longer than 250 ms
+RESULT: 3 problem(s) found

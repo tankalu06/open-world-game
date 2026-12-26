@@ -1,0 +1,68 @@
+Gear tricks 2026-12-18 22:03
+  ok: the gear tricks are on the player
+  ok: an air dash bursts you that way (0 -> 22 m/s sideways)
+  ok: dashes have a cooldown
+    wall-run on Warehouse: 1.68 s, 24 of 23 m along the wall, sank 3.6 m, ended: ran off the end of the wall
+    kick: still wall-running False, pushed out 9.0 m/s, trick Cartwheel (flipping True), ended: kicked off
+    kick attempt: ran True, run time 0.51, ended: kicked off
+    kick: still wall-running False, pushed out 2.7 m/s, trick Cartwheel (flipping False), ended: too slow (3 m/s)
+    kick attempt: ran True, run time 0.52, ended: too slow (3 m/s)
+    wall-run on House: 0.60 s, 8 of 11 m along the wall, sank 1.1 m, ended: landed
+    kick: still wall-running False, pushed out 9.0 m/s, trick BackFlip (flipping True), ended: kicked off
+    kick attempt: ran True, run time 0.51, ended: kicked off
+    wall-run on House: 0.66 s, 9 of 8 m along the wall, sank 1.4 m, ended: ran off the end of the wall
+    kick: still wall-running False, pushed out 8.9 m/s, trick Corkscrew (flipping True), ended: kicked off
+    kick attempt: ran True, run time 0.51, ended: kicked off
+  wall-runs: 7 of 8 approaches caught the wall, 3 carried to the end, 3 kicked off with Space, longest 1.68 s
+  ok: flying in alongside a wall starts a wall-run (7/8)
+  ok: a wall-run carries you along to the end of the wall (3 of the runs left to finish)
+  ok: on the wall you sink slowly instead of falling (at most 2.2 m/s)
+  wall-run pose: head out from the wall in 23/23 frames, facing along the run in 23/23
+  ok: on a wall-run your feet are on the wall and your head leans away (23/23)
+  ok: on a wall-run you face the way you're running (23/23)
+  ok: Space kicks you off the wall (3)
+  hands in the air: crossed over in 0/108 frames (0/0 on a rope), worst 0.00 m past the middle
+  ok: on the gear the hands stay on their own sides, never crossing over the chest (0/108)
+  ok: kicking off a wall throws a move in slow motion (3/3: Cartwheel, BackFlip, Corkscrew)
+  six kick-offs in a row: Cartwheel, BackFlip, Corkscrew, WallKick, Cartwheel, WallKick
+  ok: each Space off a wall throws a different move from the last (cartwheel, kick-away, back flip, corkscrew)
+  ok: slashing at speed spins you through it, blades reaching further
+  screenshot trick_spin.png
+  ok: the spin ends by itself
+    twist: body turned up to 173 deg, nudge (0.0, 0.0, 0.0) m/s
+    front flip: body turned up to 174 deg, nudge (0.0, -1.9, 3.0) m/s
+  screenshot trick_backflip.png
+    back flip: body turned up to 174 deg, nudge (0.0, 4.4, -2.0) m/s
+  screenshot trick_cartwheel.png
+    cartwheel: body turned up to 174 deg, nudge (4.9, 0.0, 0.0) m/s
+  ok: Shift twist, 1 front flip, 2 back flip and the cartwheel all turn the body over (4/4)
+  ok: no flipping while standing still on the ground
+  skid from 18 m/s: slid for 0.65 s
+  ok: landing fast you skid along instead of stopping dead (0.65 s)
+    hit a wall on House: caught, wall-running True, flipping False, speed along it 11.0 m/s
+    hit a wall on House: missed, wall-running True, flipping False, speed along it 10.6 m/s
+    hit a wall on House: missed, wall-running True, flipping False, speed along it 10.6 m/s
+    hit a wall on Warehouse: caught, wall-running True, flipping False, speed along it 11.0 m/s
+  ok: hitting a wall fast puts your feet on it, running along it, no flip (4/4)
+  15 m drop: 0.97 s to land, landed at 30 m/s, kept 3.0 of 8 m/s forward
+  ok: falls feel heavy: 15 m takes 0.97 s (was about 1.1 s)
+  ok: a hard landing buckles you and costs speed
+  ok: found a wall across open ground for the rope-run test
+  rope tests from (-164.65, 0.05, 143.64) to (-142.05, 1.60, 123.91) on Church, 30 m
+  hook from standing: reached the wall in 1.6 s, sliding 0 steps, on the ground 0 steps, flips 0
+  ok: hooking from a standstill takes you straight to the wall: no slide, no flips
+  screenshot trick_roperun.png
+  fast touchdown on a rope: on the street 141/155 steps, sliding 141, top speed 17.0 m/s
+  ok: touching down fast with a rope out slides you along the street (141/155)
+  ok: gear effects are on the player
+  boosting at 50 m/s: jets True (106 puffs live), streaks True, motion blur 0.34
+  ok: boosting blows white jets out of the tanks (106 puffs)
+  ok: flying fast leaves speed streaks
+  ok: motion blur fades in at speed (0.34)
+  screenshot trick_boost.png
+  screenshot trick_boost_side.png
+  ok: standing still, no blur (0.00)
+  ok: sprinting and hopping never puts you into a slide
+  steep fast landing: cartwheel no, kept 0.0 of 12 m/s
+  ok: hitting the ground fast at a steep angle doesn't throw a flip
+RESULT: no problems found

@@ -1,0 +1,10 @@
+Walls, camera and rubble 2026-12-16 21:47
+  ok: houses to test against (555)
+  12 walls tested; camera checks 192, worst clearance 0.24 m
+  ok: pushing into a wall in mid-air, you slide down it (0 of 12 held you up)
+  ok: the camera never ends up inside a wall (0 of 192)
+  ok: the camera never gets close enough to a wall to see inside (0 of 192 under 0.12 m)
+  ok: collapsed houses leave rubble heaps (6)
+  ok: you land on rubble instead of falling through it (6 landed, 0 fell in)
+  ok: you walk over rubble instead of through it (0 walked into a heap)
+RESULT: no problems found

@@ -1,0 +1,14 @@
+Touch controls 2026-12-18 23:55
+  ok: the touch controls are in the game
+  ok: on a phone the touch controls show
+  stick: input 0.98, ran 37.8 m
+  ok: the left thumb stick moves you (37.8 m)
+  screenshot touch_controls.png
+  ok: letting go of the stick stops you
+  ok: dragging on the right turns the camera (32 degrees)
+  ok: holding GAS boosts (like Space)
+  ok: two buttons at once work (gas and a hook together)
+  ok: L and R fire the hooks while held, and let go when you lift your thumb
+  ok: SLASH slashes once per tap
+  ok: the pause button pauses the game
+RESULT: no problems found
